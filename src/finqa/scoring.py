@@ -12,6 +12,9 @@ are reported:
 - scale-tolerant (the headline): the number also counts if it matches at 100x or 1/100x, which forgives
   only the percent ambiguity, never a different number.
 
+A third score, any-format, also reads a completion that has no answer line (its last number). It is only
+there to show how much of a model's score is format: the headline still requires the answer line.
+
 "Match" means within 1% of the gold value, which allows rounding to about 3 significant digits and not
 more. A gold value of 0 must be hit exactly (to 1e-9).
 """
@@ -36,11 +39,11 @@ class Parsed:
     percent: bool = False
 
 
-def parse_answer(text: str) -> Parsed:
-    lines = [m.group(1).strip() for m in _ANSWER.finditer(text)]
-    if not lines:
-        return Parsed(None)
-    raw = lines[-1].strip().strip("*").strip().replace("−", "-")  # a typographic minus is still a minus
+def _parse_value(raw: str) -> Parsed:
+    """The answer in one piece of text: yes/no, or the first number (with its sign and any % after it)."""
+    raw = raw.strip().strip("*").strip().replace("\u2212", "-")  # a typographic minus is still a minus
+    # FinQA's own text is tokenized with spaces ("16. 6 %"), and models copy it: 16. 6 is 16.6
+    raw = re.sub(r"(\d)\.\s+(\d)", r"\1.\2", raw)
     low = raw.lower().rstrip(".")
     if low.startswith("yes"):
         return Parsed("yes")
@@ -60,14 +63,28 @@ def parse_answer(text: str) -> Parsed:
     return Parsed(-value if negative else value, percent=after.startswith("%"))
 
 
+def parse_answer(text: str, any_format: bool = False) -> Parsed:
+    """The last `Answer:` line. With any_format, a completion without one falls back to its last line that
+    has a number, taking what follows the last `=` (so `59.1 / 98 * 100 = 60.3%` reads as 60.3%)."""
+    lines = [m.group(1) for m in _ANSWER.finditer(text)]
+    if lines:
+        return _parse_value(lines[-1])
+    if not any_format:
+        return Parsed(None)
+    candidates = [ln for ln in text.strip().splitlines() if re.search(r"\d|\byes\b|\bno\b", ln, re.IGNORECASE)]
+    if not candidates:
+        return Parsed(None)
+    return _parse_value(candidates[-1].split("=")[-1])
+
+
 def close(a: float, b: float) -> bool:
     if b == 0:
         return abs(a) <= 1e-9
     return math.isfinite(a) and abs(a - b) <= REL_TOL * abs(b)
 
 
-def is_correct(text: str, gold: float | str, scale_tolerant: bool = True) -> bool:
-    p = parse_answer(text)
+def is_correct(text: str, gold: float | str, scale_tolerant: bool = True, any_format: bool = False) -> bool:
+    p = parse_answer(text, any_format=any_format)
     if p.value is None:
         return False
     if isinstance(gold, str) or isinstance(p.value, str):

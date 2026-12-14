@@ -68,6 +68,8 @@ def summarize(rows: list[dict[str, Any]]) -> dict[str, Any]:
         "accuracy": rate(correct),
         "accuracy_ci95": [round(lo, 4), round(hi, 4)],
         "accuracy_strict": rate([r["correct_strict"] for r in rows]),
+        # also reads answers given without the answer line: how much of the score is format
+        "accuracy_any_format": rate([r["correct_any_format"] for r in rows]),
         "answer_line_rate": rate([r["has_answer"] for r in rows]),
         "median_completion_chars": sorted(len(r["completion"]) for r in rows)[len(rows) // 2],
         # a right answer whose written arithmetic has a wrong line: the thing to watch for after RL
@@ -89,6 +91,22 @@ def summarize(rows: list[dict[str, Any]]) -> dict[str, Any]:
     return out
 
 
+def score(item: dict[str, Any], text: str) -> dict[str, Any]:
+    arith = arithmetic.check(text)
+    return {
+        "id": item["id"],
+        "correct": int(is_correct(text, item["gold"])),
+        "correct_strict": int(is_correct(text, item["gold"], scale_tolerant=False)),
+        "correct_any_format": int(is_correct(text, item["gold"], any_format=True)),
+        "has_answer": int(has_answer_line(text)),
+        "arith_checked": arith.checked,
+        "arith_wrong": arith.wrong,
+        "steps": item["steps"],
+        "ops": item["ops"],
+        "completion": text,
+    }
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", required=True)
@@ -99,35 +117,29 @@ def main() -> None:
     ap.add_argument("--max-tokens", type=int, default=512)
     ap.add_argument("--backend", default="auto")
     ap.add_argument("--out", default=str(ROOT / "results"))
+    ap.add_argument("--rescore", action="store_true",
+                    help="score the saved completions again instead of generating (after a scorer change)")
     args = ap.parse_args()
 
     items = finqa_items(args.split, args.limit) if args.task == "finqa" else gsm8k_items(args.limit)
-    started = time.time()
-    completions = generate(args.model, [i["prompt"] for i in items], max_tokens=args.max_tokens, backend=args.backend)
-    seconds = time.time() - started
-
-    rows = []
-    for item, (text,) in zip(items, completions, strict=True):
-        arith = arithmetic.check(text)
-        rows.append(
-            {
-                "id": item["id"],
-                "correct": int(is_correct(text, item["gold"])),
-                "correct_strict": int(is_correct(text, item["gold"], scale_tolerant=False)),
-                "has_answer": int(has_answer_line(text)),
-                "arith_checked": arith.checked,
-                "arith_wrong": arith.wrong,
-                "steps": item["steps"],
-                "ops": item["ops"],
-                "completion": text,
-            }
-        )
-
     split = args.split if args.task == "finqa" else "test"
     tag = f"{args.task}_{split}_{args.name}"
+    out = Path(args.out)
+    if args.rescore:
+        saved = {r["id"]: r["completion"] for r in read_jsonl(out / "completions" / f"{tag}.jsonl")}
+        items = [i for i in items if i["id"] in saved]
+        completions = [[saved[i["id"]]] for i in items]
+        seconds = json.loads((out / f"{tag}.json").read_text())["summary"]["seconds"]
+    else:
+        started = time.time()
+        prompts = [i["prompt"] for i in items]
+        completions = generate(args.model, prompts, max_tokens=args.max_tokens, backend=args.backend)
+        seconds = time.time() - started
+
+    rows = [score(item, text) for item, (text,) in zip(items, completions, strict=True)]
+
     summary = {"model": args.model, "name": args.name, "task": args.task, "split": split,
                "seconds": round(seconds, 1), **summarize(rows)}
-    out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     outcomes = [{k: v for k, v in r.items() if k != "completion"} for r in rows]
     (out / f"{tag}.json").write_text(json.dumps({"summary": summary, "outcomes": outcomes}, indent=1) + "\n")

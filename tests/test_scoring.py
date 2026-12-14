@@ -63,3 +63,27 @@ def test_yes_no_questions():
     assert is_correct("Answer: yes", "yes")
     assert not is_correct("Answer: no", "yes")
     assert not is_correct("Answer: 1", "yes")
+
+
+def test_a_decimal_split_by_finqas_tokenized_spacing_is_read_whole():
+    assert parse_answer("Answer: 16. 6%").value == pytest.approx(16.6)
+    assert is_correct("Answer: 16. 6%", 0.166)
+
+
+@pytest.mark.parametrize(
+    "text, gold, ok",
+    [
+        ("59.1 / 98.0 * 100 = 60.3%", 0.603, True),  # the result after the last =
+        ("688", 688.0, True),
+        ("1356\n2220", 2220.0, True),  # the last line with a number
+        ("27.5% - 27.3% = 0.2%", 0.002, True),
+        ("I can't tell from the report.", 5.0, False),
+    ],
+)
+def test_any_format_reads_answers_without_an_answer_line(text, gold, ok):
+    assert is_correct(text, gold, any_format=True) is ok
+    assert not is_correct(text, gold)  # the headline score still needs the answer line
+
+
+def test_any_format_still_prefers_the_answer_line():
+    assert is_correct("2 + 2 = 5\nAnswer: 4", 4.0, any_format=True)

@@ -16,12 +16,16 @@ from finqa.config import ROOT
 from finqa.stats import mcnemar_exact
 
 ORDER = ["base", "sft", "dpo", "grpo"]
+# larger models used as they are, with the same prompt and scorer (infra/run_benchmark.sh)
+OTHERS = ["qwen2.5-3b", "phi-4-mini", "qwen2.5-7b", "mistral-7b", "granite-3.3-8b"]
 COMPARE = [("base", "sft"), ("sft", "dpo"), ("sft", "grpo"), ("dpo", "grpo")]
+# the exported model (GRPO, chosen on dev) against each larger model
+COMPARE += [("grpo", other) for other in OTHERS]
 
 
 def load(results: Path, task: str, split: str) -> dict[str, dict]:
     out = {}
-    for name in ORDER:
+    for name in ORDER + OTHERS:
         path = results / f"{task}_{split}_{name}.json"
         if path.exists():
             out[name] = json.loads(path.read_text())

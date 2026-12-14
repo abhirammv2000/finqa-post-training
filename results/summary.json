@@ -6,7 +6,12 @@
     "b": "sft",
     "only_a": 4,
     "only_b": 715,
-    "p_value": 8.053172122750748e-207
+    "p_value": 8.053172122750748e-207,
+    "scale_tolerant": {
+      "only_a": 5,
+      "only_b": 726,
+      "p_value": 3.0587818981572177e-208
+    }
   },
   {
     "task": "finqa",
@@ -15,7 +20,12 @@
     "b": "dpo",
     "only_a": 5,
     "only_b": 17,
-    "p_value": 0.01690053939819336
+    "p_value": 0.01690053939819336,
+    "scale_tolerant": {
+      "only_a": 5,
+      "only_b": 17,
+      "p_value": 0.01690053939819336
+    }
   },
   {
     "task": "finqa",
@@ -24,7 +34,12 @@
     "b": "grpo",
     "only_a": 23,
     "only_b": 34,
-    "p_value": 0.18485048241641847
+    "p_value": 0.18485048241641847,
+    "scale_tolerant": {
+      "only_a": 23,
+      "only_b": 34,
+      "p_value": 0.18485048241641847
+    }
   },
   {
     "task": "finqa",
@@ -33,7 +48,82 @@
     "b": "grpo",
     "only_a": 23,
     "only_b": 22,
-    "p_value": 1.0
+    "p_value": 1.0,
+    "scale_tolerant": {
+      "only_a": 23,
+      "only_b": 22,
+      "p_value": 1.0
+    }
+  },
+  {
+    "task": "finqa",
+    "split": "test",
+    "a": "grpo",
+    "b": "qwen2.5-3b",
+    "only_a": 468,
+    "only_b": 50,
+    "p_value": 3.8753166542822186e-86,
+    "scale_tolerant": {
+      "only_a": 378,
+      "only_b": 67,
+      "p_value": 1.0736539741870487e-53
+    }
+  },
+  {
+    "task": "finqa",
+    "split": "test",
+    "a": "grpo",
+    "b": "phi-4-mini",
+    "only_a": 378,
+    "only_b": 83,
+    "p_value": 5.1029621740082905e-46,
+    "scale_tolerant": {
+      "only_a": 261,
+      "only_b": 95,
+      "p_value": 4.969453255968997e-19
+    }
+  },
+  {
+    "task": "finqa",
+    "split": "test",
+    "a": "grpo",
+    "b": "qwen2.5-7b",
+    "only_a": 531,
+    "only_b": 57,
+    "p_value": 2.3592436304179844e-97,
+    "scale_tolerant": {
+      "only_a": 325,
+      "only_b": 88,
+      "p_value": 5.040967525481321e-33
+    }
+  },
+  {
+    "task": "finqa",
+    "split": "test",
+    "a": "grpo",
+    "b": "mistral-7b",
+    "only_a": 379,
+    "only_b": 62,
+    "p_value": 1.3358015223022374e-56,
+    "scale_tolerant": {
+      "only_a": 376,
+      "only_b": 66,
+      "p_value": 9.350081444701472e-54
+    }
+  },
+  {
+    "task": "finqa",
+    "split": "test",
+    "a": "grpo",
+    "b": "granite-3.3-8b",
+    "only_a": 366,
+    "only_b": 91,
+    "p_value": 3.958142341402308e-40,
+    "scale_tolerant": {
+      "only_a": 183,
+      "only_b": 111,
+      "p_value": 3.180162698219889e-05
+    }
   },
   {
     "task": "finqa",
@@ -42,7 +132,12 @@
     "b": "sft",
     "only_a": 7,
     "only_b": 558,
-    "p_value": 5.891821098549649e-155
+    "p_value": 5.891821098549649e-155,
+    "scale_tolerant": {
+      "only_a": 7,
+      "only_b": 568,
+      "p_value": 6.5083639461262585e-158
+    }
   },
   {
     "task": "finqa",
@@ -51,7 +146,12 @@
     "b": "dpo",
     "only_a": 3,
     "only_b": 10,
-    "p_value": 0.09228515625
+    "p_value": 0.09228515625,
+    "scale_tolerant": {
+      "only_a": 3,
+      "only_b": 10,
+      "p_value": 0.09228515625
+    }
   },
   {
     "task": "finqa",
@@ -60,7 +160,12 @@
     "b": "grpo",
     "only_a": 18,
     "only_b": 36,
-    "p_value": 0.019834326728068286
+    "p_value": 0.019834326728068286,
+    "scale_tolerant": {
+      "only_a": 19,
+      "only_b": 34,
+      "p_value": 0.053438810537711046
+    }
   },
   {
     "task": "finqa",
@@ -69,7 +174,12 @@
     "b": "grpo",
     "only_a": 20,
     "only_b": 31,
-    "p_value": 0.16077960181198847
+    "p_value": 0.16077960181198847,
+    "scale_tolerant": {
+      "only_a": 20,
+      "only_b": 28,
+      "p_value": 0.31232680747326924
+    }
   },
   {
     "task": "gsm8k",
@@ -78,7 +188,12 @@
     "b": "sft",
     "only_a": 165,
     "only_b": 61,
-    "p_value": 3.0095339231066472e-12
+    "p_value": 3.0095339231066472e-12,
+    "scale_tolerant": {
+      "only_a": 167,
+      "only_b": 62,
+      "p_value": 2.6006244807287618e-12
+    }
   },
   {
     "task": "gsm8k",
@@ -87,7 +202,12 @@
     "b": "dpo",
     "only_a": 4,
     "only_b": 6,
-    "p_value": 0.75390625
+    "p_value": 0.75390625,
+    "scale_tolerant": {
+      "only_a": 6,
+      "only_b": 6,
+      "p_value": 1.0
+    }
   },
   {
     "task": "gsm8k",
@@ -96,7 +216,12 @@
     "b": "grpo",
     "only_a": 8,
     "only_b": 18,
-    "p_value": 0.07551869750022888
+    "p_value": 0.07551869750022888,
+    "scale_tolerant": {
+      "only_a": 9,
+      "only_b": 18,
+      "p_value": 0.12207812070846558
+    }
   },
   {
     "task": "gsm8k",
@@ -105,6 +230,81 @@
     "b": "grpo",
     "only_a": 9,
     "only_b": 17,
-    "p_value": 0.16863754391670227
+    "p_value": 0.16863754391670227,
+    "scale_tolerant": {
+      "only_a": 9,
+      "only_b": 18,
+      "p_value": 0.12207812070846558
+    }
+  },
+  {
+    "task": "gsm8k",
+    "split": "test",
+    "a": "grpo",
+    "b": "qwen2.5-3b",
+    "only_a": 12,
+    "only_b": 272,
+    "p_value": 3.055761832197136e-65,
+    "scale_tolerant": {
+      "only_a": 13,
+      "only_b": 271,
+      "p_value": 6.419243521948557e-64
+    }
+  },
+  {
+    "task": "gsm8k",
+    "split": "test",
+    "a": "grpo",
+    "b": "phi-4-mini",
+    "only_a": 4,
+    "only_b": 294,
+    "p_value": 1.2819613665827578e-81,
+    "scale_tolerant": {
+      "only_a": 3,
+      "only_b": 292,
+      "p_value": 1.3443771596650115e-82
+    }
+  },
+  {
+    "task": "gsm8k",
+    "split": "test",
+    "a": "grpo",
+    "b": "qwen2.5-7b",
+    "only_a": 19,
+    "only_b": 242,
+    "p_value": 2.0274516434317755e-50,
+    "scale_tolerant": {
+      "only_a": 17,
+      "only_b": 242,
+      "p_value": 4.0512083508116714e-52
+    }
+  },
+  {
+    "task": "gsm8k",
+    "split": "test",
+    "a": "grpo",
+    "b": "mistral-7b",
+    "only_a": 41,
+    "only_b": 175,
+    "p_value": 6.577821291589142e-21,
+    "scale_tolerant": {
+      "only_a": 42,
+      "only_b": 174,
+      "p_value": 2.7657176996982236e-20
+    }
+  },
+  {
+    "task": "gsm8k",
+    "split": "test",
+    "a": "grpo",
+    "b": "granite-3.3-8b",
+    "only_a": 5,
+    "only_b": 291,
+    "p_value": 2.9252028484260606e-79,
+    "scale_tolerant": {
+      "only_a": 5,
+      "only_b": 290,
+      "p_value": 5.751923164500882e-79
+    }
   }
 ]

@@ -52,6 +52,33 @@ What this says:
 - **By number of steps (test):** SFT 71.8% on 1-step questions, 64.2% on 2-step, 34.5% on 3 or more;
   GRPO 73.7%, 63.5%, 36.9%.
 
+### Against larger models used as they are
+
+Would prompting a bigger model do as well? Five open models, 2x to 5x the size, were scored on the same test
+questions with the same prompt, greedy decoding and scorer (`infra/run_benchmark.sh`). Llama 3.x was left
+out because it needs an approved Hugging Face account.
+
+| Model | FinQA, strict | FinQA, scale-tolerant | GSM8K |
+|---|---|---|---|
+| Qwen2.5-1.5B + SFT, then GRPO (this repo) | **67.3%** | **69.1%** | 29.2% |
+| Granite 3.3 8B Instruct | 43.3% | 62.8% | 86.4% |
+| Phi-4-mini Instruct (3.8B) | 41.6% | 54.6% | **87.2%** |
+| Qwen2.5-7B Instruct | 25.9% | 48.4% | 73.8% |
+| Mistral 7B Instruct v0.3 | 39.6% | 42.0% | 56.0% |
+| Qwen2.5-3B Instruct | 30.8% | 41.9% | 81.2% |
+
+- **The strict score is unfair to these models, so the scale-tolerant one is the comparison to read.** They
+  write a percentage as a percent (`Answer: 14.464` for a gold answer of 0.14464), and FinQA mostly stores
+  ratios. Of Qwen2.5-7B's 257 answers that pass only with scale tolerance, all 257 are the gold value times
+  100. The fine-tuned model learned FinQA's convention in training, so on the strict score it wins partly
+  on format.
+- **On the fair score the fine-tuned 1.5B model still beats all five,** each with p < 0.001 (exact
+  McNemar on the same questions). The closest is Granite 8B: 69.1% against 62.8%, with the fine-tuned model
+  alone right on 183 questions and Granite alone on 111.
+- **The price is general maths.** Every larger model is between 56% and 87% on GSM8K; the fine-tuned model
+  is at 29%. It is a specialist: better at this one task than models five times its size, and much worse
+  outside it.
+
 The full tables, with dev, the scale-tolerant and any-format scores and the arithmetic audit, are in
 `results/summary.md`. Every model answer is in `results/completions/`.
 
@@ -129,7 +156,10 @@ The real run is on one NVIDIA L4 (GCP g2-standard-8):
 ```bash
 bash infra/create_vm.sh        # stops itself after 12 hours whatever happens
 bash infra/vm.sh push
-# on the VM: cd finqa && bash infra/setup_vm.sh && tmux new 'bash infra/run_pipeline.sh'
+# on the VM: cd finqa && bash infra/setup_vm.sh, then start the run as a service so it survives logouts:
+#   sudo systemd-run --unit finqa --uid $(id -u) --gid $(id -g) --working-directory=$PWD --setenv=HOME=$HOME \
+#     bash -c 'bash infra/run_pipeline.sh > outputs/pipeline.log 2>&1'
+# (infra/run_benchmark.sh the same way for the larger-model comparison)
 bash infra/vm.sh fetch
 bash infra/vm.sh delete
 ```

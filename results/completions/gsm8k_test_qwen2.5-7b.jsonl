@@ -1,0 +1,500 @@
+{"id": "gsm8k-0", "completion": "16 - 3 - 4 = 9\n9 * 2 = 18\n\nAnswer: 18"}
+{"id": "gsm8k-1", "completion": "2\n2/2\n2+1\nAnswer: 3"}
+{"id": "gsm8k-2", "completion": "80000+50000=130000\n130000*1.5=195000\n195000-130000=65000\nAnswer: 65000"}
+{"id": "gsm8k-3", "completion": "3\n\u00d7\n3\n=\n9\n9\n\u00d7\n60\n=\n540\nAnswer: 540"}
+{"id": "gsm8k-4", "completion": "3 * 20 = 60\n15 + 25 = 40\n60 - 40 = 20\nAnswer: 20"}
+{"id": "gsm8k-5", "completion": "5*16=80\n5*0.6=3\n3*8=24\n80+24=104\nAnswer: 104"}
+{"id": "gsm8k-6", "completion": "20*4=80\n80*2=160\n80+160+20=260\nAnswer: 260"}
+{"id": "gsm8k-7", "completion": "200 * 0.4 = 80\n80 / 2 = 40\n40 + 20 = 60\n200 - 80 = 120\n120 / 2 = 60\n60 + 60 = 120\nAnswer: 120"}
+{"id": "gsm8k-8", "completion": "3 * 60 = 180\n180 + 0 = 180\n2 * 30 = 60\n60 / 2 = 30\n30 * 30 = 900 / 60 = 15\n4 - 2 - 0.5 = 1.5\n1.5 * 80 = 120\n180 + 15 + 120 = 315\n315 - 180 = 135\nAnswer: 135"}
+{"id": "gsm8k-9", "completion": "40*10=400\n5*10=50\n50*1.2=60\n400+60=460\nAnswer: 460"}
+{"id": "gsm8k-10", "completion": "60\n3 * 60 = 180\n180 - (180 * 0.30) = 126\n60 + 180 + 126 = 366\nAnswer: 366"}
+{"id": "gsm8k-11", "completion": "3 * 68 = 204\n2 * 80 = 160\n6 * 55 = 330\n204 + 160 + 330 = 694\nAnswer: 694"}
+{"id": "gsm8k-12", "completion": "90\n3*1=3\n7*1.5=10.5\n90-7*3=75\n75/10.5=7.1428571429\nAnswer: 8"}
+{"id": "gsm8k-13", "completion": "Let's denote the total number of vacuum cleaners Melanie started with as \\( x \\).\n\n1. She sold a third of her vacuum cleaners at the green house, so she sold \\( \\frac{x}{3} \\) and had \\( x - \\frac{x}{3} = \\frac{2x}{3} \\) left.\n2. Then she sold 2 more to the red house, so she had \\( \\frac{2x}{3} - 2 \\) left.\n3. She then sold half of what was left at the orange house, which means she sold \\( \\frac{1}{2} \\left( \\frac{2x}{3} - 2 \\right) \\) and had \\( \\frac{1}{2} \\left( \\frac{2x}{3} - 2 \\right) \\) left.\n4. After selling at the orange house, she had 5 vacuum cleaners left, so:\n\\[ \\frac{1}{2} \\left( \\frac{2x}{3} - 2 \\right) = 5 \\]\n5. Solving for \\( x \\):\n\\[ \\frac{2x}{3} - 2 = 10 \\]\n\\[ \\frac{2x}{3} = 12 \\]\n\\[ 2x = 36 \\]\n\\[ x = 18 \\]\n\nAnswer: 18"}
+{"id": "gsm8k-14", "completion": "20% of 20 students enrolled in contemporary dance is 0.20 * 20 = 4 students\nThe number of students remaining after 4 are enrolled in contemporary dance is 20 - 4 = 16 students\n25% of the remaining 16 students enrolled in jazz dance is 0.25 * 16 = 4 students\nThe number of students enrolled in hip-hop dance is 16 - 4 = 12 students\nThe percentage of students enrolled in hip-hop dance out of the entire class is (12 / 20) * 100 = 60\nAnswer: 60"}
+{"id": "gsm8k-15", "completion": "5000 * 0.025 = 125\n8000 * 0.012 = 96\nAnswer: 125"}
+{"id": "gsm8k-16", "completion": "80\n150\n230\nAnswer: 230"}
+{"id": "gsm8k-17", "completion": "20 * 35 = 700\n30 * 15 = 450\n700 + 450 = 1150\n1150 * 50 = 57500\nAnswer: 57500"}
+{"id": "gsm8k-18", "completion": "3*7=21\n21*4=84\n84/12=7\nAnswer: 7"}
+{"id": "gsm8k-19", "completion": "12 - 4 - 2 = 6\n12 / 4 = 3\n3 - 1 - 1 = 1\n6 / 1 = 6\nAnswer: 6"}
+{"id": "gsm8k-20", "completion": "10*2/3=6.66666666667 liters of water in the orange drink\n15*3/5=9 liters of water in the pineapple drink\n6.66666666667-1=5.66666666667 liters of orange drink left after spill\n5.66666666667*2/3=3.77777777778 liters of water in the remaining orange drink\n3.77777777778+9=12.77777777778 liters of water in total in the mixture Answer: 12.77777777778"}
+{"id": "gsm8k-21", "completion": "Samantha is 31 years old now.\nRaymond was born 6 years before Samantha, so Raymond is 31 - 6 = 25 years old now.\nRaymond had a son at the age of 23, so Raymond's son is 25 - 23 = 2 years old now.\nTo find out how many years ago Raymond's son was born, we subtract the son's current age from Raymond's current age: 25 - 2 = 23.\nAnswer: 23"}
+{"id": "gsm8k-22", "completion": "3\n2\n2\nAnswer: 7"}
+{"id": "gsm8k-23", "completion": "1\n4-1=3\n3\nAnswer: 12"}
+{"id": "gsm8k-24", "completion": "Let the original price of the book be \\( P \\).\n\nGiven that Kyle bought the book for $19.50 after a 25% discount, this means he paid 75% of the original price. Therefore, we can write the equation:\n\n\\[ 0.75P = 19.50 \\]\n\nTo find \\( P \\), we divide both sides of the equation by 0.75:\n\n\\[ P = \\frac{19.50}{0.75} \\]\n\n\\[ P = 26 \\]\n\nAnswer: 26"}
+{"id": "gsm8k-25", "completion": "12 + 5 * 3 + 4 * 1.5 + x * 8.5 = 50\n12 + 15 + 6 + 8.5x = 50\n33 + 8.5x = 50\n8.5x = 50 - 33\n8.5x = 17\nx = 17 / 8.5\nx = 2\nAnswer: 2"}
+{"id": "gsm8k-26", "completion": "3 * 16.50 = 49.5\n3 * 22.50 = 67.5\n3 * 42 = 126\n49.5 + 67.5 + 126 = 243\nAnswer: 243"}
+{"id": "gsm8k-27", "completion": "15 servings/carton * 1 carton / 30 days = 0.5 cartons / 30 days\n0.5 cartons / 30 days * 60 days = 1 carton\n1 carton * $4.00/carton = $4.00\nAnswer: 4"}
+{"id": "gsm8k-28", "completion": "60 - 15 = 45\n45 - 20 = 25\nAnswer: 25"}
+{"id": "gsm8k-29", "completion": "33 + 2 * 33 = 99\n99 + 5 = 104\nAnswer: 104"}
+{"id": "gsm8k-30", "completion": "7x + 11x = 162\n28x = 162\nx = 162 / 28\nx = 5.78571428571\nAllen's current age = 11x = 11 * 5.78571428571 = 63.6428571429\nAllen's age 10 years from now = 63.6428571429 + 10 = 73.6428571429\nAnswer: 73.6428571429"}
+{"id": "gsm8k-31", "completion": "80\n20 + 0.5 * 80 = 20 + 40 = 60\n80 * 1.25 = 100\n(80 + 60 + 100) / 3 = 240 / 3 = 80\nAnswer: 80"}
+{"id": "gsm8k-32", "completion": "10 * 0.5 = 5\n5 * 7 = 35\nAnswer: 35"}
+{"id": "gsm8k-33", "completion": "Let's denote the number of silver coins as \\( S \\) and the number of gold coins as \\( G \\).\n\nFrom the problem, we know:\n1. \\( G = S + 30 \\)\n2. The total number of coins is 110, so \\( G + S = 110 \\)\n\nSubstituting the first equation into the second equation:\n\\[ (S + 30) + S = 110 \\]\n\\[ 2S + 30 = 110 \\]\n\\[ 2S = 110 - 30 \\]\n\\[ 2S = 80 \\]\n\\[ S = 40 \\]\n\nNow, using \\( G = S + 30 \\):\n\\[ G = 40 + 30 \\]\n\\[ G = 70 \\]\n\nAnswer: 70"}
+{"id": "gsm8k-34", "completion": "Step 1: Calculate half of Raymond's jewels\n40 / 2 = 20\n\nStep 2: Calculate Aaron's jewels\n20 + 5 = 25\n\nStep 3: Calculate Siobhan's jewels\n25 - 2 = 23\n\nAnswer: 23"}
+{"id": "gsm8k-35", "completion": "4\n4 * 0.25 = 1\n4 + 1 = 5\n4 + 5 = 9\nAnswer: 9"}
+{"id": "gsm8k-36", "completion": "2 * 5 = 10\n10 * 6 = 60\nAnswer: 60"}
+{"id": "gsm8k-37", "completion": "13 * 15 = 195\n8 * 20 = 160\n195 - 160 - 5 = 30\n30 / 15 = 2\nAnswer: 2"}
+{"id": "gsm8k-38", "completion": "3 + 0.5 * 3 + 0.5 * 3 = 5 hours per week\n60 / 5 = 12 mph\nAnswer: 12"}
+{"id": "gsm8k-39", "completion": "1. First, determine Dana's running speed. Since she can skip at a rate of speed that is half as fast as she can run, and she can skip at 3 miles per hour, her running speed is:\n   \\[\n   3 \\times 2 = 6 \\text{ miles per hour}\n   \\]\n\n2. Next, determine Dana's walking speed. Since she can run at a rate of speed four times faster than she can walk, her walking speed is:\n   \\[\n   \\frac{6}{4} = 1.5 \\text{ miles per hour}\n   \\]\n\n3. Calculate the time spent running and walking. She spends one-third of the time running and two-thirds of the time walking in a six-hour period. Therefore, the time spent running is:\n   \\[\n   \\frac{1}{3} \\times 6 = 2 \\text{ hours}\n   \\]\n   and the time spent walking is:\n   \\[\n   \\frac{2}{3} \\times 6 = 4 \\text{ hours}\n   \\]\n\n4. Calculate the distance traveled while running. At a speed of 6 miles per hour for 2 hours, the distance is:\n   \\[\n   6 \\times 2 = 12 \\text{ miles}\n   \\]\n\n5. Calculate the distance traveled while walking. At a speed of 1.5 miles per hour for 4 hours, the distance is:\n   \\[\n   1.5 \\times 4 = 6 \\text{ miles}\n   \\]\n\n6. Add the distances to find the total distance traveled:\n   \\[\n   12 + 6 = 18 \\text{ miles}\n   \\]\n\nAnswer: 18"}
+{"id": "gsm8k-40", "completion": "1\n2 * 1 = 2\n4 * 2 = 8\nAnswer: 8"}
+{"id": "gsm8k-41", "completion": "400*3=1200\n1200-1000=200\nAnswer: 200"}
+{"id": "gsm8k-42", "completion": "5 * 8 = 40\n40 - 14 = 26\nAnswer: 26"}
+{"id": "gsm8k-43", "completion": "2000-1800=200\n250/5=50\n300/50=6\n6*200=1200\nAnswer: 1200"}
+{"id": "gsm8k-44", "completion": "10 * 1 = 10\n20 * 2 = 40\n40 - 10 = 30\nAnswer: 30"}
+{"id": "gsm8k-45", "completion": "5 * 4 = 20\n20 * 2 / 5 = 8\n8 + 5 = 13\n13 * 4 = 52\n13 * 2 = 26\n26 + 52 = 78\nAnswer: 78"}
+{"id": "gsm8k-46", "completion": "80 + x - 220 = 23\nx - 140 = 23\nx = 163\n\nAnswer: 163"}
+{"id": "gsm8k-47", "completion": "First, calculate the number of blue ties John bought:\n\\[ \\text{Cost per blue tie} = \\$40 \\]\n\\[ \\text{Total spent on blue ties} = \\$200 \\]\n\\[ \\text{Number of blue ties} = \\frac{\\$200}{\\$40} = 5 \\]\n\nNext, calculate the number of red ties John bought:\n\\[ \\text{Number of red ties} = 2 \\times \\text{Number of blue ties} = 2 \\times 5 = 10 \\]\n\nDetermine the cost of each red tie. Since red ties cost 50% more than blue ties:\n\\[ \\text{Cost per red tie} = \\$40 + 0.5 \\times \\$40 = \\$40 + \\$20 = \\$60 \\]\n\nCalculate the total cost of the red ties:\n\\[ \\text{Total cost of red ties} = 10 \\times \\$60 = \\$600 \\]\n\nFinally, calculate the total amount spent on ties:\n\\[ \\text{Total amount spent} = \\text{Total spent on blue ties} + \\text{Total cost of red ties} = \\$200 + \\$600 = \\$800 \\]\n\nAnswer: 800"}
+{"id": "gsm8k-48", "completion": "4 feet = 48 inches\n48 / 6 = 8\nAnswer: 8"}
+{"id": "gsm8k-49", "completion": "15 * 8 = 120\n120 * 3/4 = 90\n120 - 90 = 30\nAnswer: 30"}
+{"id": "gsm8k-50", "completion": "252 / 12 = 21\n21 * 2 = 42\n42 * 7 = 294\nAnswer: 294"}
+{"id": "gsm8k-51", "completion": "4-1=3\n3*10=30\n30/6=5\nAnswer: 5"}
+{"id": "gsm8k-52", "completion": "First, calculate the total weight of the comic books Uriah removes:\n30 comic books * 1/4 pound per comic book = 30 * 0.25 = 7.5 pounds\n\nNext, subtract the weight of the comic books from the total weight that needs to be removed:\n15 pounds - 7.5 pounds = 7.5 pounds\n\nNow, calculate how many toys need to be removed to account for the remaining weight:\n7.5 pounds / 1/2 pound per toy = 7.5 / 0.5 = 15 toys\n\nAnswer: 15"}
+{"id": "gsm8k-53", "completion": "60*6=360\n40*4=160\n360+160=520\n40*12=480\n520-480=40\nAnswer: 40"}
+{"id": "gsm8k-54", "completion": "7\n3 * 7 = 21\n21 + 12 = 33\n7 + 33 = 40\nAnswer: 40"}
+{"id": "gsm8k-55", "completion": "30 - 2 = 28\n28 / 2 = 14\nAnswer: 14"}
+{"id": "gsm8k-56", "completion": "7 + 7 = 14\n42 / 14 = 3\nAnswer: 3"}
+{"id": "gsm8k-57", "completion": "5000-3755=1245\n1245/15=83\nAnswer: 83"}
+{"id": "gsm8k-58", "completion": "40.00\n40.00 * 0.25 = 10.00\n40.00 + 10.00 = 50.00\n50.00 + 3.00 = 53.00\n53.00 + 4.00 = 57.00\nAnswer: 57.00"}
+{"id": "gsm8k-59", "completion": "6 * 20 = 120\n120 + 67 = 187\nAnswer: 187"}
+{"id": "gsm8k-60", "completion": "25\n20% of 25 = 5\n5 + 1 + 2 = 8\n25 - 8 = 17\n\nAnswer: 17"}
+{"id": "gsm8k-61", "completion": "500\n800\n1300\n0.1*1300\n130\n1430\nAnswer: 1430"}
+{"id": "gsm8k-62", "completion": "50000\n50000 * 1.05 = 52500\n52500 * 1.05 = 55125\n55125 * 1.05 = 57881.25\nAnswer: 57881.25"}
+{"id": "gsm8k-63", "completion": "140*6=840\n140*0.9=126\n126*6=756\n840+756=1596\nAnswer: 1596"}
+{"id": "gsm8k-64", "completion": "100 / 4 = 25\n25 * 12 = 300\nAnswer: 300"}
+{"id": "gsm8k-65", "completion": "2\n1\n3\n6\n6\n3\n18\n18\n54\nAnswer: 54"}
+{"id": "gsm8k-66", "completion": "4*2*5=40\n4*2=8\n40+8=48\nAnswer: 48"}
+{"id": "gsm8k-67", "completion": "175-35=140\n140*2=280\n175+140+280=595\nAnswer: 595"}
+{"id": "gsm8k-68", "completion": "60*2=120\n60+120=180\n180/5=36\nAnswer: 36"}
+{"id": "gsm8k-69", "completion": "5*8=40\n100-40=60\nAnswer: 60"}
+{"id": "gsm8k-70", "completion": "5 * 5 * 15 * 15 = 1875\n8 * 15 * 15 = 1800\n1875 + 1800 = 3675\nAnswer: 3675"}
+{"id": "gsm8k-71", "completion": "20*2=40\n20+40=60\nAnswer: 60"}
+{"id": "gsm8k-72", "completion": "43*3=129\n23*4=92\n129+92=221\nAnswer: 221"}
+{"id": "gsm8k-73", "completion": "5 * 150 = 750\n750 * 1.02 = 765\n765 / 3 = 255\nAnswer: 255"}
+{"id": "gsm8k-74", "completion": "2.74 rounded to the nearest dollar is 3\n1.87 rounded to the nearest dollar is 2\n2.12 rounded to the nearest dollar is 2\n12 * 3 = 36\n9 * 2 = 18\n17 * 2 = 34\n36 + 18 + 34 = 88\nAnswer: 88"}
+{"id": "gsm8k-75", "completion": "16\n16*2=32\n32*2=64\n64*2=128\n16+32+64+128=240\n240/4=60\nAnswer: 60"}
+{"id": "gsm8k-76", "completion": "180 * 1 = 180\nAnswer: 180"}
+{"id": "gsm8k-77", "completion": "Let's denote the amount of laundry David does as \\(D\\), Sarah does as \\(S\\), and Raymond does as \\(R\\).\n\nGiven:\n1. \\(S = 400\\) pounds\n2. \\(S = 4D\\)\n3. \\(R = \\frac{1}{2}S\\)\n\nFirst, we find how much laundry David does:\n\\[D = \\frac{S}{4} = \\frac{400}{4} = 100\\]\n\nNext, we find how much laundry Raymond does:\n\\[R = \\frac{1}{2}S = \\frac{1}{2} \\times 400 = 200\\]\n\nNow, we calculate the difference in the amount of laundry Raymond and David do:\n\\[R - D = 200 - 100 = 100\\]\n\nAnswer: 100"}
+{"id": "gsm8k-78", "completion": "First, calculate the cost per flower for each package type:\nFor packages of 3 flowers at $2.50:\n2.50 / 3 = 0.8333\nFor packages of 2 flowers at $1:\n1 / 2 = 0.5\n\nNext, determine the better price:\nThe package of 2 flowers is cheaper at $0.50 per flower.\n\nNow, calculate the total cost for 18 flowers using the cheaper package:\n18 / 2 = 9 packages\n9 * 1 = 9\n\nThen, calculate the total cost for 18 flowers using the more expensive package:\n18 / 3 = 6 packages\n6 * 2.50 = 15\n\nFinally, calculate the savings:\n15 - 9 = 6\n\nAnswer: 6"}
+{"id": "gsm8k-79", "completion": "100*0.30=30\n100-30=70\nAnswer: 70"}
+{"id": "gsm8k-80", "completion": "24 - 1/6*24 - 1/6*24 - 6\n= 24 - 4 - 4 - 6\n= 10\nAnswer: 10"}
+{"id": "gsm8k-81", "completion": "10 + 21 = 31\n31 + 23 = 54\n54 - 9 = 45\n45 - 28 = 17\nAnswer: 17"}
+{"id": "gsm8k-82", "completion": "4 * 125 = 500\n500 - 2 = 498\n125 + 498 = 623\nAnswer: 623"}
+{"id": "gsm8k-83", "completion": "3 * 25 = 75\n75 * 8 = 600\nAnswer: 600"}
+{"id": "gsm8k-84", "completion": "Let's denote the number of games won as W and the number of games lost as L. According to the problem, we have two pieces of information:\n\n1. The total number of games played is 22, so:\n   W + L = 22\n\n2. They won 8 more games than they lost, so:\n   W = L + 8\n\nWe can substitute the second equation into the first to solve for L:\n   (L + 8) + L = 22\n   2L + 8 = 22\n   2L = 22 - 8\n   2L = 14\n   L = 14 / 2\n   L = 7\n\nNow that we know L (the number of games lost), we can find W (the number of games won) using the second equation:\n   W = L + 8\n   W = 7 + 8\n   W = 15\n\nAnswer: 15"}
+{"id": "gsm8k-85", "completion": "4\n12\n1\n34-23\n11\n4\n44\nAnswer: 44"}
+{"id": "gsm8k-86", "completion": "4\n4 * 3 = 12\n12 / 2 = 6\n4 + 12 + 6 = 22\nAnswer: 22"}
+{"id": "gsm8k-87", "completion": "600*1.10=660\n660*1.10=726\n726*1.10=798.6\n798.6*1.10=878.46\n878.46*12=10541.52\nAnswer: 10541.52"}
+{"id": "gsm8k-88", "completion": "Let's denote the number of copies Harald sold as \\( H \\). According to the problem, Marilyn's first record sold 10 times as many copies as Harald's, so Marilyn sold \\( 10H \\) copies.\n\nThe total number of copies sold by both is given as 88,000. Therefore, we can write the equation:\n\\[ H + 10H = 88000 \\]\n\nCombining like terms, we get:\n\\[ 11H = 88000 \\]\n\nTo find \\( H \\), we divide both sides by 11:\n\\[ H = \\frac{88000}{11} \\]\n\\[ H = 8000 \\]\n\nAnswer: 8000"}
+{"id": "gsm8k-89", "completion": "16 * 0.75 = 12\n12 * 2 = 24\nAnswer: 24"}
+{"id": "gsm8k-90", "completion": "10 * 20 = 200\n10 / 2 = 5\n5 * 5 = 25\n200 + 25 = 225\nAnswer: 225"}
+{"id": "gsm8k-91", "completion": "4\n2\n6\n18\nAnswer: 28"}
+{"id": "gsm8k-92", "completion": "J=10\nC=J+1\nC=10+1\nC=11\nA=C-2\nA=11-2\nA=9\nJ=5-A\nJ=5-9\nJ=-4\n\nAnswer: -4"}
+{"id": "gsm8k-93", "completion": "38 + 2 = 40\n40 * 0.10 = 4\n4 + 40 = 44\nAnswer: 44"}
+{"id": "gsm8k-94", "completion": "60*2=120\n120+60=180\n180-12=168\n168+180=348\nAnswer: 348"}
+{"id": "gsm8k-95", "completion": "200 * 2/5 = 80\n200 - 80 = 120\n120 * 2/3 = 80\n120 - 80 = 40\nAnswer: 40"}
+{"id": "gsm8k-96", "completion": "9 * 2 / 3 = 6\n9 - 6 = 3\nAnswer: 3"}
+{"id": "gsm8k-97", "completion": "16 / 2 = 8 ounces of tomatoes\n32 / 8 = 4\n4 * 3 = 12\nAnswer: 12"}
+{"id": "gsm8k-98", "completion": "30 - 20 - 5 = 5\nAnswer: 5"}
+{"id": "gsm8k-99", "completion": "2*40=80\n80-40=40\n18+40=58\nAnswer: 58"}
+{"id": "gsm8k-100", "completion": "20\n20 * 1/4 = 5\n20 + 5 = 25\n60 + 10 = 70\n20 + 25 + 70 = 115\n115 + 60 = 175\n\nAnswer: 175"}
+{"id": "gsm8k-101", "completion": "4 + 20 + 7 + 8 = 39\n39 - 15 = 24\n24 / 4 = 6\nAnswer: 6"}
+{"id": "gsm8k-102", "completion": "3 + 3 + 1 + 0 = 7\n7 * 5 = 35\nAnswer: 35"}
+{"id": "gsm8k-103", "completion": "10 minutes / 3 miles = 10/3 minutes per mile\n42 miles * (10/3 minutes per mile) = 420/3 minutes\n140 minutes\nAnswer: 140"}
+{"id": "gsm8k-104", "completion": "1000*1/4=250\n1000-250=750\n750*1/3=250\n750-250=500\nAnswer: 500"}
+{"id": "gsm8k-105", "completion": "5 * 3 = 15\n5 + 15 = 20\nAnswer: 20"}
+{"id": "gsm8k-106", "completion": "First, calculate the inner dimensions of one box by subtracting twice the wall thickness from each dimension:\nLength: 5 - 2*1 = 3 inches\nWidth: 6 - 2*1 = 4 inches\nHeight: 4 - 2*1 = 2 inches\n\nNext, calculate the inner volume of one box:\nVolume of one box = Length * Width * Height = 3 * 4 * 2 = 24 cubic inches\n\nFinally, calculate the total inner volume of all 3 boxes:\nTotal volume = 24 * 3 = 72 cubic inches\n\nAnswer: 72"}
+{"id": "gsm8k-107", "completion": "1*1 = 1\n1*1 = 1\n1+1 = 2\n2*1 = 2\n1*1 = 1\n2+1 = 3\n3+2 = 5\n7-5 = 2\n2*30 = 60\nAnswer: 2"}
+{"id": "gsm8k-108", "completion": "Let's denote the number of cookies Henry baked last year as \\( x \\).\n\n1. This year, he wanted to bake twice as many as last year, so he wanted to bake \\( 2x \\) cookies.\n2. He ended up baking 15 more than he intended, so he baked \\( 2x + 15 \\) cookies.\n3. He dropped 5 cookies, so the number of cookies he has now is \\( 2x + 15 - 5 \\).\n4. We know he now has 110 cookies, so we can set up the equation:\n   \\[\n   2x + 15 - 5 = 110\n   \\]\n5. Simplify the equation:\n   \\[\n   2x + 10 = 110\n   \\]\n6. Subtract 10 from both sides:\n   \\[\n   2x = 100\n   \\]\n7. Divide by 2:\n   \\[\n   x = 50\n   \\]\n\nAnswer: 50"}
+{"id": "gsm8k-109", "completion": "3.00 * 10 = 30.00\n30.00 - (0.20 * 10) = 30.00 - 2.00 = 28.00\nAnswer: 28.00"}
+{"id": "gsm8k-110", "completion": "24 * 2 = 48\n3 * 14 = 42\n48 + 42 = 90\n90 / 2 = 45\nAnswer: 45"}
+{"id": "gsm8k-111", "completion": "First, we need to determine how many feet Julia rows to reach the shore. Since it took her 64 seconds and she rows 20 feet in 16 seconds, we calculate the total distance as follows:\n\n\\[ \\frac{64}{16} \\times 20 = 4 \\times 20 = 80 \\text{ feet} \\]\n\nNext, we need to find out how much water the boat took on during this journey. The boat takes on 2 liters of water for every 10 feet rowed. Therefore, for 80 feet, the amount of water taken on is:\n\n\\[ \\frac{80}{10} \\times 2 = 8 \\times 2 = 16 \\text{ liters} \\]\n\nAnswer: 16"}
+{"id": "gsm8k-112", "completion": "4 teachers * 2 lessons per teacher = 8 lessons in total per day\n8 lessons * 3 cleanings per lesson = 24 cleanings in a day\nAnswer: 24"}
+{"id": "gsm8k-113", "completion": "2 * 15 = 30\n30 - 5 = 25\nAnswer: 25"}
+{"id": "gsm8k-114", "completion": "1. Let the number of photographs Brittany's phone can hold be \\( B \\).\n2. According to the problem, Jamal's phone can hold 6 times more photographs than Brittany's phone. Therefore, we can write:\n   \\[\n   1800 = 6B\n   \\]\n3. Solving for \\( B \\):\n   \\[\n   B = \\frac{1800}{6} = 300\n   \\]\n4. Let the number of birds in Jamal's photograph of ducks at the zoo be \\( D \\).\n5. The problem states that the maximum number of photographs Brittany's phone can hold is 50 times more than the number of birds in Jamal's photograph. Therefore, we can write:\n   \\[\n   B = 50D\n   \\]\n6. Substituting the value of \\( B \\) from step 3:\n   \\[\n   300 = 50D\n   \\]\n7. Solving for \\( D \\):\n   \\[\n   D = \\frac{300}{50} = 6\n   \\]\n\nAnswer: 6"}
+{"id": "gsm8k-115", "completion": "10 * 10 = 100\n5 * 16 = 80\n100 + 80 = 180\n10 * 10 * 1.5 = 150\n5 * 16 * 1.5 = 120\n150 + 120 = 270\n270 - 180 = 90\nAnswer: 90"}
+{"id": "gsm8k-116", "completion": "7 + 13 = 20\n120 / 20 = 6\n6 * 7 = 42\nAnswer: 42"}
+{"id": "gsm8k-117", "completion": "2 * 3 = 6\n60 * 6 = 360\nAnswer: 360"}
+{"id": "gsm8k-118", "completion": "2 * 5 = 10\n30 - 10 = 20\n20 / 5 = 4\nAnswer: 4"}
+{"id": "gsm8k-119", "completion": "40000 * 1.4 = 56000\n56000 / 1.3 = 43076.92307692308\n43076.92307692308 * 1.4 = 60307.6923076923\n60307.6923076923 + 56000 = 116307.6923076923\nAnswer: 116307.6923076923"}
+{"id": "gsm8k-120", "completion": "2 * 30 = 60\n4 * 60 = 240\nAnswer: 240"}
+{"id": "gsm8k-121", "completion": "5\n8\nKael's apples: 5*2=10\nKael's oranges: 8/2=4\nKael's apples\n10\nKael's oranges\n4\nMorisette's total: 5+8=13\nKael's total: 10+4=14\nTotal fruits: 13+14=27\nAnswer: 27"}
+{"id": "gsm8k-122", "completion": "8\n6\n6\n7\n7\nTotal:35\nAnswer: 35"}
+{"id": "gsm8k-123", "completion": "10 * 3 = 30\n30 + (5 * 4) = 50\nAnswer: 50"}
+{"id": "gsm8k-124", "completion": "60 * 1/3 = 20\n20 + 30 = 50\nAnswer: 50"}
+{"id": "gsm8k-125", "completion": "Let's denote the number of spoons in the package Julia bought as \\( x \\).\n\n1. Julia bought a package of \\( x \\) spoons.\n2. Her husband gave her 5 more spoons.\n3. She used 3 spoons to sample the stew, so the total number of spoons she had left is \\( x + 5 - 3 \\).\n4. We know that after using 3 spoons, she had 12 spoons left. Therefore, we can set up the equation:\n   \\[\n   x + 5 - 3 = 12\n   \\]\n5. Simplify the equation:\n   \\[\n   x + 2 = 12\n   \\]\n6. Solve for \\( x \\):\n   \\[\n   x = 12 - 2\n   \\]\n   \\[\n   x = 10\n   \\]\n\nAnswer: 10"}
+{"id": "gsm8k-126", "completion": "38\n38 + 6 = 44\n38 + 44 = 82\nAnswer: 82"}
+{"id": "gsm8k-127", "completion": "50 + 20 = 70\n70 + 50 = 120\nAnswer: 120"}
+{"id": "gsm8k-128", "completion": "15 * 3 = 45\n45 - 5 = 40\n15 * 20 = 300\n45 * 4 = 180\n40 * 10 = 400\n300 + 180 + 400 = 880\nAnswer: 880"}
+{"id": "gsm8k-129", "completion": "500*24/60=200 hours\n200*150=30000\n200*200=40000\n40000-30000=10000\nAnswer: 10000"}
+{"id": "gsm8k-130", "completion": "60 / 3 = 20\n60 - 20 = 40\n40 - 10 = 30\nAnswer: 30"}
+{"id": "gsm8k-131", "completion": "500\n500-60=440\n500+440=940\nAnswer: 940"}
+{"id": "gsm8k-132", "completion": "Pam rode the roller coaster 2 times: 2 * 6 = 12 tickets\nFred rode the roller coaster 4 times: 4 * 6 = 24 tickets\nTotal for roller coaster: 12 + 24 = 36 tickets\nPam rode the luge 2 times: 2 * 6 = 12 tickets\nFred rode the luge 2 times: 2 * 6 = 12 tickets\nTotal for luge: 12 + 12 = 24 tickets\nTotal tickets used: 36 + 24 = 60 tickets\nAnswer: 60"}
+{"id": "gsm8k-133", "completion": "4 * 6 = 24\n41 - 24 - 4 = 13\nAnswer: 13"}
+{"id": "gsm8k-134", "completion": "4 * 15 = 60\n60 * 12 = 720\nAnswer: 720"}
+{"id": "gsm8k-135", "completion": "20-5=15\n3*15=45\n45-5=40\nAnswer: 40"}
+{"id": "gsm8k-136", "completion": "27 / 3 = 9\n9 * 2 / 3 = 6\nAnswer: 6"}
+{"id": "gsm8k-137", "completion": "2 * 7.50 = 15.00\n2 * 1.50 = 3.00\n2 * 1.00 = 2.00\n15.00 + 3.00 + 2.00 = 20.00\n20.00 * 0.20 = 4.00\n20.00 + 4.00 + 5.00 = 29.00\nAnswer: 2900"}
+{"id": "gsm8k-138", "completion": "75\n5*1=5\n75/5=15\n15*1=15\n75-15=60\n100\n5*2=10\n100/10=10\n10*1=10\n100-10=90\n60+90=150\nAnswer: 150"}
+{"id": "gsm8k-139", "completion": "12 * 4 = 48\n48 + 22 = 70\nAnswer: 70"}
+{"id": "gsm8k-140", "completion": "12 + 4 = 16\n20 - 16 = 4\n4 / 20 * 100 = 20\nAnswer: 20"}
+{"id": "gsm8k-141", "completion": "Let's denote the number of queens as Q, the number of baby bees as B, and the number of worker bees as W.\n\nFrom the problem, we have the following relationships:\n1. B = 2Q (twice as many babies as queens)\n2. W = 2B (twice as many worker bees as baby bees)\n3. The total number of bees is 700, so Q + B + W = 700\n\nFirst, we substitute B and W in terms of Q into the total number of bees equation:\nQ + 2Q + 2(2Q) = 700\nQ + 2Q + 4Q = 700\n7Q = 700\n\nNow, solve for Q:\nQ = 700 / 7\nQ = 100\n\nNow that we know the number of queens, we can find the number of baby bees:\nB = 2Q\nB = 2 * 100\nB = 200\n\nFinally, we can find the number of worker bees:\nW = 2B\nW = 2 * 200\nW = 400\n\nAnswer: 400"}
+{"id": "gsm8k-142", "completion": "2*7=14\n14*10=140\nAnswer: 140"}
+{"id": "gsm8k-143", "completion": "2\n3\n3\n3\n4\n2+3+3+3+4=15\n15*0.1=1.5\n15+1.5=16.5\nAnswer: 16.5"}
+{"id": "gsm8k-144", "completion": "3 clients + 5 potential clients = 8 clients\n8 clients * 2 bottles of bleach per client = 16 bottles of bleach\n16 bottles of bleach * $2 per bottle = $32\n8 clients * 1 pack of cloths per client = 8 packs of cloths\n8 packs of cloths * $5 per pack = $40\nTotal expenses = $32 + $40 = $72\nTotal income = $92\nProfit = Total income - Total expenses = $92 - $72 = $20\nAnswer: 20"}
+{"id": "gsm8k-145", "completion": "10 * 100 = 1000\n1000 * 4 = 4000\n\nAnswer: 4000"}
+{"id": "gsm8k-146", "completion": "500\n3 * 500 = 1500\n500 / 4 = 125\n500 + 1500 + 125 = 2125\nAnswer: 2125"}
+{"id": "gsm8k-147", "completion": "30/2=15\n30*2=60\n15+60=75\nAnswer: 75"}
+{"id": "gsm8k-148", "completion": "10 + 12 = 22\n22 + 8 = 30\nAnswer: 30"}
+{"id": "gsm8k-149", "completion": "1. Let the number of Dorothy's Facebook friends be \\( D \\).\n2. According to the problem, Charlie has three times as many Facebook friends as Dorothy. So, we can write the equation for Charlie's friends as:\n   \\[\n   3D = 12\n   \\]\n3. Solving for \\( D \\):\n   \\[\n   D = \\frac{12}{3} = 4\n   \\]\n4. James has four times as many friends on Facebook as Dorothy. So, the number of James's friends is:\n   \\[\n   4D = 4 \\times 4 = 16\n   \\]\n5. Therefore, the number of Facebook friends James has is:\n   \\[\n   \\text{Answer: } 16\n   \\]"}
+{"id": "gsm8k-150", "completion": "3 miles = 3 * 5280 = 15840 feet\nTime for Steve to get home = 15840 / 440 = 36 minutes\n2 miles = 2 * 5280 = 10560 feet\nTime for Tim to get home = 10560 / 264 = 40 minutes\nDifference in time = 40 - 36 = 4 minutes\n\nAnswer: 4"}
+{"id": "gsm8k-151", "completion": "5 * 2 * 0.25 = 2.5\n3 * 3 * 0.25 = 2.25\n1 * 1 * 0.25 = 0.25\n2.5 + 2.25 + 0.25 = 5\nAnswer: 5"}
+{"id": "gsm8k-152", "completion": "10 * 6 = 60\n60 * 0.10 = 6\n10 - 6 = 4\nAnswer: 4"}
+{"id": "gsm8k-153", "completion": "x = total fries in the pack\nDave ate 14 fries.\nSeagull ate half of what Dave ate, which is 14 / 2 = 7\nPigeons ate 3 fries each, and there were 3 pigeons, so 3 * 3 = 9 fries were eaten by pigeons.\nAfter the seagull and pigeons, the number of fries left is x - 14 - 7 - 9 = x - 30\nRaccoon ate two thirds of the remaining fries, so one third was left after the raccoon, which is (x - 30) / 3\nAnts carried off one final fry, leaving 5, so before the ants, there were 5 + 1 = 6 fries.\nSo, (x - 30) / 3 = 6\nMultiplying both sides by 3 gives x - 30 = 18\nAdding 30 to both sides gives x = 48\n\nAnswer: 48"}
+{"id": "gsm8k-154", "completion": "3 * 1 = 3\n3 * 1 = 3\n3 * 1 = 3\n3 + 3 + 3 = 9\n2 * 2 = 4\n2 * 2 = 4\n4 + 4 = 8\n9 * 16 = 144\n8 * 16 = 128\n144 + 128 = 272\nAnswer: 272"}
+{"id": "gsm8k-155", "completion": "300 * 4 = 1200 inches\n120 * 6 = 720 inches\n60 * 24 = 1440 inches\n1200 + 720 + 1440 = 3360 inches\n3360 / 12 = 280 feet\n\nAnswer: 280"}
+{"id": "gsm8k-156", "completion": "200*2=400\n400*2=800\n100*2=200\n400+800+200=1400\nAnswer: 1400"}
+{"id": "gsm8k-157", "completion": "First, we calculate the distance Blake runs. Since the football field is 100 yards long and Blake runs back and forth 15 times, the distance Blake runs is:\n\\[ 100 \\text{ yards} \\times 2 \\times 15 = 3000 \\text{ yards} \\]\n\nNext, we calculate the distance Kelly runs. Kelly runs back and forth to the 40-yard line and back, which is a distance of:\n\\[ 40 \\text{ yards} \\times 2 = 80 \\text{ yards} \\]\nSince she does this 34 times, the total distance Kelly runs is:\n\\[ 80 \\text{ yards} \\times 34 = 2720 \\text{ yards} \\]\n\nNow, we find the difference in the distances run by Blake and Kelly:\n\\[ 3000 \\text{ yards} - 2720 \\text{ yards} = 280 \\text{ yards} \\]\n\nAnswer: 280"}
+{"id": "gsm8k-158", "completion": "4 * 1.5 = 6\n2 * 4 = 8\n6 + 8 + 20 = 34\nAnswer: 34"}
+{"id": "gsm8k-159", "completion": "11 - 6 = 5\n5 - 2 = 3\nAnswer: 3"}
+{"id": "gsm8k-160", "completion": "17 + 7 = 24\n24 * (2 / 3) = 16\nAnswer: 16"}
+{"id": "gsm8k-161", "completion": "10 + 6 + 3 = 19\n5 + 3 + 2 = 10\n19 - 5 = 14\n14 - 3 = 11\n11 + 2 = 13\n19 + 14 + 13 = 46\nAnswer: 46"}
+{"id": "gsm8k-162", "completion": "20\n20*1.2=24\n24*1.2=28.8\n28.8*1.2=34.56\n34.56*1.2=41.472\n41.472*1.2=49.7664\n49.7664*1.2=59.71968\n59.71968*1.2=71.663616\n71.663616*1.2=85.9963392\nAnswer: 85.9963392"}
+{"id": "gsm8k-163", "completion": "1*4 + 3*5 + 3*5 = 1 + 15 + 15 = 31\nAnswer: 31"}
+{"id": "gsm8k-164", "completion": "3 * 35 = 105\n90\n105 - 90 = 15\nAnswer: 15"}
+{"id": "gsm8k-165", "completion": "1090+157=1247\n1247+74=1321\n1321+102=1423\n1500-1423=77\nAnswer: 77"}
+{"id": "gsm8k-166", "completion": "15 * 3 = 45\n45 / 9 = 5\nAnswer: 5"}
+{"id": "gsm8k-167", "completion": "Let's denote Brooke's current age as \\( B \\) and Seth's current age as \\( S \\).\n\nFrom the problem, we know:\n1. Seth is twice as old as Brooke: \\( S = 2B \\)\n2. In 2 years, the sum of their ages will be 28: \\( (S + 2) + (B + 2) = 28 \\)\n\nFirst, simplify the second equation:\n\\[ S + 2 + B + 2 = 28 \\]\n\\[ S + B + 4 = 28 \\]\n\\[ S + B = 24 \\]\n\nNow, substitute \\( S = 2B \\) into the equation \\( S + B = 24 \\):\n\\[ 2B + B = 24 \\]\n\\[ 3B = 24 \\]\n\\[ B = 8 \\]\n\nNow that we know Brooke's age, we can find Seth's age:\n\\[ S = 2B = 2 \\times 8 = 16 \\]\n\nAnswer: 16"}
+{"id": "gsm8k-168", "completion": "2*8=16\n16+2=18\nAnswer: 18"}
+{"id": "gsm8k-169", "completion": "20\n20\n20\n10\n10\n60\nAnswer: 100"}
+{"id": "gsm8k-170", "completion": "25\n75\n50\n25+75+50=150\nAnswer: 150"}
+{"id": "gsm8k-171", "completion": "80 * 8 = 640\n90 * 6 = 540\n3 * 10 = 30\n640 + 540 + 30 = 1210\nAnswer: 1210"}
+{"id": "gsm8k-172", "completion": "SallyThirtytwo = 8\nSallyFour = SallyThirtytwo = 8\nGrannyRed = SallyFour * 2 = 8 * 2 = 16\nSallyTwo = GrannyRed + 3 = 16 + 3 = 19\nTotalAge = SallyThirtytwo + SallyFour + GrannyRed + SallyTwo = 8 + 8 + 16 + 19 = 41\nAnswer: 41"}
+{"id": "gsm8k-173", "completion": "300*1.5=450\n200*1.5=300\n500*1.5=750\n450+300+750=1500\n1500*12=18000\nAnswer: 18000"}
+{"id": "gsm8k-174", "completion": "1.5 minutes per potato is the same as 1.5 * 60 = 90 seconds per potato\nTo peel 60 potatoes it will take 90 * 60 = 5400 seconds\nTo cut 60 potatoes it will take 5 * 60 = 300 seconds\nIt will take 5400 + 300 = 5700 seconds to prepare the potatoes\n5700 seconds is the same as 5700 / 60 = 95 minutes\n\nAnswer: 95"}
+{"id": "gsm8k-175", "completion": "Let's break down the problem step by step.\n\n1. First, we need to determine the total revenue from selling lemonade. Since they made a profit of $25, we need to find out the total revenue. Let's denote the total revenue as \\( R \\).\n\n2. The profit is calculated as the total revenue minus the total cost. The total cost includes the cost of lemons and sugar. Let's denote the total cost as \\( C \\). The profit is given as $25, so we have:\n   \\[\n   R - C = 25\n   \\]\n\n3. To find the total revenue, we need to know how many glasses of lemonade they sold. Let's denote the number of glasses sold as \\( G \\). Since each glass is sold for $0.50, the total revenue \\( R \\) is:\n   \\[\n   R = 0.50 \\times G\n   \\]\n\n4. The total cost \\( C \\) is the sum of the cost of lemons and the cost of sugar. Since they get 20 glasses per gallon, the number of gallons they made is \\( \\frac{G}{20} \\). The cost of lemons per gallon is $3 and the cost of sugar per gallon is $2, so the total cost per gallon is $5. Therefore, the total cost \\( C \\) is:\n   \\[\n   C = 5 \\times \\frac{G}{20} = \\frac{5G}{20} = \\frac{G}{4}\n   \\]\n\n5. Substituting \\( R \\) and \\( C \\) into the profit equation, we get:\n   \\[\n   0.50G - \\frac{G}{4} = 25\n   \\]\n\n6. To solve for \\( G \\), we need to combine the terms on the left side. First, we find a common denominator for the fractions:\n   \\[\n   \\frac{2G}{4} - \\frac{G}{4} = 25\n   \\]\n   \\[\n   \\frac{G}{4} = 25\n   \\]\n\n7. Solving for \\( G \\):\n   \\[\n   G = 25 \\times 4 = 100\n   \\]\n\n8. Now that we know they sold 100 glasses, we can find the total cost of lemons and sugar. The"}
+{"id": "gsm8k-176", "completion": "240 - 80 = 160\n160 - 60 = 100\nAnswer: 100"}
+{"id": "gsm8k-177", "completion": "6000 * 1/4 = 1500\n6000 * 1/3 = 2000\n6000 - 1500 - 2000 = 2500\n2500 / 2 = 1250\n1250 - 200 - 700 = 350\nAnswer: 350"}
+{"id": "gsm8k-178", "completion": "Bo has 40 crabs.\nMonic has 40 - 4 = 36 crabs.\nRani has 36 + 10 = 46 crabs.\nTotal number of crabs = 40 + 36 + 46 = 122\nAnswer: 122"}
+{"id": "gsm8k-179", "completion": "10*5=50\n10*8=80\n50+80=130\nAnswer: 130"}
+{"id": "gsm8k-180", "completion": "80 * 3/4 = 60\n80 - 60 = 20\nAnswer: 20"}
+{"id": "gsm8k-181", "completion": "Let the number of white carnations be \\( w \\).\n\nSince the number of pink calla lilies is five times the number of white carnations, we have:\n\\[ 5w = 200 \\]\n\\[ w = \\frac{200}{5} \\]\n\\[ w = 40 \\]\n\nSandra ordered four times as many red roses as white carnations, so the number of red roses is:\n\\[ 4w = 4 \\times 40 = 160 \\]\n\nTherefore, Fred must deliver:\n\\[ \\boxed{160} \\]"}
+{"id": "gsm8k-182", "completion": "Given that Jan is 30 years old, we can use the information provided to find Mark's age and then Jean's age.\n\n1. Let's denote Jan's current age as \\( J = 30 \\).\n2. Jean is two years older than Mark, so if Mark's age is \\( M \\), then Jean's age is \\( J - 2 = M + 2 \\).\n3. Two years ago, Mark's age was \\( M - 2 \\).\n4. Two years ago, Mark was 5 years older than half of Jan's age at that time. Jan's age two years ago was \\( J - 2 = 30 - 2 = 28 \\), so half of Jan's age two years ago was \\( \\frac{28}{2} = 14 \\).\n\nFrom the information given:\n\\[ M - 2 = 14 + 5 \\]\n\\[ M - 2 = 19 \\]\n\\[ M = 19 + 2 \\]\n\\[ M = 21 \\]\n\nSince Jean is two years older than Mark:\n\\[ J - 2 = 21 + 2 \\]\n\\[ J = 23 \\]\n\nAnswer: 23"}
+{"id": "gsm8k-183", "completion": "60\n57\n54\n51\n48\n45\n42\n39\n2880\n2970\nAnswer: 90"}
+{"id": "gsm8k-184", "completion": "First, let's calculate the probability of rolling a number greater than 3 on a six-sided die.\n\n1. Numbers greater than 3 on a six-sided die are 4, 5, and 6.\n2. There are 3 favorable outcomes out of 6 possible outcomes.\n3. Probability of rolling a number greater than 3 = 3/6 = 1/2 = 0.5\n\nNext, let's calculate the probability of rolling two even numbers in a row.\n\n1. The even numbers on a six-sided die are 2, 4, and 6.\n2. The probability of rolling an even number on one roll = 3/6 = 1/2 = 0.5.\n3. The probability of rolling two even numbers in a row = 0.5 * 0.5 = 0.25\n\nNow, let's find the difference in probability and express it as a percentage.\n\n1. Difference in probability = 0.5 - 0.25 = 0.25\n2. To express this difference as a percentage, we multiply by 100: 0.25 * 100 = 25\n\nAnswer: 25"}
+{"id": "gsm8k-185", "completion": "20 / 2 = 10\n20 + 10 = 30\nAnswer: 30"}
+{"id": "gsm8k-186", "completion": "Let's break down the problem step by step.\n\n1. Let the number of rats in each cage be \\( r \\).\n2. Since there are 3 cages of rats and each rat gets 6 pieces of straw, the total straw given to the rats is \\( 3 \\times r \\times 6 \\).\n3. The total straw given to the hamsters is \\( 10 \\times 5 = 50 \\) pieces.\n4. The total straw given to the rabbits is 20 pieces.\n5. The total straw distributed among all the small rodents is 160 pieces.\n\nSo, we can write the equation for the total straw as:\n\\[ 3 \\times r \\times 6 + 50 + 20 = 160 \\]\n\nSimplify the equation:\n\\[ 18r + 70 = 160 \\]\n\nSubtract 70 from both sides:\n\\[ 18r = 90 \\]\n\nDivide both sides by 18:\n\\[ r = 5 \\]\n\nSo, the number of rats in each cage is 5.\n\nAnswer: 5"}
+{"id": "gsm8k-187", "completion": "100*1.02=102\n102*1.02=104.04\n104.04*1.02=106.1208\nAnswer: 106.1208"}
+{"id": "gsm8k-188", "completion": "Let's denote the number of bags the trader bought and sold as \\( x \\).\n\n1. The cost of buying \\( x \\) bags of wheat is \\( 20x \\).\n2. The cost of transporting \\( x \\) bags is \\( 2x \\).\n3. The total cost for the trader is \\( 20x + 2x = 22x \\).\n4. The revenue from selling \\( x \\) bags at $30 each is \\( 30x \\).\n5. The profit is the revenue minus the total cost, which is given as $400. So, we can write the equation: \\( 30x - 22x = 400 \\).\n6. Simplifying the equation, we get \\( 8x = 400 \\).\n7. Solving for \\( x \\), we get \\( x = \\frac{400}{8} = 50 \\).\n\nAnswer: 50"}
+{"id": "gsm8k-189", "completion": "20.25 + 4.50 = 24.75\n24.75 - 4.50 = 20.25\n33 * 2 = 66\n20.25 + 20.25 + 66 = 106.5\n106.5 / 3 = 35.5\nAnswer: 35.5"}
+{"id": "gsm8k-190", "completion": "3 * 60 = 180\n180 * 2 = 360\nAnswer: 360"}
+{"id": "gsm8k-191", "completion": "3.5 * 10 = 35\n35 / 7 = 5\n5 / 1 = 5\nAnswer: 5"}
+{"id": "gsm8k-192", "completion": "10 trees planted per year - 2 trees chopped down per year = 8 trees net gain per year\n8 trees gained per year * 10 years = 80 trees\n50 original trees + 80 trees gained = 130 trees before any deaths\n130 trees * 30% = 39 trees die\n130 trees - 39 trees = 91 trees left\nAnswer: 91"}
+{"id": "gsm8k-193", "completion": "18\n18 / 3 = 6\n6 + 18 = 24\n24 - 18 = 6\nAnswer: 6"}
+{"id": "gsm8k-194", "completion": "5 * 2 = 10\n20 - 10 = 10\nAnswer: 10"}
+{"id": "gsm8k-195", "completion": "1.20 + 0.30 = 1.50\n1.50 * 8 = 12.00\nAnswer: 1200"}
+{"id": "gsm8k-196", "completion": "200-40*2\n200-80\n120\nAnswer: 120"}
+{"id": "gsm8k-197", "completion": "23786 - 8417 - 9092 = 6277\nAnswer: 6277"}
+{"id": "gsm8k-198", "completion": "20\n3 * 20 = 60\n60 - 20 = 40\n(60 + 40) * 2 = 200\n20 + 60 + 40 + 200 = 320\nAnswer: 320"}
+{"id": "gsm8k-199", "completion": "1. Let the number of sentences edited for Publisher A be \\( x \\).\n2. Since Mark edits an equal number of sentences for both publishers, the number of sentences edited for Publisher B is also \\( x \\).\n3. Therefore, \\( x + x = 1000 \\) sentences in total.\n4. Solving for \\( x \\):\n   \\[\n   2x = 1000\n   \\]\n   \\[\n   x = 500\n   \\]\n5. Publisher A pays 5 cents per sentence, so for 500 sentences:\n   \\[\n   500 \\times 5 = 2500 \\text{ cents}\n   \\]\n6. Publisher B pays twice as much as Publisher A, so Publisher B pays:\n   \\[\n   2 \\times 5 = 10 \\text{ cents per sentence}\n   \\]\n7. For 500 sentences at 10 cents each:\n   \\[\n   500 \\times 10 = 5000 \\text{ cents}\n   \\]\n8. Adding the earnings from both publishers:\n   \\[\n   2500 + 5000 = 7500 \\text{ cents}\n   \\]\n\nAnswer: 7500"}
+{"id": "gsm8k-200", "completion": "5 * 5 = 25\n6 * 5 = 30\n25 + 30 = 55\nAnswer: 55"}
+{"id": "gsm8k-201", "completion": "2000*52=104000\n104000+5000=109000\n109000*1.05=114450\n114450+109000=223450\nAnswer: 223450"}
+{"id": "gsm8k-202", "completion": "10 * 5 = 50\n50 * 2 = 100\nAnswer: 100"}
+{"id": "gsm8k-203", "completion": "7*2=14\n3*(2+1)=9\n14+9+8=29\nAnswer: 29"}
+{"id": "gsm8k-204", "completion": "22 + 10 = 32\n6 * 9 = 54\n2 * 6 = 12\n32 + 54 + 12 = 98\nAnswer: 98"}
+{"id": "gsm8k-205", "completion": "89+71+92+100+86=438\n438+X=93*6\n438+X=558\nX=558-438\nX=120\nAnswer: 120"}
+{"id": "gsm8k-206", "completion": "5 * 25 * 4 = 500\n2 * 60 * 3 = 360\n500 + 360 = 860\nAnswer: 860"}
+{"id": "gsm8k-207", "completion": "40g * 25 = 1000g\n80 * 40g / 2 = 1600g\n1000g + 1600g = 2600g\nAnswer: 2600"}
+{"id": "gsm8k-208", "completion": "4\n3 * 4 = 12\n5 * 12 = 60\n4 + 12 + 60 = 76\nAnswer: 76"}
+{"id": "gsm8k-209", "completion": "1. Calculate the cost of half a dozen plates:\n   1.5 * 6000 = 9000\n\n2. Calculate the cost of twenty dozen cups:\n   1200 + 9000 = 10200\n\n3. Calculate the number of cups in twenty dozen:\n   20 * 12 = 240\n\n4. Calculate the cost of each cup:\n   10200 / 240 = 42.5\n\nAnswer: 42.5"}
+{"id": "gsm8k-210", "completion": "30+2*20=70\n5*4=20\n20+10=30\n70-30=40\n40/4=10\nAnswer: 10"}
+{"id": "gsm8k-211", "completion": "Let's denote the number of red chickens as \\( r \\) and the number of white chickens as \\( w \\).\n\nFrom the problem, we know:\n1. Each red chicken produces 3 eggs a day.\n2. Each white chicken produces 5 eggs a day.\n3. Jerry collects 42 eggs a day.\n4. Jerry has two more white chickens than red chickens, so \\( w = r + 2 \\).\n\nThe total number of eggs collected per day can be expressed as:\n\\[ 3r + 5w = 42 \\]\n\nSubstituting \\( w = r + 2 \\) into the equation:\n\\[ 3r + 5(r + 2) = 42 \\]\n\nExpanding and simplifying:\n\\[ 3r + 5r + 10 = 42 \\]\n\\[ 8r + 10 = 42 \\]\n\nSubtract 10 from both sides:\n\\[ 8r = 32 \\]\n\nDivide by 8:\n\\[ r = 4 \\]\n\nAnswer: 4"}
+{"id": "gsm8k-212", "completion": "1.5+6=7.5\n7.5*2=15\n15/3=5\nAnswer: 5"}
+{"id": "gsm8k-213", "completion": "100 + 50 = 150\n100 + 150 + x = 500\nx = 500 - 250\nx = 250\nAnswer: 250"}
+{"id": "gsm8k-214", "completion": "Let's denote the current amount of water in the big pool as \\( B \\) gallons and in the small pool as \\( S \\) gallons. The leak rate is 4 gallons per minute for both pools.\n\n4 minutes ago, the big pool had \\( B + 4 \\times 4 = B + 16 \\) gallons, and the small pool had \\( S + 4 \\times 4 = S + 16 \\) gallons. According to the problem, 4 minutes ago, the big pool had twice as much water as the small pool:\n\n\\[ B + 16 = 2(S + 16) \\]\n\nNow, the big pool has four times as much water as the small pool:\n\n\\[ B = 4S \\]\n\nWe can substitute \\( B = 4S \\) into the first equation:\n\n\\[ 4S + 16 = 2(S + 16) \\]\n\nExpanding and simplifying:\n\n\\[ 4S + 16 = 2S + 32 \\]\n\\[ 4S - 2S = 32 - 16 \\]\n\\[ 2S = 16 \\]\n\\[ S = 8 \\]\n\nSo, the small pool now has 8 gallons of water.\n\nAnswer: 8"}
+{"id": "gsm8k-215", "completion": "320.00 + 32.00 = 352.00\n352.00 / 8.00 = 44\nAnswer: 44"}
+{"id": "gsm8k-216", "completion": "2000 * 1.10 = 2200\n2200 - 165 * 12 = 2200 - 1980 = 220\nAnswer: 220"}
+{"id": "gsm8k-217", "completion": "4\n4 + 7 = 11\n4 + 11 = 15\nAnswer: 15"}
+{"id": "gsm8k-218", "completion": "Harriet's age now: 21\nZack's age now: 21 * 2 = 42\nAdrian's age now: 21 * 3 = 63\nHarriet's age in 3 years: 21 + 3 = 24\nZack's age in 3 years: 42 + 3 = 45\nAdrian's age in 3 years: 63 + 3 = 66\nSum of their ages in 3 years: 24 + 45 + 66 = 135\nAverage age in 3 years: 135 / 3 = 45\nAnswer: 45"}
+{"id": "gsm8k-219", "completion": "68\n0.5 * 68 = 34\n34 + 10 = 44\n68 + 17 = 85\n251 - 68 - 44 - 85 = 54\nAnswer: 54"}
+{"id": "gsm8k-220", "completion": "10 * 3 = 30\n5 * 8 = 40\n30 + 40 = 70\nAnswer: 70"}
+{"id": "gsm8k-221", "completion": "120 - 90 = 30\n30 * 2 = 60\n30 + 60 = 90\nAnswer: 90"}
+{"id": "gsm8k-222", "completion": "90\n90-40\n50\n90+50\n140\nAnswer: 140"}
+{"id": "gsm8k-223", "completion": "15000 / 3 = 5000\n15000 + 5000 = 20000\nAnswer: 20000"}
+{"id": "gsm8k-224", "completion": "30 * 3 = 90\n18 * 5 = 90\n90 + 90 = 180\nAnswer: 180"}
+{"id": "gsm8k-225", "completion": "6\n6/2\n12\nAnswer: 12"}
+{"id": "gsm8k-226", "completion": "30 + 20 + 40 = 90\n90 - 8 = 82\n20 + 14 = 34\n82 + 34 = 116\n8 / 116 * 100 = 6.901023588989437\n6.901023588989437 rounded to the nearest integer is 7\nAnswer: 7"}
+{"id": "gsm8k-227", "completion": "6.50\n2.00\n1.00\n1.00\n0.25\n0.25\n3.00\n6.50 + 2.00 + 1.00 + 1.00 + 0.25 + 0.25 + 3.00 = 14.00\n14.00 - 5.00 = 9.00\nAnswer: 9.00"}
+{"id": "gsm8k-228", "completion": "4 * 0.5 = 2\n4 + 2 = 6\n360 / 6 = 60\n60 / 60 = 1\nAnswer: 1"}
+{"id": "gsm8k-229", "completion": "120 * 0.30 = 36\n120 - 36 = 84\n84 * (3/4) = 63\n84 - 63 = 21\nAnswer: 21"}
+{"id": "gsm8k-230", "completion": "12 * 20000 = 240000\n240000 * 0.1 = 24000\n240000 + 24000 + 12 * 1000 = 276000\nAnswer: 276000"}
+{"id": "gsm8k-231", "completion": "20 + 5 = 25\n25 * 2 = 50\nAnswer: 50"}
+{"id": "gsm8k-232", "completion": "50/2=25\n25+50=75\nAnswer: 75"}
+{"id": "gsm8k-233", "completion": "36 / 3 = 12\n36 / 3 = 12\n36 - 12 - 12 = 12\nAnswer: 12"}
+{"id": "gsm8k-234", "completion": "Step 1: Calculate how many tomatoes Steve's girlfriend eats per day.\n\\[ \\text{Tomatoes per day for girlfriend} = \\frac{6}{2} = 3 \\]\n\nStep 2: Calculate the total number of tomatoes they eat together per day.\n\\[ \\text{Total tomatoes per day} = 6 + 3 = 9 \\]\n\nStep 3: Calculate the total number of tomatoes they eat together per week.\n\\[ \\text{Total tomatoes per week} = 9 \\times 7 = 63 \\]\n\nStep 4: Calculate how many vines are needed to produce 63 tomatoes per week.\n\\[ \\text{Number of vines needed} = \\frac{63}{3} = 21 \\]\n\nAnswer: 21"}
+{"id": "gsm8k-235", "completion": "20*4=80\n80/8=10\nAnswer: 10"}
+{"id": "gsm8k-236", "completion": "25\n25-5=20\n20/5=4\n25+4=29\nAnswer: 29"}
+{"id": "gsm8k-237", "completion": "20 + 10 = 30\n30 * 3 = 90\nAnswer: 90"}
+{"id": "gsm8k-238", "completion": "20 + 5 = 25\n25 - 2 = 23\n25 + 23 + 20 = 68\nAnswer: 68"}
+{"id": "gsm8k-239", "completion": "1000*0.30=300\n1000-300=700\n700*(3/5)=420\n700-420=280\nAnswer: 280"}
+{"id": "gsm8k-240", "completion": "Let's denote the number of candies Robert has as \\( R \\).\n\nGiven that John has twice as many candies as Robert, and John has 54 candies, we can write:\n\\[ 2R = 54 \\]\n\nSolving for \\( R \\):\n\\[ R = \\frac{54}{2} = 27 \\]\n\nSo, Robert has 27 candies.\n\nJames has 6 more candies than Robert, so:\n\\[ J_{ames} = R + 6 = 27 + 6 = 33 \\]\n\nJohn has 54 candies, and we need to find how many more candies John has than James:\n\\[ 54 - 33 = 21 \\]\n\nAnswer: 21"}
+{"id": "gsm8k-241", "completion": "2\n1\n3\nAnswer: 5"}
+{"id": "gsm8k-242", "completion": "5 - 2 = 3\n3 * 2 = 6\n6 * 5 = 30\n30 / 6 = 5\n5 * 60 = 300\n300 / 60 = 5\nAnswer: 5"}
+{"id": "gsm8k-243", "completion": "15 * 30 = 450\n450 + 300 = 750\n1000 - 750 = 250\nAnswer: 250"}
+{"id": "gsm8k-244", "completion": "24 - 5 = 19\n19 - (2 * 5) = 19 - 10 = 9\n5 - 3 = 2\n27 - 9 = 18\n18 - 2 = 16\n\nAnswer: 16"}
+{"id": "gsm8k-245", "completion": "4 + 32 = 36\n36 / 2 = 18\n18 / 2 = 9\nAnswer: 9"}
+{"id": "gsm8k-246", "completion": "250*6=1500\n1500*4=6000\n6000*5=30000\n30000*0.9=27000\nAnswer: 27000"}
+{"id": "gsm8k-247", "completion": "12\n43\n15\n4\n22\n12+43+15+4+22=96\n96/3=32\nAnswer: 32"}
+{"id": "gsm8k-248", "completion": "4 * 50 = 200\n200 * 1.50 = 300\nAnswer: 300"}
+{"id": "gsm8k-249", "completion": "4 * 5 = 20\n20 + 26 = 46\n5 + 13 = 18\n46 - 18 = 28\n28 * 200 = 5600\nAnswer: 5600"}
+{"id": "gsm8k-250", "completion": "20 * 3 = 60\n60 * 0.5 = 30\n30 - 15 - 12 = 3\n3 * 0.5 = 1.5\nAnswer: 3"}
+{"id": "gsm8k-251", "completion": "61 - 9 = 52\n52 + 18 = 70\nAnswer: 70"}
+{"id": "gsm8k-252", "completion": "10 + 15 = 25\n15 - 3 = 12\n12 * 3 = 36\n10 + 36 + 12 + 15 = 73\nAnswer: 73"}
+{"id": "gsm8k-253", "completion": "3 * 4 + 6 = 12 + 6 = 18\nAnswer: 18"}
+{"id": "gsm8k-254", "completion": "30 * (1 - 0.3) = 21\n21 * 4 = 84\nAnswer: 84"}
+{"id": "gsm8k-255", "completion": "10*20=200\n200+40=240\n240/20=12\n12+4=16\n16*8=128\n\nAnswer: 128"}
+{"id": "gsm8k-256", "completion": "100 * 0.01 = 1\n40 * 0.05 = 2\n20 * 0.10 = 2\n40 * 1.00 = 40\n1 + 2 + 2 + 40 = 45\nAnswer: 45"}
+{"id": "gsm8k-257", "completion": "10 * 400 = 4000\n200 / 10 = 20\n4000 * 20 = 80000\n80000 * 0.3 = 24000\n80000 - 24000 = 56000\nAnswer: 56000"}
+{"id": "gsm8k-258", "completion": "0.50 * 8 = 4\n4 + 2 = 6\nAnswer: 6"}
+{"id": "gsm8k-259", "completion": "52+8=60\n60*2=120\n120+4=124\n124/2=62\n60+124=184\n184/2=92\nAnswer: 184"}
+{"id": "gsm8k-260", "completion": "2*12=24\n36/12*2=6\n30/12*2=5\n6+5=11\nAnswer: 11"}
+{"id": "gsm8k-261", "completion": "9300 * 2 / 3 = 6200\nAnswer: 6200"}
+{"id": "gsm8k-262", "completion": "5 * 50 = 250\n250 + 20 = 270\nAnswer: 270"}
+{"id": "gsm8k-263", "completion": "6 / 2 = 3\n3 * 2 = 6\n6 + 5 = 11\n11 - 3 = 8\n\nAnswer: 8"}
+{"id": "gsm8k-264", "completion": "100\n25 + 100 = 125\n125 + 50 = 175\n100 + 125 + 175 = 400\nAnswer: 400"}
+{"id": "gsm8k-265", "completion": "350000*0.05=17500\n350000*0.12=42000\n350000+17500+42000=389500\n400000-389500=10500\nAnswer: 10500"}
+{"id": "gsm8k-266", "completion": "400000 * 0.03 = 12000\n400000 * 0.05 = 20000\n400000 - 12000 - 20000 - 250000 = 118000\nAnswer: 118000"}
+{"id": "gsm8k-267", "completion": "20\n20 * 0.4 = 8\n20 + 8 = 28\n28 - 5 = 23\n20 + 28 + 23 = 71\nAnswer: 71"}
+{"id": "gsm8k-268", "completion": "50*5=250\n15*75=1125\n250+1125=1375\nAnswer: 1375"}
+{"id": "gsm8k-269", "completion": "16 / 2 = 8\n8 / 2 = 4\nAnswer: 4"}
+{"id": "gsm8k-270", "completion": "300\n300 + 12 = 312\n300 / 2 = 150\n300 + 312 + 150 = 762\nAnswer: 762"}
+{"id": "gsm8k-271", "completion": "2 * 3 = 6\n6 * 2 = 12\n2 * 4 = 8\n12 + 8 = 20\nAnswer: 20"}
+{"id": "gsm8k-272", "completion": "4.20\n9.45\n1.35\n4.20 + 9.45 + 1.35 = 15.00\n20.00 - 15.00 = 5.00\nAnswer: 500"}
+{"id": "gsm8k-273", "completion": "900 / 10 = 90\n90 * 2 = 180\n1800 - 900 - 180 - 180 = 540\n540 / 2 = 270\nAnswer: 270"}
+{"id": "gsm8k-274", "completion": "20 * 40 = 800\n80 * 30 = 2400\n800 + 2400 = 3200\nAnswer: 3200"}
+{"id": "gsm8k-275", "completion": "54\n2 * 54 = 108\n108 / 3 = 36\n54 + 6 = 60\n60 * 4/5 = 48\n36 + 48 = 84\nAnswer: 84"}
+{"id": "gsm8k-276", "completion": "80 * 2/5 = 32\n80 - 32 = 48\n48 * 1/2 = 24\n48 - 24 = 24\n24 * 5/8 = 15\n24 - 15 = 9\nAnswer: 9"}
+{"id": "gsm8k-277", "completion": "3*30=90\n10*15=150\n90+150=240\n240/60=4\nAnswer: 4"}
+{"id": "gsm8k-278", "completion": "20\n20 + 10 + 10\n40\n\nAnswer: 40"}
+{"id": "gsm8k-279", "completion": "Let's denote Sam's current age as \\( S \\) and Ruby's current age as \\( R \\).\n\nFrom the problem, we have two key pieces of information:\n1. Ruby is 6 times older than Sam: \\( R = 6S \\)\n2. In 9 years, Ruby will be 3 times as old as Sam: \\( R + 9 = 3(S + 9) \\)\n\nFirst, we substitute the expression for \\( R \\) from the first equation into the second equation:\n\\[ 6S + 9 = 3(S + 9) \\]\n\nNext, we expand the right side of the equation:\n\\[ 6S + 9 = 3S + 27 \\]\n\nThen, we isolate \\( S \\) by subtracting \\( 3S \\) from both sides:\n\\[ 3S + 9 = 27 \\]\n\nNext, we subtract 9 from both sides:\n\\[ 3S = 18 \\]\n\nFinally, we solve for \\( S \\) by dividing both sides by 3:\n\\[ S = 6 \\]\n\nSo, Sam is currently 6 years old.\n\nAnswer: 6"}
+{"id": "gsm8k-280", "completion": "20 * 0.25 = 5\n4 * 0.50 = 2\n5 + 2 = 7\nAnswer: 7"}
+{"id": "gsm8k-281", "completion": "70 * 2 = 140\n40 * 140 = 5600\n60 * 70 = 4200\n5600 + 4200 = 9800\n9800 / 2 = 4900\nAnswer: 4900"}
+{"id": "gsm8k-282", "completion": "12 team members * 2 guests each = 24 guests\n12 team members + 3 coaches + 24 guests = 39 people\n39 people / 3 people per pizza = 13 pizzas\n13 pizzas * $15 per pizza = $195\nAnswer: 195"}
+{"id": "gsm8k-283", "completion": "8 * 1 = 8\n25 - 8 = 17\n17 / 0.25 = 68\nAnswer: 68"}
+{"id": "gsm8k-284", "completion": "20*2=40\n40*2=80\n60*2=120\n40+80+120=240\n20+40+60=120\n240+120=360\nAnswer: 360"}
+{"id": "gsm8k-285", "completion": "9 * 2 = 18\n18 + 3 = 21\nAnswer: 21"}
+{"id": "gsm8k-286", "completion": "5 * 25 = 125\n2 * 10 = 20\n125 + 20 = 145\n145 - 55 = 90\nAnswer: 90"}
+{"id": "gsm8k-287", "completion": "3 * 8 = 24\n2 * 6 = 12\n24 + 12 = 36\n76 - 36 = 40\n40 / 5 = 8\n8 rows of 5 stars\n\nAnswer: 8"}
+{"id": "gsm8k-288", "completion": "80*75=6000\n2000/6000=0.3333333333333333\n1/0.3333333333333333=3\nAnswer: 3"}
+{"id": "gsm8k-289", "completion": "60/2=30\n480/30=16\nAnswer: 16"}
+{"id": "gsm8k-290", "completion": "Step 1: Calculate the number of medals Izzy has.\nIzzy's medals = Ali's medals - 5\nIzzy's medals = 22 - 5\nIzzy's medals = 17\n\nStep 2: Calculate the total number of medals Ali and Izzy have together.\nTotal medals = Ali's medals + Izzy's medals\nTotal medals = 22 + 17\nTotal medals = 39\n\nStep 3: Determine the total number of medals given out for counting.\nTotal given out = Total medals / 10\nTotal given out = 39 / 10\nTotal given out = 3.9\n\nAnswer: 390"}
+{"id": "gsm8k-291", "completion": "4 adults * 6 chocolate bars/adult = 24 chocolate bars\n8 packets * 5 chocolate bars/packet = 40 chocolate bars total\n40 chocolate bars - 24 chocolate bars = 16 chocolate bars left for children\n8 children * 6 chocolate bars/child = 48 chocolate bars needed for children\n48 chocolate bars needed - 16 chocolate bars available = -32 (This negative value is due to an initial miscalculation, we should focus on the available 16 bars)\n16 chocolate bars / 8 children = 2 chocolate bars/child\nAnswer: 2"}
+{"id": "gsm8k-292", "completion": "First, calculate the total time Susan works in minutes:\nFrom 8 a.m. to 11 a.m. is 3 hours, which is 180 minutes. She pauses for half an hour, which is 30 minutes. So, the working time is 180 - 30 = 150 minutes.\n\nNext, calculate how many 10-minute intervals are in 150 minutes:\n150 / 10 = 15 intervals.\n\nNow, calculate how much she earns:\n15 intervals * $5 per interval = $75.\n\nAnswer: 75"}
+{"id": "gsm8k-293", "completion": "21 - 3 = 18\n18 * 2 = 36\n21 + 18 + 36 = 75\n75 + 3 = 78\nAnswer: 78"}
+{"id": "gsm8k-294", "completion": "15\n8\n8/2=4\n8+4=12\n15-12=3\nAnswer: 3"}
+{"id": "gsm8k-295", "completion": "100\n50\n20\n100 + 20 = 120\n50 - 10 = 40\n20 * 2 = 40\n100 + 50 + 20 + 120 + 40 + 40 = 370\nAnswer: 370"}
+{"id": "gsm8k-296", "completion": "5*0.2*2=2\n2*7=14\n42/14=3\nAnswer: 3"}
+{"id": "gsm8k-297", "completion": "120\n20\n15\n12\n18\n20+15+12+18=65\n65\n120-65=55\nAnswer: 55"}
+{"id": "gsm8k-298", "completion": "200\n250\n300\n350\n400\nAnswer: 400"}
+{"id": "gsm8k-299", "completion": "30*2=60\n60*5=300\n300*50=15000\n15000*2=30000\n150*12=1800\n30000+1800=31800\nAnswer: 31800"}
+{"id": "gsm8k-300", "completion": "23 + 16 = 39\n39 * 2 = 78\nAnswer: 78"}
+{"id": "gsm8k-301", "completion": "1\n2\n4\n8\n16\n32\nAnswer: 32"}
+{"id": "gsm8k-302", "completion": "50.00\n50.00/2.00\n25.00\n25.00+10.00\n35.00\nAnswer: 35"}
+{"id": "gsm8k-303", "completion": "250 - 50 = 200 books sold in total\n200 - 45 = 155 books sold in the first and third years combined\n45 / 2 = 22.5\n155 - 22.5 = 132.5 books sold in the first year\n132.5 - 45 = 87.5 books sold in the third year\n22.5 * 20 = 450$\nAnswer: 450"}
+{"id": "gsm8k-304", "completion": "10 * 10 = 100\n100 * 5 = 500\n500 + 300 = 800\n800 * 4 = 3200\nAnswer: 3200"}
+{"id": "gsm8k-305", "completion": "20 * 0.8 = 16\n20 - 16 = 4\nAnswer: 4"}
+{"id": "gsm8k-306", "completion": "60*2/3=40\n60-40=20\n20/2=10\nAnswer: 10"}
+{"id": "gsm8k-307", "completion": "8/4=2\n2*8=16\n16/2=8\nAnswer: 8"}
+{"id": "gsm8k-308", "completion": "13-11=2\n2*2=4\n0.5*4=2\n4+2=6\nAnswer: 6"}
+{"id": "gsm8k-309", "completion": "3\n1\n2\n1\n3\n1\n2\n1\n3\n1\n2\n1\n3\n1\n2\n1\n6\nAnswer: 6"}
+{"id": "gsm8k-310", "completion": "6 * 100 = 600\n3 * 50 = 150\n5 * 100 = 500\n500 + 700 = 1200\n6000 - 600 - 150 - 1200 - 2000 = 1050\nAnswer: 1050"}
+{"id": "gsm8k-311", "completion": "3 * 3 = 9\n2 * 2 = 4\n9 + 4 = 13\n13 * 7 = 91\nAnswer: 91"}
+{"id": "gsm8k-312", "completion": "Quinn = 30\nJane = Quinn - 3 = 30 - 3 = 27\nTrent = Jane + 5 = 27 + 5 = 32\nAnswer: 32"}
+{"id": "gsm8k-313", "completion": "1. First, determine Cera's age six years ago:\n   \\[\n   46 - 6 = 40\n   \\]\n   So, Cera was 40 years old six years ago.\n\n2. According to the problem, six years ago, Noah was half as old as Cera:\n   \\[\n   \\text{Noah's age six years ago} = \\frac{40}{2} = 20\n   \\]\n   So, Noah was 20 years old six years ago.\n\n3. Calculate Noah's current age:\n   \\[\n   20 + 6 = 26\n   \\]\n   Noah is currently 26 years old.\n\n4. Six years ago, the population of Chile was 3000 times Noah's age at that time:\n   \\[\n   3000 \\times 20 = 60000\n   \\]\n   So, the population of Chile six years ago was 60000.\n\n5. The current population of Chile is twice the population six years ago:\n   \\[\n   60000 \\times 2 = 120000\n   \\]\n\nAnswer: 120000"}
+{"id": "gsm8k-314", "completion": "Let's denote the number of players on the defense as \\(D\\).\n\nGiven that there are twice as many players on the offense as there is on the defense, the number of players on the offense is \\(2D\\).\n\nAlso, there are half the number of players on the special teams as there is on the defense, so the number of players on the special teams is \\(\\frac{1}{2}D\\).\n\nThe total number of players is the sum of the players on the defense, offense, and special teams, which is given as 105. Therefore, we can write the equation:\n\n\\[D + 2D + \\frac{1}{2}D = 105\\]\n\nCombining like terms, we get:\n\n\\[3.5D = 105\\]\n\nTo find \\(D\\), we divide both sides by 3.5:\n\n\\[D = \\frac{105}{3.5} = 30\\]\n\nAnswer: 30"}
+{"id": "gsm8k-315", "completion": "2 * 6 = 12\n3 * 4 = 12\n12 + 12 = 24\n24 - 8 = 16\n8 / 4 = 2\n16 - 2 = 14\nAnswer: 14"}
+{"id": "gsm8k-316", "completion": "20 + 50 = 70\n20 * (2/5) = 8\n70 + 8 = 78\n78 * 2 = 156\nAnswer: 156"}
+{"id": "gsm8k-317", "completion": "6 * 4 * 5 = 120\n120 * 0.1 = 12\nAnswer: 12"}
+{"id": "gsm8k-318", "completion": "30\n3 * 30 = 90\n30 / 10 = 3\n30 + 90 + 3 = 123\nAnswer: 123"}
+{"id": "gsm8k-319", "completion": "1\n3 / 1 = 3\n45 / 3 = 15\n15 * 1 = 15\nAnswer: 15"}
+{"id": "gsm8k-320", "completion": "25+15=40\n40*(1/4)=10\n40-10=30\n30-22=8\nAnswer: 8"}
+{"id": "gsm8k-321", "completion": "0.5 * 4 = 2\n2 - 1 = 1\nAnswer: 1"}
+{"id": "gsm8k-322", "completion": "3x + 2 = 26\n3x = 24\nx = 8\nJam has 8 pencils per box and 2 loose pencils.\n\nTotal pencils Jam has: 26\nTotal pencils Meg has: 46\nTotal pencils Jam and Meg have together: 26 + 46 = 72\n\n72 / 8 = 9\nThey need 9 boxes to store all their pencils.\n\nAnswer: 9"}
+{"id": "gsm8k-323", "completion": "65 / 13 = 5\n5 * 12 = 60\n60 + 15 = 75\nAnswer: 75"}
+{"id": "gsm8k-324", "completion": "2 * 7 = 14\nAnswer: 14"}
+{"id": "gsm8k-325", "completion": "100*2/5=40\n100-40=60\n2000+400=2400\n40*2000=80000\n60*2400=144000\n80000+144000=224000\nAnswer: 224000"}
+{"id": "gsm8k-326", "completion": "Let's denote the number of people who got on the bus at the terminal as \\( x \\).\n\n1. At the first bus stop, 5 more people got in, so the number of people on the bus became \\( x + 5 \\).\n2. At the second bus stop, 7 people got down, and 8 more got in. So, the number of people on the bus became \\( (x + 5) - 7 + 8 \\).\n3. Simplifying the expression, we get \\( x + 6 \\).\n4. We know that at the third stop, there were a total of 20 people on the bus. Therefore, \\( x + 6 = 20 \\).\n5. Solving for \\( x \\), we subtract 6 from both sides: \\( x = 20 - 6 \\).\n6. This gives us \\( x = 14 \\).\n\nAnswer: 14"}
+{"id": "gsm8k-327", "completion": "24 - 2 = 22\n22 - 14 = 8\n14 * 2 = 28\n8 + 28 = 36\n36 - 3 = 33\n33 - 2 = 31\nAnswer: 31"}
+{"id": "gsm8k-328", "completion": "100 - 60 = 40\n40 * 3 = 120\n120 / 60 = 2\nAnswer: 2"}
+{"id": "gsm8k-329", "completion": "7\n+10\n17\n-3\n14\nAnswer: 14"}
+{"id": "gsm8k-330", "completion": "80 / 20 = 4\n4 * 1 = 4\n43 - 4 = 39\n4 * 2 = 8\n39 - 8 = 31\nAnswer: 31"}
+{"id": "gsm8k-331", "completion": "Step 1: Calculate the annual gross pay for Job A\n15 * 2000 = 30000\n\nStep 2: Calculate the total tax for Job A\n30000 * 0.20 = 6000\n\nStep 3: Calculate the net pay for Job A\n30000 - 6000 = 24000\n\nStep 4: Calculate the net income after property tax for Job B\n42000 - 6000 = 36000\n\nStep 5: Calculate the total tax for Job B\n36000 * 0.10 = 3600\n\nStep 6: Calculate the net pay for Job B\n36000 - 3600 = 32400\n\nStep 7: Determine the difference in net pay between the two jobs\n32400 - 24000 = 8400\n\nAnswer: 8400"}
+{"id": "gsm8k-332", "completion": "220 * 0.4 = 88\n88 * 0.5 = 44\nAnswer: 44"}
+{"id": "gsm8k-333", "completion": "1350\n350*6=2100\n1350+2100=3450\n1100\n250*9=2250\n1100+2250=3350\n3450-3350=100\nAnswer: 100"}
+{"id": "gsm8k-334", "completion": "8 + 10 + 1 + 5 = 24\n24 / 4 = 6\nAnswer: 6"}
+{"id": "gsm8k-335", "completion": "30*8=240\n240+70=310\nAnswer: 310"}
+{"id": "gsm8k-336", "completion": "8 * 8 = 64\n64 * 1.5 = 96\n96 * 0.75 = 72\nAnswer: 72"}
+{"id": "gsm8k-337", "completion": "2\n3 * 2 = 6\n6 / 2 = 3\n3 - 2 = 1\nAnswer: 1"}
+{"id": "gsm8k-338", "completion": "Let the number of students in each of the two larger groups be \\( x \\). Therefore, the number of students in the smallest group is \\( x - 10 \\).\n\nThe total number of students is the sum of the students in all three groups:\n\\[ x + x + (x - 10) = 200 \\]\n\nCombine like terms:\n\\[ 3x - 10 = 200 \\]\n\nAdd 10 to both sides to isolate the term with \\( x \\):\n\\[ 3x = 210 \\]\n\nDivide both sides by 3 to solve for \\( x \\):\n\\[ x = 70 \\]\n\nThe number of students in the smallest group is:\n\\[ x - 10 = 70 - 10 = 60 \\]\n\nAnswer: 60"}
+{"id": "gsm8k-339", "completion": "Let's denote the number of cows as \\( C \\) and the number of chickens as \\( H \\).\n\n1. From the problem, we know that the total number of animals is 60, so:\n\\[ C + H = 60 \\]\n\n2. We also know that the number of chickens is twice the number of cows, so:\n\\[ H = 2C \\]\n\n3. Substituting the second equation into the first equation, we get:\n\\[ C + 2C = 60 \\]\n\\[ 3C = 60 \\]\n\\[ C = 20 \\]\n\n4. Now, using \\( H = 2C \\), we find:\n\\[ H = 2 \\times 20 = 40 \\]\n\n5. Each cow has 4 legs, and each chicken has 2 legs. Therefore, the total number of legs is:\n\\[ 4C + 2H = 4 \\times 20 + 2 \\times 40 = 80 + 80 = 160 \\]\n\nAnswer: 160"}
+{"id": "gsm8k-340", "completion": "Week 1: 3 balls\nWeek 2: 3 + 1 = 4 balls\nWeek 3: 4 + 1 = 5 balls\nWeek 4: 5 + 1 = 6 balls\nAfter dropping 3 balls: 6 - 3 = 3 balls\nBalls caught by crowd: 3 - 2 = 1 ball\nFinal number of balls: 1 - 1 = 0 balls\nAnswer: 0"}
+{"id": "gsm8k-341", "completion": "50\n50\n50\n50+10=60\n50-20=30\n60+30+50+50+20=240\nAnswer: 240"}
+{"id": "gsm8k-342", "completion": "24\n24*2=48\n48+15=63\nAnswer: 63"}
+{"id": "gsm8k-343", "completion": "5000 * (1 + 1/5) = 5000 * 6/5 = 6000\n6000 * 30 = 180000\nAnswer: 180000"}
+{"id": "gsm8k-344", "completion": "4 + 5 = 9\n9 - 4 = 5\nAnswer: 5"}
+{"id": "gsm8k-345", "completion": "40*4=160\n50*3=150\n160+150=310\nAnswer: 310"}
+{"id": "gsm8k-346", "completion": "36-4*5-1*7\n=36-20-7\n=6\nAnswer: 6"}
+{"id": "gsm8k-347", "completion": "30*2=60\n60*40/100=24\n60-24=36\nAnswer: 36"}
+{"id": "gsm8k-348", "completion": "10 * 100 = 1000\n5 * 220 = 1100\n1100 - 1000 = 100\n100 / 1000 = 0.1\n0.1 * 100 = 10\nAnswer: 10"}
+{"id": "gsm8k-349", "completion": "25*4=100\n100+20=120\n120*12=1440\nAnswer: 1440"}
+{"id": "gsm8k-350", "completion": "1\n3 * 1 = 3\n3 / 2 = 1.5\n3 * 3 = 9\n9 / 2 = 4.5\n1 + 3 + 0.5 + 4.5 + 2 = 11\nAnswer: 11"}
+{"id": "gsm8k-351", "completion": "30 * 2 = 60\n30 + 60 = 90\n100 - 90 = 10\nAnswer: 10"}
+{"id": "gsm8k-352", "completion": "36 - 11 = 25\n25 - 4 = 21\nAnswer: 21"}
+{"id": "gsm8k-353", "completion": "6 / 2 = 3\n3 + 6 + 3 * 3 = 18\n18 / 0.3 = 60\n60 * 0.4 = 24\nAnswer: 24"}
+{"id": "gsm8k-354", "completion": "80\n10*20\n5*15\n10*20+5*15\n80+10*20+5*15\n80+200+75\n355\n400-355\nAnswer: 45"}
+{"id": "gsm8k-355", "completion": "6 + 5 = 11\n6 + 11 = 17\n17 * 2 = 34\nAnswer: 34"}
+{"id": "gsm8k-356", "completion": "6 * 2 = 12\n5 * 1 = 5\n12 + 5 = 17\n28 - 17 = 11\n11 + 10 = 21\nAnswer: 21"}
+{"id": "gsm8k-357", "completion": "90-5=85\n85-10=75\n75-10=65\n65-5=60\n60/5=12\n\nAnswer: 12"}
+{"id": "gsm8k-358", "completion": "5*5=25\n4*0.25=1\n25-1=24\n24*5=120\nAnswer: 120"}
+{"id": "gsm8k-359", "completion": "10.00-1.50=8.50\n8.50/2=4.25\n4.25/0.05=85\n85/2=42.5\n1.50*42.5=63.75\nAnswer: 42.5"}
+{"id": "gsm8k-360", "completion": "45 - 5 = 40\n40 / 2 = 20\nAnswer: 20"}
+{"id": "gsm8k-361", "completion": "75 + 100 = 175\n175 - 50 = 125\n125 + 175 + 125 = 425\n425 * 3 = 1275\n18000 / 1275 = 14.11764705882353\nAnswer: 14"}
+{"id": "gsm8k-362", "completion": "8 / 2 = 4\n4 + 2 = 6\n4 * 6 = 24\n3 * 4 = 12\n24 + 12 = 36\nAnswer: 36"}
+{"id": "gsm8k-363", "completion": "200+10=210\n210/70=3\n240/80=3\n3+3=6\nAnswer: 6"}
+{"id": "gsm8k-364", "completion": "96 - 43 = 53\n53 - 4 = 49\n\nAnswer: 49"}
+{"id": "gsm8k-365", "completion": "6\n6*2\n12\n6+12\n18\nAnswer: 18"}
+{"id": "gsm8k-366", "completion": "15\n18\n33\n42-33\n9\nAnswer: 9"}
+{"id": "gsm8k-367", "completion": "3\n4 * 3 - 5 = 7\n3 * 7 = 21\n3 + 7 + 21 = 31\n50 - 31 = 19\n\nAnswer: 19"}
+{"id": "gsm8k-368", "completion": "8 * 3 = 24\n24 - 14 = 10\nAnswer: 10"}
+{"id": "gsm8k-369", "completion": "20 * 44 = 880\n880 * 0.2 = 176\n880 + 176 = 1056\n5 * 2 = 10\n880 + 10 = 890\n44 / 4 = 11\n11 * 12 = 132\n890 + 132 = 1022\n1022 + 1056 = 2078\nAnswer: 2078"}
+{"id": "gsm8k-370", "completion": "400*0.20=80\n400-80=320\nAnswer: 320"}
+{"id": "gsm8k-371", "completion": "14\n14*2=28\n28/2=14\n14-6=8\n14+28+8=50\nAnswer: 50"}
+{"id": "gsm8k-372", "completion": "1\n1*2=2\n2+2=4\n4+1=5\n5+2=7\nAnswer: 7"}
+{"id": "gsm8k-373", "completion": "400000 * 0.4 = 160000\n400000 - 160000 = 240000\nAnswer: 240000"}
+{"id": "gsm8k-374", "completion": "30 / 2 = 15\n15 * 1 = 15\n15 * 2 = 30\n15 + 30 = 45\nAnswer: 45"}
+{"id": "gsm8k-375", "completion": "12 - 6 = 6\n6 * 8 = 48\nAnswer: 48"}
+{"id": "gsm8k-376", "completion": "40 / 2 = 20 pupils like blue.  \n40 - 20 = 20 pupils are remaining.  \n20 / 4 = 5 pupils like green.  \n20 - 5 = 15 pupils like yellow.  \nAnswer: 15"}
+{"id": "gsm8k-377", "completion": "56 / 4 = 14\n14 + 12 = 26\n12 * 2 = 24\n26 + 24 = 50\nAnswer: 50"}
+{"id": "gsm8k-378", "completion": "10 pairs of socks * 2 socks/pair = 20 socks\n20 socks + 15 loose socks = 35 socks\n50 socks - 35 socks = 15 socks\n\nAnswer: 15"}
+{"id": "gsm8k-379", "completion": "23\n+42\n55\n55\n-44\n11\nAnswer: 11"}
+{"id": "gsm8k-380", "completion": "3650*0.10*5/100=182.5\n3650+182.5=3832.5\n3832.5/5=766.5\nAnswer: 766.5"}
+{"id": "gsm8k-381", "completion": "14 * 8 = 112\n9 * 5 = 45\n112 - 45 = 67\nAnswer: 67"}
+{"id": "gsm8k-382", "completion": "50+80=130\n130*2=260\n80+40=120\n130+260=390\n390+120=510\nAnswer: 510"}
+{"id": "gsm8k-383", "completion": "18 / 3 = 6\n6 * 12 = 72\n72 / 72 = 1\n1 - 1 = 0\n4 * 0 = 0\n1 * 4 - 18 / (72 / 4) = 4 - 1 = 3\nAnswer: 3"}
+{"id": "gsm8k-384", "completion": "1x = total land\nx - (3/5)x = 12.8\n(2/5)x = 12.8\nx = 12.8 * (5/2)\nx = 32\n\nAnswer: 32"}
+{"id": "gsm8k-385", "completion": "52 * 0.5 = 26\n26 + 26 = 52\n52 / 2 = 26\n26 / 2 = 13\n13 + 3 = 16\nAnswer: 16"}
+{"id": "gsm8k-386", "completion": "65\n94\n81\n86\n74\n65+94+81+86+74=390\n390/5=78\n\nAnswer: 78"}
+{"id": "gsm8k-387", "completion": "6 * 2 = 12\n8 * 3 = 24\n12 + 24 = 36\nAnswer: 36"}
+{"id": "gsm8k-388", "completion": "66 / 3 = 22\n66 + 22 = 88\nAnswer: 88"}
+{"id": "gsm8k-389", "completion": "2*2=4\n9*4=36\n36-30=6\nAnswer: 6"}
+{"id": "gsm8k-390", "completion": "6 + 4 + 2 = 12\n144 / 12 = 12\nAnswer: 12"}
+{"id": "gsm8k-391", "completion": "5 + 6 = 11\n165 / 11 = 15\n15 * 5 = 75\n15 * 6 = 90\n90 - 75 = 15\nAnswer: 15"}
+{"id": "gsm8k-392", "completion": "Step 1: Calculate the monthly cost of Netflix.\nNetflix cost = $10\n\nStep 2: Calculate the monthly cost of Hulu before the discount.\nHulu cost = $10\n\nStep 3: Calculate the monthly cost of Disney Plus before the discount.\nDisney Plus cost = $10\n\nStep 4: Calculate the total monthly cost of Hulu and Disney Plus before the discount.\nTotal cost before discount = Hulu cost + Disney Plus cost\nTotal cost before discount = $10 + $10 = $20\n\nStep 5: Calculate the discount on Hulu and Disney Plus.\nDiscount = 20% of $20\nDiscount = 0.20 * $20 = $4\n\nStep 6: Calculate the total monthly cost of Hulu and Disney Plus after the discount.\nTotal cost after discount = Total cost before discount - Discount\nTotal cost after discount = $20 - $4 = $16\n\nStep 7: Calculate the total monthly cost of all streaming services.\nTotal streaming cost = Netflix cost + Total cost after discount\nTotal streaming cost = $10 + $16 = $26\n\nStep 8: Calculate the monthly cost of the cable package.\nCable cost = $60\n\nStep 9: Calculate the monthly savings by cancelling the cable package.\nMonthly savings = Cable cost - Total streaming cost\nMonthly savings = $60 - $26 = $34\n\nAnswer: 34"}
+{"id": "gsm8k-393", "completion": "4 hours writing a song is 4 * 60 = 240 minutes\nHalf of 240 minutes is 240 / 2 = 120 minutes recording\nTotal work time is 240 + 120 + 90 = 450 minutes\nTime spent editing as a percentage of total work time is 90 / 450 * 100 = 20\nAnswer: 20"}
+{"id": "gsm8k-394", "completion": "6 * 6 = 36\n2 * 36 = 72\n72 + 20 = 92\nAnswer: 92"}
+{"id": "gsm8k-395", "completion": "20 + (2 * 15) = 50\n50 - 24 - 5 = 21\n21 + 17 = 38\nAnswer: 38"}
+{"id": "gsm8k-396", "completion": "12 * 1/3 = 4\n12 * 1/4 = 3\n4 + 3 + 2 = 9\n12 - 9 = 3\nAnswer: 3"}
+{"id": "gsm8k-397", "completion": "50\n10*10\n10*20\n300-150\n150/10\n15\nAnswer: 15"}
+{"id": "gsm8k-398", "completion": "90/3=30\n30*2-12=48\n90+30+48=168\nAnswer: 168"}
+{"id": "gsm8k-399", "completion": "30 + 5 = 35\n35 + 7 = 42\n42 - 30 = 12\nAnswer: 12"}
+{"id": "gsm8k-400", "completion": "8 * 3 = 24\n24 * 2 = 48\nAnswer: 48"}
+{"id": "gsm8k-401", "completion": "4\n6\n24\n50\n1200\n4800\n57600\nAnswer: 57600"}
+{"id": "gsm8k-402", "completion": "3 * 4 = 12\n1 * 4 = 4\n12 / 2 = 6\n4 / 2 = 2\n6 - 2 = 4\nAnswer: 4"}
+{"id": "gsm8k-403", "completion": "900 * 8 = 7200\n7200 / 1000 = 7.2\n7.2 * 30 = 216\n8 - 5 = 3\n900 * 3 = 2700\n2700 / 1000 = 2.7\n2.7 * 30 = 81\n216 - 81 = 135\nAnswer: 135"}
+{"id": "gsm8k-404", "completion": "2 * 17 = 34\n36 / 2 = 18\n34 + 36 + 18 = 88\n88 / 4 = 22\nAnswer: 22"}
+{"id": "gsm8k-405", "completion": "1. First, calculate the number of sandwiches needed to serve 20 people:\n   \\[\n   \\text{Number of sandwiches} = \\frac{20 \\text{ people}}{4 \\text{ people per sandwich}} = 5 \\text{ sandwiches}\n   \\]\n\n2. Next, determine the total amount of meat needed:\n   \\[\n   \\text{Total meat needed} = 5 \\text{ sandwiches} \\times 1 \\text{ pound per sandwich} = 5 \\text{ pounds}\n   \\]\n\n3. Calculate the total cost of the meat:\n   \\[\n   \\text{Cost of meat} = 5 \\text{ pounds} \\times \\$7.00 \\text{ per pound} = \\$35.00\n   \\]\n\n4. Determine the total amount of cheese needed:\n   \\[\n   \\text{Total cheese needed} = 5 \\text{ sandwiches} \\times 1 \\text{ pound per sandwich} = 5 \\text{ pounds}\n   \\]\n\n5. Calculate the total cost of the cheese:\n   \\[\n   \\text{Cost of cheese} = 5 \\text{ pounds} \\times \\$3.00 \\text{ per pound} = \\$15.00\n   \\]\n\n6. Add the cost of the meat and cheese to find the total cost:\n   \\[\n   \\text{Total cost} = \\$35.00 + \\$15.00 = \\$50.00\n   \\]\n\nAnswer: 50"}
+{"id": "gsm8k-406", "completion": "2 * 40 = 80\n80 + 60 = 140\n40 - 40 / 2 = 20\n140 + 20 = 160\nAnswer: 160"}
+{"id": "gsm8k-407", "completion": "10000 / 2 = 5000\n5000 + 1000 = 6000\n6000 + 2000 = 8000\n10000 - 8000 = 2000\n\nAnswer: 2000"}
+{"id": "gsm8k-408", "completion": "45*200=9000\n9000/300=30\n30-10=20\n60-20=40\nAnswer: 40"}
+{"id": "gsm8k-409", "completion": "40*15*40=24000\n40-40*1/4=30\n30*15*40=18000\n24000+18000=42000\nAnswer: 42000"}
+{"id": "gsm8k-410", "completion": "3\n1.5\n1\n0.25*4\n6\n1.5\n1\n1\n0.25\n3\n3.5\n3.5\n3\n0.5\n3\nAnswer: 6"}
+{"id": "gsm8k-411", "completion": "400*2=800\n400+800=1200\n1200*.2=-240\n1200-240=960\n960+150=1110\nAnswer: 1110"}
+{"id": "gsm8k-412", "completion": "2*30=60\n60/12=5\nAnswer: 5"}
+{"id": "gsm8k-413", "completion": "First, we calculate the number of candles that will explode. Since Marcy markets her candles as 99% guaranteed not to explode, this means 1% of the candles will explode. We calculate 1% of 50000 candles as follows:\n\n1% of 50000 = 0.01 * 50000 = 500\n\nSo, 500 candles will explode.\n\nNext, we need to find out how many of these exploding candles also have the defect that makes them smell like wet dog. We know that 5% of the more dangerous candles (which we assume are the ones that could potentially explode) also have this defect. Therefore, we calculate 5% of 500:\n\n5% of 500 = 0.05 * 500 = 25\n\nSo, 25 of the candles will both smell like wet dog and explode.\n\nAnswer: 25"}
+{"id": "gsm8k-414", "completion": "20 * 0.30 = 6\n20 - 6 = 14\n14 * 4 = 56\nAnswer: 56"}
+{"id": "gsm8k-415", "completion": "30\n30/2\n30 + 15\nx = 500 - (30 + 15 + 60 + 45)\nx = 500 - 150\nx = 350 - 60 - 45\nx = 245\nAnswer: 245"}
+{"id": "gsm8k-416", "completion": "Let's denote the number of camels as \\( c \\) and the number of dromedaries as \\( d \\).\n\nFrom the problem, we have two equations:\n1. The total number of heads: \\( c + d = 180 \\)\n2. The total number of humps: \\( 2c + d = 304 \\)\n\nWe can solve these equations step by step.\n\nFirst, we can express \\( d \\) from the first equation:\n\\[ d = 180 - c \\]\n\nNext, we substitute \\( d \\) in the second equation:\n\\[ 2c + (180 - c) = 304 \\]\n\\[ 2c + 180 - c = 304 \\]\n\\[ c + 180 = 304 \\]\n\\[ c = 304 - 180 \\]\n\\[ c = 124 \\]\n\nNow that we have \\( c = 124 \\), we can find \\( d \\):\n\\[ d = 180 - c \\]\n\\[ d = 180 - 124 \\]\n\\[ d = 56 \\]\n\nSo, the number of dromedaries is \\( 56 \\).\n\nAnswer: 56"}
+{"id": "gsm8k-417", "completion": "200 * 4 = 800\n800 * 0.3 = 240\n240 + 800 = 1040\n300 * 7 = 2100\n1040 + 2100 = 3140\nAnswer: 3140"}
+{"id": "gsm8k-418", "completion": "Let's denote the size of Timothy's locker as \\( T \\) cubic inches, Zack's locker as \\( Z \\) cubic inches, and Peter's locker as \\( P \\) cubic inches.\n\nGiven:\n1. \\( P = 5 \\) cubic inches\n2. \\( P = \\frac{1}{4}Z \\)\n3. \\( Z = \\frac{1}{2}T \\)\n\nFirst, we solve for \\( Z \\) using the information about Peter's locker:\n\\[ P = \\frac{1}{4}Z \\]\n\\[ 5 = \\frac{1}{4}Z \\]\n\\[ Z = 5 \\times 4 \\]\n\\[ Z = 20 \\]\n\nNext, we solve for \\( T \\) using the information about Zack's locker:\n\\[ Z = \\frac{1}{2}T \\]\n\\[ 20 = \\frac{1}{2}T \\]\n\\[ T = 20 \\times 2 \\]\n\\[ T = 40 \\]\n\nAnswer: 40"}
+{"id": "gsm8k-419", "completion": "10000-4000=6000\n6000-3000=3000\nAnswer: 3000"}
+{"id": "gsm8k-420", "completion": "4000\n4000*2\n8000\n4000+8000\n12000\n12000+5000\n17000\nAnswer: 17000"}
+{"id": "gsm8k-421", "completion": "50 - 5 * 4 = 30\n30 * (3/5) = 18\n30 - 18 = 12\nAnswer: 12"}
+{"id": "gsm8k-422", "completion": "8*6=48\n12*(8*12-6)=12*90=1080\n14*(12*24-8*12-8*12)=14*24=336\n48+1080+336=1464\nAnswer: 1464"}
+{"id": "gsm8k-423", "completion": "jogger_jeans_cost = tattered_jeans_cost - 6\njogger_jeans_cost = 28 - 6\njogger_jeans_cost = 22\n\ntotal_savings = 6\n\nsavings_from_jogger = total_savings * 1/3\nsavings_from_tattered = total_savings - savings_from_jogger\n\noriginal_jogger_jeans_cost = jogger_jeans_cost + savings_from_jogger\noriginal_tattered_jeans_cost = tattered_jeans_cost - savings_from_tattered\n\noriginal_cost_difference = original_jogger_jeans_cost - original_tattered_jeans_cost\noriginal_cost_difference = 22 + (6 - 2) - (28 - 2)\noriginal_cost_difference = 22 + 4 - 26\noriginal_cost_difference = 6 - 2\noriginal_cost_difference = 4\n\nAnswer: 4"}
+{"id": "gsm8k-424", "completion": "4 * 60 = 240\n6 * 30 = 180\n10 * 15 = 150\n240 + 180 + 150 = 570\nAnswer: 570"}
+{"id": "gsm8k-425", "completion": "3 feeders built by Lillian * 30 birds (20 birds + 10 more) = 90 birds\n3 feeders bought * 20 birds = 60 birds\n90 birds + 60 birds = 150 birds\n\nAnswer: 150"}
+{"id": "gsm8k-426", "completion": "4*0.25=1\n4+1=5\n4/2=2\n5+2+4=11\nAnswer: 11"}
+{"id": "gsm8k-427", "completion": "Let's denote the total number of cards Kenny started with as \\( x \\).\n\n1. Kenny keeps \\( \\frac{1}{3} \\) of his cards, so he sells \\( \\frac{2}{3} \\) of them.\n2. The money he gets from selling the cards is \\( \\frac{2}{3}x \\times 1.5 \\).\n3. This money is used to buy a ticket and leave him with $50 in spending cash. The ticket costs $100, so the money from the cards minus the ticket cost equals $50.\n\nWe can set up the equation:\n\\[ \\frac{2}{3}x \\times 1.5 - 100 = 50 \\]\n\nSimplify the left side:\n\\[ x \\times 1 - 100 = 50 \\]\n\\[ x - 100 = 50 \\]\n\\[ x = 150 \\]\n\nSo, Kenny started with 150 cards.\n\nAnswer: 150"}
+{"id": "gsm8k-428", "completion": "36*0.5=18\n18*2=36\n36+36=72\n72/2=36\n40-36=4\nAnswer: 4"}
+{"id": "gsm8k-429", "completion": "6 / 2 = 3\n3 + 4 = 7\n6 + 7 = 13\nAnswer: 13"}
+{"id": "gsm8k-430", "completion": "120.00 * 0.8 = 96.00\n20.00 * 0.8 = 16.00\n5.00 * 0.8 = 4.00\n96.00 + 16.00 + 4.00 = 116.00\nAnswer: 116.00"}
+{"id": "gsm8k-431", "completion": "6 + 11 + 2 = 19\n2 + 16 = 18\n19 - 18 = 1\nAnswer: 1"}
+{"id": "gsm8k-432", "completion": "100\n75=100*3/4\n150=75*2\n30=150/5\n\nAnswer: 30"}
+{"id": "gsm8k-433", "completion": "15 / 5 = 3 gallons\n3 * 8 = 24 pints (since 1 gallon = 8 pints)\n24 * 1/4 = 6 pints\nAnswer: 6"}
+{"id": "gsm8k-434", "completion": "40*3=120\n500*0.01=5\n500-120-5=375\n375/75=5\nAnswer: 5"}
+{"id": "gsm8k-435", "completion": "25 - 5 = 20\n20 / 4 = 5\nAnswer: 5"}
+{"id": "gsm8k-436", "completion": "20 / 8 = 2.5\n2.5 - 0.5 - 0.5 = 1.5\nAnswer: 15"}
+{"id": "gsm8k-437", "completion": "34 + 22 = 56\n56 / (6 + 2) = 56 / 8 = 7\nAnswer: 7"}
+{"id": "gsm8k-438", "completion": "2*2=4\n4*2=8\n2*2=4\n4+4=8\n8/6=1.33333333333\n1.33333333333_rounded=1\nAnswer: 1"}
+{"id": "gsm8k-439", "completion": "4 * 4 = 16\n16 + 5 = 21\n\nAnswer: 21"}
+{"id": "gsm8k-440", "completion": "1. First, convert the length from yards to feet. Since 1 yard = 3 feet, the length in feet is \\(3 \\times 3 = 9\\) feet.\n2. Let the width of the room be \\(w\\) feet. The area of a rectangle is given by length times width, so we have \\(9 \\times w = 360\\).\n3. Solve for \\(w\\): \\(w = \\frac{360}{9} = 40\\) feet.\n4. Now, calculate the perimeter of the rectangle. The formula for the perimeter \\(P\\) of a rectangle is \\(P = 2 \\times (length + width)\\).\n5. Substitute the values: \\(P = 2 \\times (9 + 40) = 2 \\times 49 = 98\\) feet.\n6. Answer: 98"}
+{"id": "gsm8k-441", "completion": "1 * 20 = 20\n2 * 20 = 40\n3 * 20 = 60\n4 * 20 = 80\n40 + 20 = 60\n60 + 80 = 140\n80 + 20 = 100\n140 - 100 = 40\nAnswer: 40"}
+{"id": "gsm8k-442", "completion": "40 + 5 = 45\n45 + 5 = 50\n50 + 5 = 55\n55 - 2 = 53\n53 - 2 = 51\nAnswer: 51"}
+{"id": "gsm8k-443", "completion": "40 * 0.9 = 36\n1 hour 20 minutes = 80 minutes\n80 + 5 = 85\n40 + 85 + 50 = 175\n175 - 10 = 165\n165 - 36 - 50 = 79\nAnswer: 79"}
+{"id": "gsm8k-444", "completion": "120 / 4 = 30\n5 + 30 = 35\n35 * 1.25 = 43.75\n43.75 / 4 = 10.9375\nAnswer: 10.9375"}
+{"id": "gsm8k-445", "completion": "32 * 0.5 = 16  # distance in miles\n16 * 0.5 = 8  # bails of hay needed\n8 * 3 = 24  # total cost in dollars\n6 * 5 = 30  # total money Michael has\n30 - 24 = 6  # change in dollars\nAnswer: 6"}
+{"id": "gsm8k-446", "completion": "4 dozen eggs = 4 * 12 = 48 eggs\nTotal eggs = 48 + 2 = 50 eggs\nEggs needed per glass = 5\nTotal glasses of eggnog = 50 / 5 = 10 glasses\nTrays needed = 10 / 5 = 2 trays\nAnswer: 2"}
+{"id": "gsm8k-447", "completion": "214 + 26 = 240\n225 + 10 = 235\n240 - 235 = 5\nAnswer: 5"}
+{"id": "gsm8k-448", "completion": "48 * 20 = 960\n576 - 960 = -384\n48 - 17 = 31\n31 * 25 = 775\n775 - 576 = 199\n199 - 384 = -185\nAnswer: -185"}
+{"id": "gsm8k-449", "completion": "6 * 8 = 48\n4 * 16 = 64\n48 + 64 = 112\nAnswer: 112"}
+{"id": "gsm8k-450", "completion": "Let's denote the regular price of popcorn as \\( P \\).\n\nThe cost of a super ticket with popcorn and soda is:\n\\[ 20 + 1 = 21 \\]\n\nThe cost of a regular ticket, popcorn, and soda is:\n\\[ 12 + P + 3 \\]\n\nAccording to the problem, buying the regular ticket, popcorn, and soda costs $2 more than buying the super ticket. Therefore, we can set up the following equation:\n\\[ 12 + P + 3 = 21 + 2 \\]\n\nSimplify the right side of the equation:\n\\[ 12 + P + 3 = 23 \\]\n\nCombine like terms on the left side:\n\\[ 15 + P = 23 \\]\n\nSubtract 15 from both sides to solve for \\( P \\):\n\\[ P = 23 - 15 \\]\n\\[ P = 8 \\]\n\nAnswer: 8"}
+{"id": "gsm8k-451", "completion": "First, we need to find the initial cost of filling one helium balloon. We do this by dividing the total cost by the number of balloons:\n\n900 / 20 = 45\n\nSo, the initial cost of filling one balloon was $45.\n\nNext, we calculate the new cost of filling one balloon after the price increase. The price increase is $20, so we add this to the initial cost:\n\n45 + 20 = 65\n\nNow, we need to find out how much it would cost to fill 170 balloons at the new price. We do this by multiplying the new cost per balloon by the number of balloons:\n\n65 * 170 = 11050\n\nAnswer: 11050"}
+{"id": "gsm8k-452", "completion": "60*2=120\n30*1=30\n120+30=150\n2+1=3\n150/3=50\nAnswer: 50"}
+{"id": "gsm8k-453", "completion": "8 - 3 = 5\n5 * 800 = 4000\n3 * 1200 = 3600\n3600 + 4000 = 7600\nAnswer: 7600"}
+{"id": "gsm8k-454", "completion": "4*1=4\n4*30=120\n4*1=4\n4*30=120\n120+120=240\nAnswer: 240"}
+{"id": "gsm8k-455", "completion": "10 * 2 * 8 * 2 = 160\n160 / 2 = 80\n80 * 12 = 960\nAnswer: 960"}
+{"id": "gsm8k-456", "completion": "15\n15*0.6=9\n15+9=24\n24+15=39\n39+15=54\nAnswer: 54"}
+{"id": "gsm8k-457", "completion": "50\n50/2=25\n50+25=75\n75-30=45\nAnswer: 45"}
+{"id": "gsm8k-458", "completion": "8 + 12 = 20\n3 + 4 = 7\n7 / 20 = 0.35\n0.35 * 100 = 35\nAnswer: 35"}
+{"id": "gsm8k-459", "completion": "2 * 1 = 2\n4 * 12 = 48\n42 * 75 = 3150\n20 * 65 = 1300\n2 + 48 + 3150 + 1300 = 4500\n4500 / 2250 = 2\nAnswer: 2"}
+{"id": "gsm8k-460", "completion": "3 * 2 = 6\n5 * 3 = 15\n6 + 15 = 21\n21 * 4 = 84\nAnswer: 84"}
+{"id": "gsm8k-461", "completion": "10 * 1.6 = 16\n16 - 7 = 9\nAnswer: 9"}
+{"id": "gsm8k-462", "completion": "100/2=50\n21+50=71\nAnswer: 71"}
+{"id": "gsm8k-463", "completion": "15 * (1/5) = 3\n15 + 3 = 18\nAnswer: 18"}
+{"id": "gsm8k-464", "completion": "1\n1-5\n-4\n-4+2\n-2\n-2-3\n-5\n-5+1\n-4\nAnswer: 4"}
+{"id": "gsm8k-465", "completion": "6 * 25 = 150\n5 * 40 = 200\n150 + 200 = 350\n350 - 50 = 300\n300 / 10 = 30\nAnswer: 30"}
+{"id": "gsm8k-466", "completion": "20*45=900\n900*0.01=9\n900-9=891\n20*50=1000\n1000*0.1=100\n1000-100-1=899\n899-891=8\nAnswer: 8"}
+{"id": "gsm8k-467", "completion": "2*1=2\n1*1=1\n2*2=4\n4*2=8\n2+1+4+8=15\n15*80=1200\nAnswer: 1200"}
+{"id": "gsm8k-468", "completion": "200 + 5*2 = 210\n210 + 15*2 = 240\n240 + 30*2 = 270\n270 - 180 = 90\nAnswer: 90"}
+{"id": "gsm8k-469", "completion": "6 * 8 = 48\n48 / 12 = 4\nAnswer: 4"}
+{"id": "gsm8k-470", "completion": "Step1: Calculate the cost of the piece of paper\nStep2: The cost of the pen is $2\nStep3: Three times the price of the pen is 3 * 2 = 6\nStep4: The piece of paper cost $1 less than three times the price of the pen, so it is 6 - 1 = 5\nStep5: Calculate the total cost of the pen and the piece of paper\nStep6: Total cost is 2 + 5 = 7\nStep7: Calculate the change Theo received\nStep8: Theo gave the cashier $10, so the change is 10 - 7 = 3\nAnswer: 3"}
+{"id": "gsm8k-471", "completion": "30 students * 10 pencils = 300 pencils\n1/5 of 300 pencils = 300 / 5 = 60 pencils used\n300 pencils - 60 pencils = 240 pencils remaining\n1/3 of 240 pencils = 240 / 3 = 80 pencils were used\n240 pencils - 80 pencils = 160 pencils left\nAnswer: 160"}
+{"id": "gsm8k-472", "completion": "Let's denote the number of carrot sticks Matt eats as \\( x \\).\n\nAccording to the problem, Matt can have half as many cookies as the number of carrot sticks he eats, plus two extra for cleaning his room. This can be written as:\n\\[ \\frac{x}{2} + 2 \\]\n\nWe know Matt wants to eat five cookies in total, so we set up the equation:\n\\[ \\frac{x}{2} + 2 = 5 \\]\n\nTo solve for \\( x \\), we first subtract 2 from both sides of the equation:\n\\[ \\frac{x}{2} = 3 \\]\n\nNext, we multiply both sides by 2 to isolate \\( x \\):\n\\[ x = 6 \\]\n\nSo, Matt has to eat 6 carrot sticks. \n\nAnswer: 6"}
+{"id": "gsm8k-473", "completion": "10_feet_in_inches = 10 * 12 = 120\nlength_of_remoras = 2 * 6 = 12\npercentage = (length_of_remoras / 120) * 100 = (12 / 120) * 100 = 0.1 * 100 = 10\nAnswer: 10"}
+{"id": "gsm8k-474", "completion": "1. Let the total number of students be \\( x \\).\n2. According to the problem, three-fourths of the students have desktop computers, so one-fourth do not have desktop computers.\n3. We know that 20 students do not have desktop computers, which represents one-fourth of the total number of students.\n4. Therefore, we can write the equation: \\(\\frac{1}{4}x = 20\\).\n5. To find \\( x \\), multiply both sides of the equation by 4: \\( x = 20 \\times 4 \\).\n6. \\( x = 80 \\).\n\nAnswer: 80"}
+{"id": "gsm8k-475", "completion": "240 / (4 * 3 * 7) = 240 / 84 = 2.85714285714\nAnswer: 2.85714285714"}
+{"id": "gsm8k-476", "completion": "300 / 15 = 20\n20 / 4 = 5\nAnswer: 5"}
+{"id": "gsm8k-477", "completion": "9 + 6 - 3 = 12\n32 - 12 = 20\nAnswer: 20"}
+{"id": "gsm8k-478", "completion": "3*200=600\n600+7=607\nAnswer: 607"}
+{"id": "gsm8k-479", "completion": "5000+5000=10000\n1500*1.2=1800\n1800*3=5400\n10000+5400=15400\nAnswer: 15400"}
+{"id": "gsm8k-480", "completion": "4 / 2\n3 * 3\n2 + 9\nAnswer: 11"}
+{"id": "gsm8k-481", "completion": "48 * 0.75 = 36\n36 + 48 = 84\nAnswer: 84"}
+{"id": "gsm8k-482", "completion": "83\n91\n83 + 91 = 174\n200 - 174 = 26\nAnswer: 26"}
+{"id": "gsm8k-483", "completion": "20*3=60\n100-60=40\n100-20=80\n80-40=40\nAnswer: 40"}
+{"id": "gsm8k-484", "completion": "60 * 2/5 = 24\n24 * 10 = 240\nAnswer: 240"}
+{"id": "gsm8k-485", "completion": "3 * 80 = 240\n240 - 20 = 220\nAnswer: 220"}
+{"id": "gsm8k-486", "completion": "12*5=60\n60/10=6\nAnswer: 6"}
+{"id": "gsm8k-487", "completion": "4*5=20\n20*2=40\n40*5=200\n200/50=4\nAnswer: 4"}
+{"id": "gsm8k-488", "completion": "27 * (2/3) = 18\n18 * (1/3) = 6\nAnswer: 6"}
+{"id": "gsm8k-489", "completion": "-48 + 21 + (-3) = -30\n-30 / 3 = -10\nAnswer: -10"}
+{"id": "gsm8k-490", "completion": "12 - 4 = 8\n8 / 2 = 4\nAnswer: 4"}
+{"id": "gsm8k-491", "completion": "24*2=48\n64-48=16\nAnswer: 16"}
+{"id": "gsm8k-492", "completion": "8\n3 * 8 = 24\n8 + 24 = 32\nAnswer: 32"}
+{"id": "gsm8k-493", "completion": "4.00*2=8.00\n8.00-2.00=6.00\n6.00/2=3.00\n3.00/4=0.75\n0.75*100=75\nAnswer: 75"}
+{"id": "gsm8k-494", "completion": "9/10 * 10 = 9\n9 - 1 = 8\n8 + 64 = 72\n72 + 64 = 136\n136 + 64 = 200\n200 + 64 = 264\n264 + 64 = 328\n328 + 64 = 392\n392 + 60 = 452\n452 / 12 = 37.6666666667\n37.6666666667 / 1 = 37.6666666667\nAnswer: 37.6666666667"}
+{"id": "gsm8k-495", "completion": "8 * 5 = 40\n40 * 5 = 200\nAnswer: 200"}
+{"id": "gsm8k-496", "completion": "14 + 4 = 18\n18 * 3 = 54\n54 - 4 = 50\nAnswer: 50"}
+{"id": "gsm8k-497", "completion": "14 * 2 = 28\n28 * 6 = 168\n28 * 2 = 56\n168 + 56 = 224\nAnswer: 224"}
+{"id": "gsm8k-498", "completion": "5 * 10 = 50\n50 + 20 = 70\n70 / 3 = 23.333333333333332\nAnswer: 23"}
+{"id": "gsm8k-499", "completion": "Let's denote the number of guests as \\( x \\).\n\nThe cost for the first venue is a flat fee of $200 plus $5 per guest for food, which can be expressed as:\n\\[ 200 + 5x \\]\n\nThe cost for the second venue is $25 per guest, which can be expressed as:\n\\[ 25x \\]\n\nWe need to find the number of guests \\( x \\) for which the costs of the two venues are equal. Therefore, we set the two expressions equal to each other:\n\\[ 200 + 5x = 25x \\]\n\nNext, we solve for \\( x \\):\n\\[ 200 = 25x - 5x \\]\n\\[ 200 = 20x \\]\n\\[ x = \\frac{200}{20} \\]\n\\[ x = 10 \\]\n\nSo, the number of guests necessary for the two venues to be equal in cost is:\n\\[ \\boxed{10} \\]"}

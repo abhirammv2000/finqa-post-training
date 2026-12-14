@@ -55,13 +55,18 @@ def table(task: str, split: str, runs: dict[str, dict]) -> tuple[list[str], list
             ids_b = [o["id"] for o in runs[b]["outcomes"]]
             if ids_a != ids_b:
                 raise SystemExit(f"{a} and {b} were scored on different questions")
-            first = [o["correct"] for o in runs[a]["outcomes"]]
-            second = [o["correct"] for o in runs[b]["outcomes"]]
-            res = mcnemar_exact(first, second)
-            tests.append({"task": task, "split": split, "a": a, "b": b, **res})
+            res = mcnemar_exact(*([o["correct"] for o in runs[n]["outcomes"]] for n in (a, b)))
+            # the larger models write percentages as percents (14.46 for a gold of 0.1446), which the strict
+            # score counts as wrong, so they are also compared on the scale-tolerant score
+            tol = mcnemar_exact(*([o["correct_scale_tolerant"] for o in runs[n]["outcomes"]] for n in (a, b)))
+            tests.append({"task": task, "split": split, "a": a, "b": b, **res,
+                          "scale_tolerant": {k: tol[k] for k in ("only_a", "only_b", "p_value")}})
     if tests:
-        lines += ["", "| Pair | Only first right | Only second right | p (exact McNemar) |", "|---|---|---|---|"]
-        lines += [f"| {t['a']} vs {t['b']} | {t['only_a']} | {t['only_b']} | {t['p_value']:.3g} |" for t in tests]
+        lines += ["", "| Pair | Only first right | Only second right | p (exact McNemar) |"
+                  " Scale-tolerant: only first, only second, p |", "|---|---|---|---|---|"]
+        lines += [f"| {t['a']} vs {t['b']} | {t['only_a']} | {t['only_b']} | {t['p_value']:.3g} | "
+                  f"{t['scale_tolerant']['only_a']}, {t['scale_tolerant']['only_b']}, "
+                  f"{t['scale_tolerant']['p_value']:.3g} |" for t in tests]
     return lines + [""], tests
 
 

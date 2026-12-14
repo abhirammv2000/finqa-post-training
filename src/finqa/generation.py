@@ -30,6 +30,11 @@ def generate(
 
 
 def _vllm(model, prompts, n, temperature, max_tokens, seed, max_model_len) -> list[list[str]]:
+    import os
+
+    # choosing the backend asked torch about CUDA, which starts CUDA in this process. vLLM then forks its engine
+    # process by default, and CUDA can't be started again in a forked child, so make it spawn a fresh one
+    os.environ.setdefault("VLLM_WORKER_MULTIPROC_METHOD", "spawn")
     from vllm import LLM, SamplingParams
 
     llm = LLM(model=model, dtype="bfloat16", max_model_len=max_model_len, seed=seed, gpu_memory_utilization=0.85)

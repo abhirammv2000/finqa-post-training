@@ -1,0 +1,43 @@
+# GRPO from the SFT model, rewarded by code: the answer is right, and it ends with one answer line.
+model: outputs/sft/merged
+pass_rates: outputs/samples/pass_rates.json   # questions the SFT model got right in every sample are skipped
+output_dir: outputs/grpo
+max_prompt_tokens: 2560      # drops 35 of the training prompts
+max_prompts: 2400            # 300 optimizer steps of 8 prompts
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.05
+rewards:
+  correctness: 1.0
+  answer_format: 0.2
+train:
+  num_generations: 8
+  max_completion_length: 384    # the SFT answers are under 200 tokens; a cut-off answer has no answer line
+  temperature: 0.9
+  beta: 0.0                      # no KL term, as in DAPO and TRL's default; the clipped ratio keeps steps small
+  learning_rate: 1.0e-5
+  lr_scheduler_type: constant_with_warmup
+  warmup_steps: 10
+  per_device_train_batch_size: 16   # completions, so 2 prompts x 8
+  gradient_accumulation_steps: 4    # 8 prompts per optimizer step
+  num_train_epochs: 1
+  logging_steps: 5
+  save_strategy: steps
+  save_steps: 50
+  use_vllm: true
+  vllm_mode: colocate
+  vllm_gpu_memory_utilization: 0.35
+  vllm_max_model_length: 3072
+  log_completions: false
+  gradient_checkpointing: true
+  seed: 0
+
+smoke:
+  model: outputs/smoke/sft/merged
+  pass_rates: outputs/smoke/samples/pass_rates.json
+  output_dir: outputs/smoke/grpo
+  max_prompt_tokens: 1200
+  max_prompts: 4
+  lora: {r: 8, alpha: 16}
+  train: {num_generations: 2, max_completion_length: 32, per_device_train_batch_size: 2, gradient_accumulation_steps: 1, max_steps: 2, save_steps: 2, use_vllm: false, logging_steps: 1, gradient_checkpointing: false}

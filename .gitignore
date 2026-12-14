@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# FinQA is downloaded by scripts/download_data.sh, and everything derived from it is rebuilt by prepare_data.py
+data/raw/*.json
+data/processed/*.jsonl
+
+# model weights and training runs stay on the VM or in outputs/, never in git
+outputs/
+*.safetensors
+*.gguf
+wandb/
+
+infra/.zone
+*.egg-info/

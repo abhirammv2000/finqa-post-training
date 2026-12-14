@@ -1,0 +1,67 @@
+{
+  "train": {
+    "total": 6251,
+    "kept": 6242,
+    "dropped": {
+      "value mismatch": 9
+    },
+    "dropped_ids": [
+      "CME/2012/page_107.pdf-1",
+      "HFC/2011/page_88.pdf-4",
+      "LMT/2016/page_105.pdf-1",
+      "LMT/2013/page_81.pdf-3",
+      "RCL/2014/page_80.pdf-3",
+      "DISH/2014/page_64.pdf-1",
+      "JPM/2010/page_219.pdf-3",
+      "AMT/2006/page_107.pdf-2",
+      "DISH/2014/page_64.pdf-2"
+    ],
+    "steps": {
+      "1": 3714,
+      "2": 2008,
+      "3": 330,
+      "4": 94,
+      "5": 90,
+      "6": 6
+    },
+    "yes_no": 124
+  },
+  "dev": {
+    "total": 883,
+    "kept": 881,
+    "dropped": {
+      "value mismatch": 2
+    },
+    "dropped_ids": [
+      "ILMN/2007/page_78.pdf-4",
+      "UNP/2013/page_54.pdf-2"
+    ],
+    "steps": {
+      "1": 521,
+      "2": 287,
+      "3": 43,
+      "4": 14,
+      "5": 16
+    },
+    "yes_no": 10
+  },
+  "test": {
+    "total": 1147,
+    "kept": 1145,
+    "dropped": {
+      "value mismatch": 2
+    },
+    "dropped_ids": [
+      "ILMN/2008/page_82.pdf-1",
+      "AMT/2007/page_29.pdf-2"
+    ],
+    "steps": {
+      "1": 653,
+      "2": 408,
+      "3": 55,
+      "4": 10,
+      "5": 19
+    },
+    "yes_no": 20
+  }
+}

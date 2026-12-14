@@ -1,0 +1,5 @@
+# Enough to run the tests and lint (no model, no GPU). The CPU smoke runs also need torch, transformers, trl,
+# peft and datasets; the GPU run uses requirements-gpu.lock.
+pyyaml>=6
+pytest>=8
+ruff>=0.6

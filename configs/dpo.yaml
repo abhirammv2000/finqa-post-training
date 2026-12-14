@@ -10,8 +10,8 @@ lora:
 train:
   beta: 0.1
   num_train_epochs: 1
-  per_device_train_batch_size: 2
-  gradient_accumulation_steps: 8   # 16 pairs per optimizer step
+  per_device_train_batch_size: 1   # a pair is two sequences (chosen and rejected) in one forward pass
+  gradient_accumulation_steps: 16  # 16 pairs per optimizer step
   learning_rate: 5.0e-6
   lr_scheduler_type: cosine
   warmup_steps: 0.05       # a share of all steps

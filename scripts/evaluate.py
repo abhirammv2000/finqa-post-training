@@ -67,7 +67,9 @@ def summarize(rows: list[dict[str, Any]]) -> dict[str, Any]:
         "n": len(rows),
         "accuracy": rate(correct),
         "accuracy_ci95": [round(lo, 4), round(hi, 4)],
-        "accuracy_strict": rate([r["correct_strict"] for r in rows]),
+        "accuracy_scale_tolerant": rate([r["correct_scale_tolerant"] for r in rows]),
+        # the same as accuracy but within 0.1% instead of 1%: how much of the score is approximate arithmetic
+        "accuracy_tol_0.1pct": rate([r["correct_tol_0.1pct"] for r in rows]),
         # also reads answers given without the answer line: how much of the score is format
         "accuracy_any_format": rate([r["correct_any_format"] for r in rows]),
         "answer_line_rate": rate([r["has_answer"] for r in rows]),
@@ -96,7 +98,8 @@ def score(item: dict[str, Any], text: str) -> dict[str, Any]:
     return {
         "id": item["id"],
         "correct": int(is_correct(text, item["gold"])),
-        "correct_strict": int(is_correct(text, item["gold"], scale_tolerant=False)),
+        "correct_scale_tolerant": int(is_correct(text, item["gold"], scale_tolerant=True)),
+        "correct_tol_0.1pct": int(is_correct(text, item["gold"], tol=0.001)),
         "correct_any_format": int(is_correct(text, item["gold"], any_format=True)),
         "has_answer": int(has_answer_line(text)),
         "arith_checked": arith.checked,

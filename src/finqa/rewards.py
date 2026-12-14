@@ -1,6 +1,6 @@
 """The GRPO rewards. Both are checked by code, so there is no reward model to fool or pay for.
 
-- correctness: 1 if the final answer matches the gold answer (finqa.scoring, scale-tolerant), else 0.
+- correctness: 1 if the final answer matches the gold answer (finqa.scoring, strict scale), else 0.
 - format: 1 if the completion ends with exactly one answer line, else 0. Weighted low (see configs/grpo.yaml):
   it only stops the model drifting away from the format the correctness check needs.
 

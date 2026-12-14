@@ -34,12 +34,14 @@ def pct(x: float) -> str:
 
 def table(task: str, split: str, runs: dict[str, dict]) -> tuple[list[str], list[dict]]:
     lines = [f"### {task} {split}", ""]
-    lines += ["| Model | Accuracy | 95% CI | Strict | Any format | Answer line | Right answer, wrong working |",
-              "|---|---|---|---|---|---|---|"]
+    lines += ["| Model | Accuracy | 95% CI | Within 0.1% | Scale-tolerant | Any format | Answer line |"
+              " Right answer, wrong working |",
+              "|---|---|---|---|---|---|---|---|"]
     for name, r in runs.items():
         s = r["summary"]
         lo, hi = s["accuracy_ci95"]
-        lines.append(f"| {name} | {pct(s['accuracy'])} | {pct(lo)} to {pct(hi)} | {pct(s['accuracy_strict'])} | "
+        lines.append(f"| {name} | {pct(s['accuracy'])} | {pct(lo)} to {pct(hi)} | "
+                     f"{pct(s['accuracy_tol_0.1pct'])} | {pct(s['accuracy_scale_tolerant'])} | "
                      f"{pct(s.get('accuracy_any_format', float('nan')))} | "
                      f"{pct(s['answer_line_rate'])} | {pct(s['right_answer_wrong_working'])} |")
     tests = []

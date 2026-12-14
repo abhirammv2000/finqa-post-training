@@ -25,6 +25,7 @@ stage eval_base_dev   python scripts/evaluate.py --model $BASE --name base --spl
 stage train_sft       python scripts/train_sft.py
 stage eval_sft_dev    python scripts/evaluate.py --model outputs/sft/merged --name sft --split dev
 stage sample          python scripts/sample.py --model outputs/sft/merged
+stage pairs           python scripts/sample.py --pairs-only
 stage train_dpo       python scripts/train_dpo.py
 stage eval_dpo_dev    python scripts/evaluate.py --model outputs/dpo/merged --name dpo --split dev
 stage train_grpo      python scripts/train_grpo.py

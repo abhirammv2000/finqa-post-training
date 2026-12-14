@@ -40,17 +40,29 @@ def test_rounding_to_about_three_significant_digits_is_accepted_and_more_is_not(
 
 
 def test_a_percent_sign_is_read_as_a_percentage_in_both_scores():
-    assert is_correct("Answer: 1.64%", 0.01639, scale_tolerant=False)
     assert is_correct("Answer: 1.64%", 0.01639)
+    assert is_correct("Answer: 1.64%", 0.01639, scale_tolerant=True)
 
 
 def test_only_the_scale_tolerant_score_forgives_a_missing_percent_sign():
-    assert not is_correct("Answer: 1.64", 0.01639, scale_tolerant=False)
-    assert is_correct("Answer: 1.64", 0.01639)
+    assert not is_correct("Answer: 1.64", 0.01639)
+    assert is_correct("Answer: 1.64", 0.01639, scale_tolerant=True)
     # gold already in percent units, model wrote the ratio
-    assert is_correct("Answer: 0.235", 23.5)
-    # the tolerance never accepts a different number
-    assert not is_correct("Answer: 3.28", 0.01639)
+    assert is_correct("Answer: 0.235", 23.5, scale_tolerant=True)
+    # the tolerance never accepts an unrelated number
+    assert not is_correct("Answer: 3.28", 0.01639, scale_tolerant=True)
+
+
+def test_the_headline_score_rejects_a_units_error_that_lands_on_100x():
+    # seen in the SFT model: 8.5 billion / 15704 million, with the x1000 skipped and 10x wrong arithmetic
+    assert not is_correct("Answer: 0.00542", 0.54126)
+    assert is_correct("Answer: 0.00542", 0.54126, scale_tolerant=True)
+
+
+def test_the_tight_tolerance_separates_rounding_from_slightly_wrong_arithmetic():
+    assert is_correct("Answer: 0.3443", 0.34308)
+    assert not is_correct("Answer: 0.3443", 0.34308, tol=0.001)
+    assert is_correct("Answer: 0.3431", 0.34308, tol=0.001)
 
 
 def test_zero_must_be_exact_and_signs_must_match():

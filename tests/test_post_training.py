@@ -93,3 +93,15 @@ def test_smoke_overrides_merge_into_the_config(stage):
     # a nested override changes only the keys it names
     assert smoke["train"]["seed"] == full["train"]["seed"]
     assert smoke["lora"]["dropout"] == full["lora"]["dropout"]
+
+
+def test_precision_reward_separates_exact_answers_from_rough_ones():
+    gold = ["0.34308", "0.34308", "0"]
+    out = rewards.precision([msg("Answer: 0.3431"), msg("Answer: 0.3443"), msg("Answer: 0")], gold=gold)
+    assert out == [1.0, 0.0, 1.0]
+    assert rewards.correctness([msg("Answer: 0.3443")], gold=["0.34308"]) == [1.0]
+
+
+def test_pass_rates_count_only_exact_answers():
+    rows = [{"id": "a", "gold": "0.34308", "samples": ["Answer: 0.3431", "Answer: 0.3443"]}]
+    assert pass_rates(rows) == {"a": 0.5}

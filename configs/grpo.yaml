@@ -1,6 +1,7 @@
-# GRPO from the SFT model, rewarded by code: the answer is right, and it ends with one answer line.
+# GRPO from the SFT model, rewarded by code: the answer is right (to 1%), exact (to 0.1%), and it ends with one
+# answer line.
 model: outputs/sft/merged
-pass_rates: outputs/samples/pass_rates.json   # questions the SFT model got right in every sample are skipped
+pass_rates: outputs/samples/pass_rates.json   # questions the SFT model got exactly right in every sample are skipped
 output_dir: outputs/grpo
 max_prompt_tokens: 2560      # drops 35 of the training prompts
 max_prompts: 2400            # 300 optimizer steps of 8 prompts
@@ -10,6 +11,7 @@ lora:
   dropout: 0.05
 rewards:
   correctness: 1.0
+  precision: 0.5      # less than correctness: a rough right answer still beats an exact wrong one
   answer_format: 0.2
 train:
   num_generations: 8

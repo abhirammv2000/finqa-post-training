@@ -61,8 +61,11 @@ def main() -> None:
     weights = cfg["rewards"]
     trainer = GRPOTrainer(
         model=model,
-        reward_funcs=[rewards.correctness, rewards.answer_format],
-        args=GRPOConfig(reward_weights=[weights["correctness"], weights["answer_format"]], **trainer_args(cfg)),
+        reward_funcs=[rewards.correctness, rewards.precision, rewards.answer_format],
+        args=GRPOConfig(
+            reward_weights=[weights["correctness"], weights["precision"], weights["answer_format"]],
+            **trainer_args(cfg),
+        ),
         train_dataset=Dataset.from_list(rows),
         processing_class=tok,
         peft_config=lora_config(cfg),

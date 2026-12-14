@@ -29,6 +29,7 @@ import re
 from dataclasses import dataclass
 
 REL_TOL = 0.01
+PRECISE_TOL = 0.001
 
 _ANSWER = re.compile(r"answer\s*[:=]\s*(.+)", re.IGNORECASE)
 _NUMBER = re.compile(r"-?\(?\$?\s*-?\d[\d,]*(?:\.\d+)?|-?\.\d+")

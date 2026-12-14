@@ -13,7 +13,7 @@ from __future__ import annotations
 from typing import Any
 
 from finqa.rewards import gold_value
-from finqa.scoring import has_answer_line, is_correct
+from finqa.scoring import PRECISE_TOL, has_answer_line, is_correct
 
 
 def make_pairs(rows: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], dict[str, int]]:
@@ -48,11 +48,13 @@ def make_pairs(rows: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], dict[s
 
 
 def pass_rates(rows: list[dict[str, Any]]) -> dict[str, float]:
-    """The share of samples that were right, per question. GRPO uses it to skip questions the SFT model
-    always gets right: every completion would get the same reward, so the group advantage is zero and the
-    step teaches nothing."""
+    """The share of samples that were right to 0.1%, per question. GRPO uses it to skip questions the SFT
+    model always gets exactly right: every completion would get the same reward, so the group advantage is
+    zero and the step teaches nothing. A question answered right only to 1% is kept, since the precision
+    reward still separates its answers."""
     out = {}
     for row in rows:
         gold = gold_value(row["gold"])
-        out[row["id"]] = sum(is_correct(s, gold) for s in row["samples"]) / len(row["samples"])
+        right = sum(is_correct(s, gold, tol=PRECISE_TOL) for s in row["samples"])
+        out[row["id"]] = right / len(row["samples"])
     return out

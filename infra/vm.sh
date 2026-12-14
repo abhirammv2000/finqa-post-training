@@ -9,12 +9,14 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 NAME=${NAME:-finqa-train}
 ZONE=${ZONE:-$(cat infra/.zone)}
-ssh_() { gcloud compute ssh "$NAME" --zone "$ZONE" --quiet --command "$1"; }
+# a fresh, throwaway VM: accept its host key instead of stopping at an interactive prompt
+OPTS=(--zone "$ZONE" --quiet --strict-host-key-checking=no)
+ssh_() { gcloud compute ssh "$NAME" "${OPTS[@]}" --command "$1"; }
 
 case "${1:-}" in
   push)
     git archive --format=tar.gz -o /tmp/finqa-code.tar.gz HEAD
-    gcloud compute scp /tmp/finqa-code.tar.gz "$NAME:~/" --zone "$ZONE"
+    gcloud compute scp /tmp/finqa-code.tar.gz "$NAME:finqa-code.tar.gz" "${OPTS[@]}"
     ssh_ "mkdir -p finqa && tar -xzf finqa-code.tar.gz -C finqa"
     ;;
   status)
@@ -22,7 +24,7 @@ case "${1:-}" in
     ;;
   fetch)
     ssh_ "cd finqa && tar -czf ~/finqa-results.tar.gz results outputs/logs outputs/*/run.json outputs/grpo/selection.json outputs/samples/pairs_stats.json outputs/*/adapter outputs/gguf 2>/dev/null || true"
-    gcloud compute scp "$NAME:~/finqa-results.tar.gz" /tmp/ --zone "$ZONE"
+    gcloud compute scp "$NAME:finqa-results.tar.gz" /tmp/ "${OPTS[@]}"
     mkdir -p outputs && tar -xzf /tmp/finqa-results.tar.gz
     ls results
     ;;

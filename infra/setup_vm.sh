@@ -5,7 +5,8 @@ set -euo pipefail
 nvidia-smi --query-gpu=name,driver_version,memory.total --format=csv
 python3 --version
 
-sudo apt-get update -qq && sudo apt-get install -y -qq python3-venv git >/dev/null
+sudo apt-get update -qq && # python3-dev: Triton compiles a small C stub against Python.h the first time vLLM runs a kernel
+sudo apt-get install -y -qq python3-venv python3-dev build-essential git >/dev/null
 python3 -m venv .venv
 . .venv/bin/activate
 pip install -q --upgrade pip

@@ -9,7 +9,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 NAME=${NAME:-finqa-train}
 ZONE=${ZONE:-$(cat infra/.zone)}
-ssh_() { gcloud compute ssh "$NAME" --zone "$ZONE" --command "$1"; }
+ssh_() { gcloud compute ssh "$NAME" --zone "$ZONE" --quiet --command "$1"; }
 
 case "${1:-}" in
   push)

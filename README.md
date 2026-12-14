@@ -9,8 +9,68 @@ base model -> SFT (LoRA) -> DPO   (preference pairs from the model's own right a
                          -> GRPO  (reinforcement learning, reward checked by code)
 ```
 
-**Status:** the pipeline is built and tested end to end on a CPU with a 0.5B model. The GPU run has not
-happened yet, so there are no results to report.
+## Results
+
+FinQA test set, 1,145 questions, greedy decoding, each model scored once. Accuracy means the final number
+is within 1% of the gold answer as written (strict scale).
+
+| Model | Accuracy | 95% CI | Within 0.1% | GSM8K (500) |
+|---|---|---|---|---|
+| Qwen2.5-1.5B-Instruct | 4.3% | 3.1% to 5.5% | 2.8% | 48.0% |
+| + SFT (LoRA) | 66.4% | 63.7% to 69.2% | 38.2% | 27.2% |
+| + SFT, then DPO | 67.4% | 64.7% to 70.1% | 38.4% | 27.6% |
+| + SFT, then GRPO | 67.3% | 64.6% to 70.0% | 38.2% | 29.2% |
+
+Exact McNemar tests on the same test questions:
+
+| Pair | Only the first right | Only the second right | p |
+|---|---|---|---|
+| base vs SFT | 4 | 715 | 8e-207 |
+| SFT vs DPO | 5 | 17 | 0.017 |
+| SFT vs GRPO | 23 | 34 | 0.19 |
+| DPO vs GRPO | 23 | 22 | 1.0 |
+
+What this says:
+
+- **SFT does almost all the work: 4.3% to 66.4%.** Some of the base model's low score is format (it ends
+  with an `Answer:` line only 41% of the time; reading its last number instead gives 14.0%), but most of it
+  is wrong numbers. SFT also took the share of right answers with wrong working from 40% to 0.1%.
+- **DPO adds a small, real gain: +1.0 point, p = 0.017.** It fixed 17 test questions and broke 5. The
+  preference signal was weak by design (beta 0.1, learning rate 5e-6, one pass over 2,080 pairs), and the
+  reward margin was still only 0.04 at the end.
+- **GRPO did not beat SFT on test.** It was 2.0 points up on dev (p = 0.02), but dev also chose its
+  checkpoint (250 of 300), so that number is optimistic, and on test the gain is 0.9 points with p = 0.19.
+  During training its reward did rise on its own questions (right to 1%: 0.65 to 0.73; exact to 0.1%: 0.27
+  to 0.32, first vs last 50 steps), so it learned the training questions without moving the held-out ones.
+- **The precision reward did not make the arithmetic exact.** About 4 in 10 of every fine-tuned model's
+  right answers are only right to 1%: the model picks the right numbers and operations, then does the
+  division roughly (median error 0.33%). Within-0.1% accuracy stayed at 38% through DPO and GRPO.
+- **Fine-tuning cost general maths: GSM8K 48.0% to 27.2%** (p = 3e-12). The model learned FinQA's terse
+  style (median answer 69 characters vs 565 for the base model) and applies it everywhere, so it writes two
+  short steps and stops: for "Seattle has 20 sheep, Charleston 4 times as many, Toulouse twice Charleston;
+  how many in total?" it answers 160, not 260. GRPO won back 2 points (p = 0.08, not significant).
+- **By number of steps (test):** SFT 71.8% on 1-step questions, 64.2% on 2-step, 34.5% on 3 or more;
+  GRPO 73.7%, 63.5%, 36.9%.
+
+The full tables, with dev, the scale-tolerant and any-format scores and the arithmetic audit, are in
+`results/summary.md`. Every model answer is in `results/completions/`.
+
+The run took about 9 hours on one NVIDIA L4: SFT 2.2 h, sampling for DPO 15 min, DPO 40 min, GRPO 4.6 h,
+checkpoint selection 16 min, and about 2 min per evaluation.
+
+### What the spot checks changed
+
+Reading right and wrong answers next to their gold values, before trusting the numbers, changed the
+scoring twice:
+
+- The headline was first scale-tolerant (accept the number at 100x or 1/100x, since FinQA's gold answers
+  mix ratios and percentages). It passed 0.00542 for a gold of 0.54126: a calculation that skipped a
+  x1000 and then got the division wrong. Of 15 SFT dev answers that passed only through the tolerance,
+  about 11 were genuine percent-vs-ratio mix-ups and 4 were wrong either way, and numbers alone can't tell
+  them apart. So the headline, the DPO pairs and the GRPO reward use the strict score; the lenient one is
+  still reported.
+- The 1% tolerance was hiding rough arithmetic (247 of 597 right SFT dev answers were off by 0.1% to 1%).
+  That added the within-0.1% column and a precision term in the GRPO reward, which did not help (above).
 
 ## Why these choices
 
@@ -23,8 +83,9 @@ happened yet, so there are no results to report.
   writes the working out (`Step 1: 5829 - 5735 = 94`), so every training target is exact and free.
 - **DPO pairs are on-policy and judged by code.** The SFT model answers each training question 4 times;
   a right answer is `chosen`, a wrong one `rejected`.
-- **GRPO skips questions the SFT model always gets right.** Every answer would get the same reward, so the
-  group advantage is zero and the step teaches nothing.
+- **GRPO rewards are checked by code:** right to 1% (1.0), exact to 0.1% (0.5), and one answer line at the
+  end (0.2). It skips questions the SFT model always gets exactly right, since every answer would get the
+  same reward, the group advantage would be zero and the step would teach nothing.
 
 ## What the data checks found
 
@@ -33,12 +94,12 @@ happened yet, so there are no results to report.
   number twice. Two come from a table with two rows of the same name. All 13 are dropped and listed in
   `data/processed/report.json`, which CI rebuilds and compares.
 - The gold answers mix scales: a percentage is usually stored as a ratio (0.0164), sometimes already
-  multiplied by 100. So two scores are reported: strict, and scale-tolerant, which also accepts the
-  same number at 100x or 1/100x and nothing else (`src/finqa/scoring.py`).
+  multiplied by 100. The headline is strict (a trailing % divides by 100, nothing else); a scale-tolerant
+  score that also accepts 100x or 1/100x is reported beside it (`src/finqa/scoring.py`).
 - Prompts are 1,075 tokens at the median, and 3,335 at most (train). A 4,096-token window fits every test
   question with room for a 512-token answer, so nothing is cut from the test set.
 
-## How results will be judged
+## How results are judged
 
 - Greedy decoding, the same prompt for every model, test set scored once per model at the end. Every
   choice (the GRPO checkpoint, which model to export) is made on dev.
@@ -80,13 +141,14 @@ bash infra/vm.sh delete
 | Path | What it is |
 |---|---|
 | `src/finqa/program.py` | FinQA's program language: parse, run, write out the steps |
-| `src/finqa/scoring.py` | reads the final answer and scores it, strict and scale-tolerant |
-| `src/finqa/rewards.py` | the GRPO rewards: correctness and answer format |
+| `src/finqa/scoring.py` | reads the final answer and scores it (strict, scale-tolerant, any format) |
+| `src/finqa/rewards.py` | the GRPO rewards: correctness, precision and answer format |
 | `src/finqa/pairs.py` | DPO pairs and per-question pass rates |
 | `src/finqa/arithmetic.py` | the audit for right answers with wrong working |
 | `src/finqa/stats.py` | bootstrap intervals and the McNemar test |
 | `scripts/` | prepare, train (SFT, DPO, GRPO), sample, evaluate, select a checkpoint, compare |
 | `configs/` | one YAML per stage, each with a `smoke` section for the CPU run |
 | `infra/` | the GCP VM, its setup, the pipeline and the GGUF export |
+| `results/` | every score, every model answer, and `summary.md` |
 
 FinQA is MIT licensed (Chen et al., 2021, `data/raw/LICENSE.finqa`). This repository is MIT licensed.

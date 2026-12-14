@@ -1,0 +1,500 @@
+{"id": "gsm8k-0", "completion": "Step 1: 16 - 3 = 13\nStep 2: 13 - 4 = 9\nStep 3: 9 * 2 = 18\nAnswer: 18"}
+{"id": "gsm8k-1", "completion": "Step 1: 2 + 2 = 4\nAnswer: 4"}
+{"id": "gsm8k-2", "completion": "Step 1: 80000 + 50000 = 130000\nStep 2: 130000 * 1.5 = 195000\nStep 3: 195000 - 80000 = 115000\nAnswer: 115000"}
+{"id": "gsm8k-3", "completion": "Step 1: 60 * 3 = 180\nStep 2: 180 * 3 = 540\nAnswer: 540"}
+{"id": "gsm8k-4", "completion": "Step 1: 20 * 3 = 60\nStep 2: 60 + 15 = 75\nStep 3: 75 + 25 = 100\nAnswer: 100"}
+{"id": "gsm8k-5", "completion": "Step 1: 16 * 5 = 80\nStep 2: 80 * 0.6 = 48\nAnswer: 48"}
+{"id": "gsm8k-6", "completion": "Step 1: 20 * 4 = 80\nStep 2: 80 * 2 = 160\nAnswer: 160"}
+{"id": "gsm8k-7", "completion": "Step 1: 200 / 2 = 100\nStep 2: 100 * 0.4 = 40\nStep 3: 40 + 100 = 140\nStep 4: 140 / 2 = 70\nAnswer: 70"}
+{"id": "gsm8k-8", "completion": "Step 1: 3 * 60 = 180\nStep 2: 180 + 2 = 182\nStep 3: 182 / 2 = 91\nStep 4: 91 * 30 = 2730\nStep 5: 2730 + 80 = 2810\nAnswer: 2810"}
+{"id": "gsm8k-9", "completion": "Step 1: 40 * 10 = 400\nStep 2: 45 - 40 = 5\nStep 3: 5 * 10 = 50\nStep 4: 50 * 1.2 = 60\nAnswer: 60"}
+{"id": "gsm8k-10", "completion": "Step 1: 60 * 3 = 180\nStep 2: 180 * 0.7 = 126\nStep 3: 126 + 60 = 186\nAnswer: 186"}
+{"id": "gsm8k-11", "completion": "Step 1: 3 * 12 = 36\nStep 2: 36 * 68 = 2448\nStep 3: 2 * 12 = 24\nStep 4: 24 * 80 = 1920\nStep 5: 6 * 12 = 72\nStep 6: 72 * 55 = 3960\nStep 7: 2448 + 1920 = 4368\nStep 8: 4368 + 3960 = 8328\nAnswer: 8328"}
+{"id": "gsm8k-12", "completion": "Step 1: 90 - 3 = 87\nStep 2: 87 / 1.5 = 58\nAnswer: 58"}
+{"id": "gsm8k-13", "completion": "Step 1: 5 * 2 = 10\nStep 2: 10 * 2 = 20\nAnswer: 20"}
+{"id": "gsm8k-14", "completion": "Step 1: 20 - 20 = 0\nStep 2: 0 * 0.25 = 0\nAnswer: 0"}
+{"id": "gsm8k-15", "completion": "Step 1: 5000 * 0.025 = 125\nStep 2: 8000 * 0.012 = 96\nStep 3: 125 - 96 = 29\nAnswer: 29"}
+{"id": "gsm8k-16", "completion": "Step 1: 80 + 80 = 160\nStep 2: 160 + 150 = 310\nAnswer: 310"}
+{"id": "gsm8k-17", "completion": "Step 1: 20 * 35 = 700\nStep 2: 30 * 15 = 450\nStep 3: 700 + 450 = 1150\nAnswer: 1150"}
+{"id": "gsm8k-18", "completion": "Step 1: 3 * 7 = 21\nStep 2: 21 * 4 = 84\nAnswer: 84"}
+{"id": "gsm8k-19", "completion": "Step 1: 12 - 4 = 8\nStep 2: 8 - 2 = 6\nStep 3: 6 / 1 = 6\nAnswer: 6"}
+{"id": "gsm8k-20", "completion": "Step 1: 10 * 2/3 = 6.6667\nStep 2: 15 * 3/5 = 9\nStep 3: 6.6667 + 9 = 15.6667\nStep 4: 15.6667 - 1 = 14.6667\nAnswer: 14.6667"}
+{"id": "gsm8k-21", "completion": "Step 1: 23 - 6 = 17\nAnswer: 17"}
+{"id": "gsm8k-22", "completion": "Step 1: 3 + 2 = 5\nStep 2: 5 * 1 = 5\nStep 3: 5 + 5 = 10\nAnswer: 10"}
+{"id": "gsm8k-23", "completion": "Step 1: 5 - 1 = 4\nStep 2: 4 * 2 = 8\nAnswer: 8"}
+{"id": "gsm8k-24", "completion": "Step 1: 19.5 / 0.25 = 78\nAnswer: 78"}
+{"id": "gsm8k-25", "completion": "Step 1: 12 + 5 * 3 = 21\nStep 2: 21 + 4 * 1.5 = 27\nStep 3: 50 - 27 = 23\nStep 4: 23 / 8.5 = 2.7059\nAnswer: 2.7059"}
+{"id": "gsm8k-26", "completion": "Step 1: 3 * 16.5 = 49.5\nStep 2: 3 * 22.5 = 67.5\nStep 3: 3 * 42 = 126\nStep 4: 49.5 + 67.5 = 117\nStep 5: 117 + 126 = 243\nAnswer: 243"}
+{"id": "gsm8k-27", "completion": "Step 1: 60 / 15 = 4\nStep 2: 4 * 4 = 16\nAnswer: 16"}
+{"id": "gsm8k-28", "completion": "Step 1: 60 - 20 = 40\nStep 2: 40 - 15 = 25\nAnswer: 25"}
+{"id": "gsm8k-29", "completion": "Step 1: 33 * 2 = 66\nStep 2: 66 + 5 = 71\nAnswer: 71"}
+{"id": "gsm8k-30", "completion": "Step 1: 162 / 18 = 9\nStep 2: 9 * 7 = 63\nStep 3: 63 + 10 = 73\nAnswer: 73"}
+{"id": "gsm8k-31", "completion": "Step 1: 80 / 2 = 40\nStep 2: 40 + 20 = 60\nStep 3: 80 + 25 = 105\nStep 4: 105 / 3 = 35\nStep 5: 60 + 35 = 95\nAnswer: 95"}
+{"id": "gsm8k-32", "completion": "Step 1: 10 * 0.5 = 5\nStep 2: 5 * 7 = 35\nAnswer: 35"}
+{"id": "gsm8k-33", "completion": "Step 1: 30 + 110 = 140\nAnswer: 140"}
+{"id": "gsm8k-34", "completion": "Step 1: 40 / 2 = 20\nStep 2: 20 + 5 = 25\nStep 3: 25 - 2 = 23\nAnswer: 23"}
+{"id": "gsm8k-35", "completion": "Step 1: 4 + 25 = 29\nAnswer: 29"}
+{"id": "gsm8k-36", "completion": "Step 1: 2 * 30 = 60\nStep 2: 60 / 4 = 15\nAnswer: 15"}
+{"id": "gsm8k-37", "completion": "Step 1: 13 * 15 = 195\nStep 2: 195 - 20 = 175\nStep 3: 175 - 5 = 170\nAnswer: 170"}
+{"id": "gsm8k-38", "completion": "Step 1: 3 * 0.5 = 1.5\nStep 2: 1.5 + 3 = 4.5\nStep 3: 60 / 4.5 = 13.3333\nAnswer: 13.3333"}
+{"id": "gsm8k-39", "completion": "Step 1: 3 / 2 = 1.5\nStep 2: 1.5 * 3 = 4.5\nStep 3: 4.5 * 6 = 27\nAnswer: 27"}
+{"id": "gsm8k-40", "completion": "Step 1: 1 * 2 = 2\nStep 2: 2 * 4 = 8\nAnswer: 8"}
+{"id": "gsm8k-41", "completion": "Step 1: 400 * 3 = 1200\nAnswer: 1200"}
+{"id": "gsm8k-42", "completion": "Step 1: 5 * 8 = 40\nStep 2: 40 - 14 = 26\nAnswer: 26"}
+{"id": "gsm8k-43", "completion": "Step 1: 250 * 5 = 1250\nStep 2: 1250 / 1000 = 1.25\nStep 3: 2000 - 1800 = 200\nStep 4: 200 / 1.25 = 160\nAnswer: 160"}
+{"id": "gsm8k-44", "completion": "Step 1: 20 * 2 = 40\nStep 2: 40 - 10 = 30\nAnswer: 30"}
+{"id": "gsm8k-45", "completion": "Step 1: 5 + 2/5 = 5.4\nStep 2: 5.4 * 2 = 10.8\nStep 3: 10.8 + 4 = 14.8\nAnswer: 14.8"}
+{"id": "gsm8k-46", "completion": "Step 1: 80 + 23 = 103\nStep 2: 103 - 220 = -117\nAnswer: -117"}
+{"id": "gsm8k-47", "completion": "Step 1: 200 / 40 = 5\nStep 2: 5 * 2 = 10\nStep 3: 10 * 100 = 1000\nAnswer: 1000"}
+{"id": "gsm8k-48", "completion": "Step 1: 4 * 12 = 48\nStep 2: 48 / 6 = 8\nAnswer: 8"}
+{"id": "gsm8k-49", "completion": "Step 1: 15 * 8 = 120\nStep 2: 120 * 3/4 = 90\nAnswer: 90"}
+{"id": "gsm8k-50", "completion": "Step 1: 252 / 12 = 21\nStep 2: 21 * 2 = 42\nAnswer: 42"}
+{"id": "gsm8k-51", "completion": "Step 1: 4 - 1 = 3\nStep 2: 3 * 6 = 18\nAnswer: 18"}
+{"id": "gsm8k-52", "completion": "Step 1: 15 - 30 = -15\nStep 2: -15 / 1/2 = -30\nAnswer: -30"}
+{"id": "gsm8k-53", "completion": "Step 1: 6 * 60 = 360\nStep 2: 4 * 40 = 160\nStep 3: 360 - 160 = 200\nAnswer: 200"}
+{"id": "gsm8k-54", "completion": "Step 1: 7 + 12 = 19\nStep 2: 19 * 3 = 57\nAnswer: 57"}
+{"id": "gsm8k-55", "completion": "Step 1: 30 - 2 = 28\nStep 2: 28 / 2 = 14\nAnswer: 14"}
+{"id": "gsm8k-56", "completion": "Step 1: 7 + 7 = 14\nStep 2: 42 / 14 = 3\nAnswer: 3"}
+{"id": "gsm8k-57", "completion": "Step 1: 5000 - 3755 = 1245\nStep 2: 1245 / 15 = 83\nAnswer: 83"}
+{"id": "gsm8k-58", "completion": "Step 1: 40 + 3 = 43\nStep 2: 43 + 4 = 47\nAnswer: 47"}
+{"id": "gsm8k-59", "completion": "Step 1: 6 * 20 = 120\nStep 2: 120 + 67 = 187\nAnswer: 187"}
+{"id": "gsm8k-60", "completion": "Step 1: 25 - 1 = 24\nStep 2: 24 - 2 = 22\nAnswer: 22"}
+{"id": "gsm8k-61", "completion": "Step 1: 500 + 800 = 1300\nStep 2: 1300 * 0.1 = 130\nStep 3: 1300 + 130 = 1430\nAnswer: 1430"}
+{"id": "gsm8k-62", "completion": "Step 1: 50000 * 0.05 = 2500\nStep 2: 2500 * 100000 = 25000000\nStep 3: 25000000 / 30 = 833333.3333\nAnswer: 833333.3333"}
+{"id": "gsm8k-63", "completion": "Step 1: 140 * 2 = 280\nStep 2: 280 * 0.1 = 28\nStep 3: 280 + 28 = 308\nAnswer: 308"}
+{"id": "gsm8k-64", "completion": "Step 1: 12 - 4 = 8\nAnswer: 8"}
+{"id": "gsm8k-65", "completion": "Step 1: 2 * 3 = 6\nStep 2: 6 * 7 = 42\nAnswer: 42"}
+{"id": "gsm8k-66", "completion": "Step 1: 4 * 5 = 20\nStep 2: 20 * 2 = 40\nAnswer: 40"}
+{"id": "gsm8k-67", "completion": "Step 1: 175 - 35 = 140\nStep 2: 140 * 2 = 280\nStep 3: 175 + 140 = 315\nStep 4: 315 + 280 = 595\nAnswer: 595"}
+{"id": "gsm8k-68", "completion": "Step 1: 60 / 2 = 30\nStep 2: 30 + 5 = 35\nAnswer: 35"}
+{"id": "gsm8k-69", "completion": "Step 1: 5 * 8 = 40\nStep 2: 100 - 40 = 60\nAnswer: 60"}
+{"id": "gsm8k-70", "completion": "Step 1: 5 * 15 = 75\nStep 2: 75 * 5 = 375\nStep 3: 375 + 8 = 383\nAnswer: 383"}
+{"id": "gsm8k-71", "completion": "Step 1: 20 * 2 = 40\nAnswer: 40"}
+{"id": "gsm8k-72", "completion": "Step 1: 43 * 3 = 129\nStep 2: 23 * 4 = 92\nStep 3: 129 + 92 = 221\nAnswer: 221"}
+{"id": "gsm8k-73", "completion": "Step 1: 150 * 5 = 750\nStep 2: 750 * 0.02 = 15\nStep 3: 15 + 750 = 765\nStep 4: 765 / 3 = 255\nAnswer: 255"}
+{"id": "gsm8k-74", "completion": "Step 1: 12 * 2.74 = 32.88\nStep 2: 9 * 1.87 = 16.83\nStep 3: 17 * 2.12 = 36.04\nStep 4: 32.88 + 16.83 = 49.71\nStep 5: 49.71 + 36.04 = 85.75\nAnswer: 85.75"}
+{"id": "gsm8k-75", "completion": "Step 1: 16 * 2 = 32\nStep 2: 32 * 2 = 64\nStep 3: 64 * 2 = 128\nStep 4: 128 * 2 = 256\nStep 5: 256 / 4 = 64\nAnswer: 64"}
+{"id": "gsm8k-76", "completion": "Step 1: 180 / 1 = 180\nStep 2: 180 * 2 = 360\nStep 3: 360 / 110 = 3.2727\nAnswer: 3.2727"}
+{"id": "gsm8k-77", "completion": "Step 1: 400 / 4 = 100\nStep 2: 100 / 2 = 50\nAnswer: 50"}
+{"id": "gsm8k-78", "completion": "Step 1: 18 / 3 = 6\nStep 2: 6 * 2.5 = 15\nStep 3: 18 / 2 = 9\nStep 4: 9 * 1 = 9\nStep 5: 15 - 9 = 6\nAnswer: 6"}
+{"id": "gsm8k-79", "completion": "Step 1: 100 - 100 * 0.3 = 70\nAnswer: 70"}
+{"id": "gsm8k-80", "completion": "Step 1: 1/6 * 24 = 4\nStep 2: 4 + 4 = 8\nStep 3: 8 + 6 = 14\nAnswer: 14"}
+{"id": "gsm8k-81", "completion": "Step 1: 10 + 21 = 31\nStep 2: 31 + 23 = 54\nStep 3: 54 - 9 = 45\nStep 4: 45 - 28 = 17\nAnswer: 17"}
+{"id": "gsm8k-82", "completion": "Step 1: 4 * 125 = 500\nStep 2: 500 - 2 = 498\nAnswer: 498"}
+{"id": "gsm8k-83", "completion": "Step 1: 3 * 25 = 75\nStep 2: 75 * 8 = 600\nAnswer: 600"}
+{"id": "gsm8k-84", "completion": "Step 1: 8 + 22 = 30\nAnswer: 30"}
+{"id": "gsm8k-85", "completion": "Step 1: 4 * 4 = 16\nStep 2: 16 * 23 = 368\nAnswer: 368"}
+{"id": "gsm8k-86", "completion": "Step 1: 4 * 3 = 12\nStep 2: 12 / 2 = 6\nStep 3: 4 + 12 = 16\nStep 4: 16 + 6 = 22\nAnswer: 22"}
+{"id": "gsm8k-87", "completion": "Step 1: 600 * 0.1 = 60\nStep 2: 600 + 60 = 660\nAnswer: 660"}
+{"id": "gsm8k-88", "completion": "Step 1: 88,000 - 10 = 87,990\nAnswer: 87,990"}
+{"id": "gsm8k-89", "completion": "Step 1: 16 * 0.75 = 12\nStep 2: 12 * 2 = 24\nAnswer: 24"}
+{"id": "gsm8k-90", "completion": "Step 1: 10 * 20 = 200\nStep 2: 200 / 2 = 100\nStep 3: 100 * 5 = 500\nAnswer: 500"}
+{"id": "gsm8k-91", "completion": "Step 1: 4 + 2 = 6\nStep 2: 6 * 3 = 18\nAnswer: 18"}
+{"id": "gsm8k-92", "completion": "Step 1: 10 - 1 = 9\nStep 2: 9 - 2 = 7\nAnswer: 7"}
+{"id": "gsm8k-93", "completion": "Step 1: 38 + 2 = 40\nStep 2: 40 * 1000000 = 40000000\nStep 3: 40000000 / 1000000 = 40\nAnswer: 40"}
+{"id": "gsm8k-94", "completion": "Step 1: 60 * 2 = 120\nStep 2: 120 + 60 = 180\nStep 3: 180 - 12 = 168\nAnswer: 168"}
+{"id": "gsm8k-95", "completion": "Step 1: 200 * 2/5 = 80\nStep 2: 80 * 2/3 = 53.3333\nAnswer: 53.3333"}
+{"id": "gsm8k-96", "completion": "Step 1: 2/3 * 9 = 6\nStep 2: 9 - 6 = 3\nAnswer: 3"}
+{"id": "gsm8k-97", "completion": "Step 1: 32 / 2 = 16\nStep 2: 16 / 3 = 5.3333\nAnswer: 5.3333"}
+{"id": "gsm8k-98", "completion": "Step 1: 30 - 5 = 25\nStep 2: 25 + 20 = 45\nAnswer: 45"}
+{"id": "gsm8k-99", "completion": "Step 1: 40 * 2 = 80\nStep 2: 80 - 18 = 62\nAnswer: 62"}
+{"id": "gsm8k-100", "completion": "Step 1: 60 + 10 = 70\nStep 2: 70 + 1 = 71\nStep 3: 71 + 20 = 91\nAnswer: 91"}
+{"id": "gsm8k-101", "completion": "Step 1: 4 + 20 = 24\nStep 2: 24 + 7 = 31\nStep 3: 31 + 8 = 39\nStep 4: 39 / 4 = 9.75\nAnswer: 9.75"}
+{"id": "gsm8k-102", "completion": "Step 1: 7 * 1 = 7\nStep 2: 7 * 1 = 7\nStep 3: 7 + 1 = 8\nAnswer: 8"}
+{"id": "gsm8k-103", "completion": "Step 1: 42 / 3 = 14\nStep 2: 14 * 10 = 140\nAnswer: 140"}
+{"id": "gsm8k-104", "completion": "Step 1: 1000 / 4 = 250\nStep 2: 250 - 1000 = -750\nAnswer: -750"}
+{"id": "gsm8k-105", "completion": "Step 1: 3 * 5 = 15\nAnswer: 15"}
+{"id": "gsm8k-106", "completion": "Step 1: 5 - 2 = 3\nStep 2: 6 - 2 = 4\nStep 3: 4 - 2 = 2\nStep 4: 3 * 4 = 12\nStep 5: 12 * 2 = 24\nAnswer: 24"}
+{"id": "gsm8k-107", "completion": "Step 1: 7 - 1 = 6\nStep 2: 6 - 1 = 5\nStep 3: 5 - 1 = 4\nAnswer: 4"}
+{"id": "gsm8k-108", "completion": "Step 1: 110 - 5 = 105\nStep 2: 105 / 2 = 52.5\nAnswer: 52.5"}
+{"id": "gsm8k-109", "completion": "Step 1: 10 * 3 = 30\nStep 2: 30 * 0.2 = 6\nStep 3: 6 + 30 = 36\nAnswer: 36"}
+{"id": "gsm8k-110", "completion": "Step 1: 24 * 2 = 48\nStep 2: 14 * 3 = 42\nStep 3: 48 + 42 = 90\nStep 4: 90 / 2 = 45\nAnswer: 45"}
+{"id": "gsm8k-111", "completion": "Step 1: 20 / 10 = 2\nStep 2: 2 * 2 = 4\nAnswer: 4"}
+{"id": "gsm8k-112", "completion": "Step 1: 4 teachers * 2 lessons = 8 lessons\nStep 2: 8 lessons * 3 = 24\nAnswer: 24"}
+{"id": "gsm8k-113", "completion": "Step 1: 2 * 15 = 30\nStep 2: 30 - 5 = 25\nAnswer: 25"}
+{"id": "gsm8k-114", "completion": "Step 1: 1800 / 6 = 300\nAnswer: 300"}
+{"id": "gsm8k-115", "completion": "Step 1: 10 * 10 = 100\nStep 2: 100 * 10 = 1000\nStep 3: 16 * 5 = 80\nStep 4: 80 * 10 = 800\nStep 5: 1000 - 800 = 200\nAnswer: 200"}
+{"id": "gsm8k-116", "completion": "Step 1: 120 / 7 = 17.1429\nAnswer: 17.1429"}
+{"id": "gsm8k-117", "completion": "Step 1: 2 * 3 = 6\nStep 2: 60 * 6 = 360\nAnswer: 360"}
+{"id": "gsm8k-118", "completion": "Step 1: 30 - 2 = 28\nStep 2: 28 / 5 = 5.6\nAnswer: 5.6"}
+{"id": "gsm8k-119", "completion": "Step 1: 40000 * 0.4 = 16000\nStep 2: 16000 + 40000 = 56000\nAnswer: 56000"}
+{"id": "gsm8k-120", "completion": "Step 1: 2 * 4 = 8\nAnswer: 8"}
+{"id": "gsm8k-121", "completion": "Step 1: 5 + 8 = 13\nStep 2: 5 * 2 = 10\nStep 3: 10 + 13 = 23\nStep 4: 8 / 2 = 4\nStep 5: 23 + 4 = 27\nAnswer: 27"}
+{"id": "gsm8k-122", "completion": "Step 1: 8 - 2 = 6\nStep 2: 6 - 2 = 4\nStep 3: 4 + 1 = 5\nAnswer: 5"}
+{"id": "gsm8k-123", "completion": "Step 1: 10 * 3 = 30\nStep 2: 30 + 5 = 35\nAnswer: 35"}
+{"id": "gsm8k-124", "completion": "Step 1: 60 / 3 = 20\nAnswer: 20"}
+{"id": "gsm8k-125", "completion": "Step 1: 5 + 12 = 17\nAnswer: 17"}
+{"id": "gsm8k-126", "completion": "Step 1: 38 + 6 = 44\nAnswer: 44"}
+{"id": "gsm8k-127", "completion": "Step 1: 20 + 50 = 70\nAnswer: 70"}
+{"id": "gsm8k-128", "completion": "Step 1: 15 * 20 = 300\nStep 2: 300 / 100 = 3\nStep 3: 3 * 4 = 12\nStep 4: 12 + 300 = 312\nAnswer: 312"}
+{"id": "gsm8k-129", "completion": "Step 1: 500 * 24 = 12000\nStep 2: 12000 / 60 = 200\nStep 3: 200 * 150 = 30000\nStep 4: 30000 / 200 = 150\nAnswer: 150"}
+{"id": "gsm8k-130", "completion": "Step 1: 60 / 3 = 20\nStep 2: 20 - 10 = 10\nAnswer: 10"}
+{"id": "gsm8k-131", "completion": "Step 1: 500 - 60 = 440\nAnswer: 440"}
+{"id": "gsm8k-132", "completion": "Step 1: 2 + 4 = 6\nStep 2: 6 + 2 = 8\nStep 3: 8 + 2 = 10\nAnswer: 10"}
+{"id": "gsm8k-133", "completion": "Step 1: 6 * 4 = 24\nStep 2: 41 - 24 = 17\nAnswer: 17"}
+{"id": "gsm8k-134", "completion": "Step 1: 4 * 15 = 60\nAnswer: 60"}
+{"id": "gsm8k-135", "completion": "Step 1: 3 * 20 = 60\nStep 2: 60 - 5 = 55\nAnswer: 55"}
+{"id": "gsm8k-136", "completion": "Step 1: 27 / 3 = 9\nAnswer: 9"}
+{"id": "gsm8k-137", "completion": "Step 1: 2 * 7.5 = 15\nStep 2: 15 + 2 = 17\nStep 3: 17 * 1 = 17\nStep 4: 17 + 2 = 19\nStep 5: 19 * 1 = 19\nStep 6: 19 + 0.2 = 19.2\nStep 7: 19.2 + 5 = 24.2\nAnswer: 24.2"}
+{"id": "gsm8k-138", "completion": "Step 1: 75 / 5 = 15\nStep 2: 15 * 8 = 120\nStep 3: 100 / 5 = 20\nStep 4: 20 * 6 = 120\nStep 5: 120 - 120 = 0\nAnswer: 0"}
+{"id": "gsm8k-139", "completion": "Step 1: 4 * 12 = 48\nStep 2: 48 + 22 = 70\nAnswer: 70"}
+{"id": "gsm8k-140", "completion": "Step 1: 20 - 12 = 8\nStep 2: 8 / 20 = 0.4\nAnswer: 0.4"}
+{"id": "gsm8k-141", "completion": "Step 1: 700 / 2 = 350\nAnswer: 350"}
+{"id": "gsm8k-142", "completion": "Step 1: 2 * 7 = 14\nStep 2: 14 * 10 = 140\nAnswer: 140"}
+{"id": "gsm8k-143", "completion": "Step 1: 2 + 3 = 5\nStep 2: 5 + 3 = 8\nStep 3: 8 + 3 = 11\nStep 4: 11 + 4 = 15\nStep 5: 15 * 0.1 = 1.5\nStep 6: 15 + 1.5 = 16.5\nAnswer: 16.5"}
+{"id": "gsm8k-144", "completion": "Step 1: 3 * 2 = 6\nStep 2: 6 * 100 = 600\nStep 3: 5 * 100 = 500\nStep 4: 600 + 500 = 1100\nStep 5: 92 - 1100 = -1008\nAnswer: -1008"}
+{"id": "gsm8k-145", "completion": "Step 1: 10 * 100 = 1000\nStep 2: 1000 / 3 = 333.3333\nAnswer: 333.3333"}
+{"id": "gsm8k-146", "completion": "Step 1: 500 * 3 = 1500\nStep 2: 1500 / 4 = 375\nStep 3: 375 + 500 = 875\nAnswer: 875"}
+{"id": "gsm8k-147", "completion": "Step 1: 30 / 2 = 15\nStep 2: 15 * 2 = 30\nStep 3: 30 + 30 = 60\nAnswer: 60"}
+{"id": "gsm8k-148", "completion": "Step 1: 10 + 12 = 22\nStep 2: 22 - 8 = 14\nAnswer: 14"}
+{"id": "gsm8k-149", "completion": "Step 1: 12 / 3 = 4\nStep 2: 4 * 4 = 16\nAnswer: 16"}
+{"id": "gsm8k-150", "completion": "Step 1: 3 * 5280 = 15840\nStep 2: 15840 / 440 = 36\nStep 3: 2 * 5280 = 10560\nStep 4: 10560 / 264 = 40\nStep 5: 36 - 40 = -4\nAnswer: -4"}
+{"id": "gsm8k-151", "completion": "Step 1: 5 * 2 = 10\nStep 2: 10 * 100 = 1000\nStep 3: 3 * 2 = 6\nStep 4: 6 * 100 = 600\nStep 5: 1000 + 600 = 1600\nAnswer: 1600"}
+{"id": "gsm8k-152", "completion": "Step 1: 10 * 6 = 60\nStep 2: 60 * 0.1 = 6\nStep 3: 10 - 6 = 4\nAnswer: 4"}
+{"id": "gsm8k-153", "completion": "Step 1: 5 + 1 = 6\nStep 2: 6 * 3 = 18\nStep 3: 18 * 2 = 36\nStep 4: 36 + 14 = 50\nAnswer: 50"}
+{"id": "gsm8k-154", "completion": "Step 1: 3 * 1 = 3\nStep 2: 3 * 3 = 9\nStep 3: 9 * 16 = 144\nStep 4: 2 * 2 = 4\nStep 5: 4 * 2 = 8\nStep 6: 8 * 16 = 128\nStep 7: 144 + 128 = 272\nAnswer: 272"}
+{"id": "gsm8k-155", "completion": "Step 1: 300 * 4 = 1200\nStep 2: 1200 / 12 = 100\nStep 3: 100 * 6 = 600\nStep 4: 600 * 100 = 60000\nAnswer: 60000"}
+{"id": "gsm8k-156", "completion": "Step 1: 200 + 400 = 600\nStep 2: 600 + 100 = 700\nAnswer: 700"}
+{"id": "gsm8k-157", "completion": "Step 1: 100 * 2 = 200\nStep 2: 200 * 15 = 3000\nStep 3: 40 * 2 = 80\nStep 4: 80 * 34 = 2720\nStep 5: 3000 - 2720 = 280\nAnswer: 280"}
+{"id": "gsm8k-158", "completion": "Step 1: 4 * 1.5 = 6\nStep 2: 2 * 4 = 8\nStep 3: 6 + 8 = 14\nStep 4: 14 + 20 = 34\nAnswer: 34"}
+{"id": "gsm8k-159", "completion": "Step 1: 11 - 6 = 5\nStep 2: 5 + 2 = 7\nAnswer: 7"}
+{"id": "gsm8k-160", "completion": "Step 1: 7 + 17 = 24\nStep 2: 24 * 2 = 48\nAnswer: 48"}
+{"id": "gsm8k-161", "completion": "Step 1: 10 + 6 = 16\nStep 2: 16 + 3 = 19\nStep 3: 19 + 5 = 24\nStep 4: 24 + 3 = 27\nAnswer: 27"}
+{"id": "gsm8k-162", "completion": "Step 1: 20 * 0.2 = 4\nStep 2: 20 + 4 = 24\nStep 3: 24 * 0.2 = 4.8\nStep 4: 24 + 4.8 = 28.8\nAnswer: 28.8"}
+{"id": "gsm8k-163", "completion": "Step 1: 3 * 5 = 15\nStep 2: 15 + 4 = 19\nAnswer: 19"}
+{"id": "gsm8k-164", "completion": "Step 1: 35 * 3 = 105\nStep 2: 105 * 100 = 10500\nStep 3: 10500 - 90 = 10410\nAnswer: 10410"}
+{"id": "gsm8k-165", "completion": "Step 1: 1500 - 1090 = 410\nStep 2: 410 - 157 = 253\nStep 3: 253 - 74 = 179\nStep 4: 179 - 102 = 77\nAnswer: 77"}
+{"id": "gsm8k-166", "completion": "Step 1: 15 * 3 = 45\nStep 2: 45 / 9 = 5\nAnswer: 5"}
+{"id": "gsm8k-167", "completion": "Step 1: Let Seth's age be S and Brooke's age be B.\nStep 2: S = 2B\nStep 3: S + 2 = 28\nStep 4: 2B + 2 = 28\nStep 5: 2B = 26\nStep 6: B = 13\nStep 7: S = 2 * 13 = 26\nAnswer: 26"}
+{"id": "gsm8k-168", "completion": "Step 1: 2 * 8 = 16\nStep 2: 16 + 2 = 18\nAnswer: 18"}
+{"id": "gsm8k-169", "completion": "Step 1: 20 * 6 = 120\nStep 2: 120 + 20 = 140\nAnswer: 140"}
+{"id": "gsm8k-170", "completion": "Step 1: 25 * 3 = 75\nStep 2: 75 + 25 = 100\nStep 3: 100 / 2 = 50\nAnswer: 50"}
+{"id": "gsm8k-171", "completion": "Step 1: 80 * 8 = 640\nStep 2: 90 * 6 = 540\nStep 3: 3 * 10 = 30\nStep 4: 640 + 540 = 1180\nStep 5: 1180 + 30 = 1210\nAnswer: 1210"}
+{"id": "gsm8k-172", "completion": "Step 1: 8 / 2 = 4\nStep 2: 4 + 3 = 7\nStep 3: 7 + 4 = 11\nAnswer: 11"}
+{"id": "gsm8k-173", "completion": "Step 1: 300 + 0.5 = 300.5\nStep 2: 200 + 0.5 = 200.5\nStep 3: 500 + 0.5 = 500.5\nStep 4: 300.5 + 200.5 = 501\nStep 5: 501 + 500.5 = 1001.5\nAnswer: 1001.5"}
+{"id": "gsm8k-174", "completion": "Step 1: 60 * 1.5 = 90\nStep 2: 90 * 5 = 450\nAnswer: 450"}
+{"id": "gsm8k-175", "completion": "Step 1: 20 * 0.5 = 10\nStep 2: 10 - 25 = -15\nStep 3: -15 / 2 = -7.5\nAnswer: -7.5"}
+{"id": "gsm8k-176", "completion": "Step 1: 240 - 80 = 160\nStep 2: 160 / 2 = 80\nStep 3: 80 - 60 = 20\nAnswer: 20"}
+{"id": "gsm8k-177", "completion": "Step 1: 1/4 * 6000 = 1500\nStep 2: 1/3 * 6000 = 2000\nStep 3: 2000 - 1500 = 500\nStep 4: 500 / 2 = 250\nStep 5: 250 + 200 = 450\nStep 6: 450 + 700 = 1150\nAnswer: 1150"}
+{"id": "gsm8k-178", "completion": "Step 1: 40 - 4 = 36\nStep 2: 36 + 10 = 46\nAnswer: 46"}
+{"id": "gsm8k-179", "completion": "Step 1: 10 * 5 = 50\nStep 2: 50 * 8 = 400\nAnswer: 400"}
+{"id": "gsm8k-180", "completion": "Step 1: 1 - 3/4 = 1/4\nStep 2: 80 * 1/4 = 20\nAnswer: 20"}
+{"id": "gsm8k-181", "completion": "Step 1: 200 / 5 = 40\nStep 2: 40 * 4 = 160\nAnswer: 160"}
+{"id": "gsm8k-182", "completion": "Step 1: 30 / 2 = 15\nStep 2: 15 + 5 = 20\nStep 3: 20 + 2 = 22\nAnswer: 22"}
+{"id": "gsm8k-183", "completion": "Step 1: 55 * 4 = 220\nStep 2: 60 - 3 = 57\nStep 3: 57 * 4 = 228\nStep 4: 228 - 220 = 8\nAnswer: 8"}
+{"id": "gsm8k-184", "completion": "Step 1: 1/6 = 0.1667\nStep 2: 2/6 = 0.3333\nStep 3: 0.3333 - 0.1667 = 0.1667\nAnswer: 0.1667"}
+{"id": "gsm8k-185", "completion": "Step 1: 20 / 2 = 10\nStep 2: 10 + 20 = 30\nAnswer: 30"}
+{"id": "gsm8k-186", "completion": "Step 1: 160 / 6 = 26.6667\nAnswer: 26.6667"}
+{"id": "gsm8k-187", "completion": "Step 1: 100 * 0.02 = 2\nStep 2: 2 * 3 = 6\nAnswer: 6"}
+{"id": "gsm8k-188", "completion": "Step 1: 400 / 20 = 20\nStep 2: 20 / 30 = 0.6667\nAnswer: 0.6667"}
+{"id": "gsm8k-189", "completion": "Step 1: 20.25 + 4.5 = 24.75\nStep 2: 24.75 / 2 = 12.375\nStep 3: 12.375 + 33 = 45.375\nStep 4: 45.375 / 3 = 15.125\nAnswer: 15.125"}
+{"id": "gsm8k-190", "completion": "Step 1: 3 * 60 = 180\nStep 2: 180 * 2 = 360\nAnswer: 360"}
+{"id": "gsm8k-191", "completion": "Step 1: 3.5 * 10 = 35\nStep 2: 35 / 7 = 5\nAnswer: 5"}
+{"id": "gsm8k-192", "completion": "Step 1: 10 * 10 = 100\nStep 2: 2 * 10 = 20\nStep 3: 50 - 100 = -50\nStep 4: -50 + 20 = -30\nStep 5: -30 / 100 = -0.3\nStep 6: 100 - 30 = 70\nAnswer: 70"}
+{"id": "gsm8k-193", "completion": "Step 1: 18 / 3 = 6\nStep 2: 6 + 18 = 24\nAnswer: 24"}
+{"id": "gsm8k-194", "completion": "Step 1: 5 * 2 = 10\nStep 2: 20 - 10 = 10\nAnswer: 10"}
+{"id": "gsm8k-195", "completion": "Step 1: 1.2 + 0.3 = 1.5\nStep 2: 1.5 * 8 = 12\nAnswer: 12"}
+{"id": "gsm8k-196", "completion": "Step 1: 40 * 2 = 80\nStep 2: 200 - 80 = 120\nAnswer: 120"}
+{"id": "gsm8k-197", "completion": "Step 1: 23786 - 8417 = 15369\nAnswer: 15369"}
+{"id": "gsm8k-198", "completion": "Step 1: 20 * 3 = 60\nStep 2: 60 - 20 = 40\nStep 3: 60 + 40 = 100\nAnswer: 100"}
+{"id": "gsm8k-199", "completion": "Step 1: 1000 * 5 = 5000\nStep 2: 5000 * 2 = 10000\nAnswer: 10000"}
+{"id": "gsm8k-200", "completion": "Step 1: 5 + 6 = 11\nStep 2: 11 * 5 = 55\nAnswer: 55"}
+{"id": "gsm8k-201", "completion": "Step 1: 2000 * 5 = 10000\nStep 2: 10000 + 5000 = 15000\nAnswer: 15000"}
+{"id": "gsm8k-202", "completion": "Step 1: 10 * 5 = 50\nStep 2: 50 * 2 = 100\nAnswer: 100"}
+{"id": "gsm8k-203", "completion": "Step 1: 2 * 7 = 14\nStep 2: 14 + 3 = 17\nStep 3: 17 + 1 = 18\nStep 4: 18 + 8 = 26\nAnswer: 26"}
+{"id": "gsm8k-204", "completion": "Step 1: 22 + 10 = 32\nStep 2: 32 + 6 = 38\nStep 3: 38 + 2 = 40\nAnswer: 40"}
+{"id": "gsm8k-205", "completion": "Step 1: 89 + 71 = 160\nStep 2: 160 + 92 = 252\nStep 3: 252 + 100 = 352\nStep 4: 352 + 86 = 438\nStep 5: 438 + 6 = 444\nStep 6: 444 / 6 = 74\nAnswer: 74"}
+{"id": "gsm8k-206", "completion": "Step 1: 5 * 25 = 125\nStep 2: 125 * 4 = 500\nStep 3: 2 * 60 = 120\nStep 4: 120 * 3 = 360\nStep 5: 500 + 360 = 860\nAnswer: 860"}
+{"id": "gsm8k-207", "completion": "Step 1: 40 * 2 = 80\nStep 2: 80 + 80 = 160\nAnswer: 160"}
+{"id": "gsm8k-208", "completion": "Step 1: 4 * 3 = 12\nStep 2: 12 * 5 = 60\nAnswer: 60"}
+{"id": "gsm8k-209", "completion": "Step 1: 6000 / 2 = 3000\nStep 2: 3000 + 1200 = 4200\nStep 3: 4200 / 100 = 42\nAnswer: 42"}
+{"id": "gsm8k-210", "completion": "Step 1: 30 + 2 * 20 = 70\nStep 2: 70 - 10 = 60\nStep 3: 60 / 4 = 15\nAnswer: 15"}
+{"id": "gsm8k-211", "completion": "Step 1: Let's say the number of red chickens is R, and the number of white chickens is W.\nStep 2: W = R + 2\nStep 3: 3R + 5W = 42\nStep 4: 3R + 5(R + 2) = 42\nStep 5: 3R + 5R + 10 = 42\nStep 6: 8R = 32\nStep 7: R = 4\nAnswer: 4"}
+{"id": "gsm8k-212", "completion": "Step 1: 1.5 + 6 = 7.5\nStep 2: 7.5 / 3 = 2.5\nAnswer: 2.5"}
+{"id": "gsm8k-213", "completion": "Step 1: 100 + 50 = 150\nStep 2: 150 + 500 = 650\nAnswer: 650"}
+{"id": "gsm8k-214", "completion": "Step 1: 4 * 2 = 8\nStep 2: 8 + 4 = 12\nStep 3: 12 / 4 = 3\nAnswer: 3"}
+{"id": "gsm8k-215", "completion": "Step 1: 320 + 32 = 352\nStep 2: 352 / 8 = 44\nAnswer: 44"}
+{"id": "gsm8k-216", "completion": "Step 1: 2000 + 2000 * 0.1 = 2200\nStep 2: 2200 / 12 = 183.3333\nStep 3: 183.3333 - 165 = 18.3333\nAnswer: 18.3333"}
+{"id": "gsm8k-217", "completion": "Step 1: 4 + 7 = 11\nAnswer: 11"}
+{"id": "gsm8k-218", "completion": "Step 1: 21 + 3 = 24\nStep 2: 24 / 2 = 12\nStep 3: 12 + 3 = 15\nStep 4: 15 + 3 = 18\nAnswer: 18"}
+{"id": "gsm8k-219", "completion": "Step 1: 10 + 68 = 78\nStep 2: 78 + 17 = 95\nAnswer: 95"}
+{"id": "gsm8k-220", "completion": "Step 1: 10 * 3 = 30\nStep 2: 5 * 8 = 40\nStep 3: 30 + 40 = 70\nAnswer: 70"}
+{"id": "gsm8k-221", "completion": "Step 1: 120 - 90 = 30\nStep 2: 30 * 2 = 60\nAnswer: 60"}
+{"id": "gsm8k-222", "completion": "Step 1: 90 - 40 = 50\nStep 2: 90 + 50 = 140\nAnswer: 140"}
+{"id": "gsm8k-223", "completion": "Step 1: 15000 / 3 = 5000\nStep 2: 5000 + 15000 = 20000\nAnswer: 20000"}
+{"id": "gsm8k-224", "completion": "Step 1: 30 * 3 = 90\nStep 2: 18 * 5 = 90\nStep 3: 90 + 90 = 180\nAnswer: 180"}
+{"id": "gsm8k-225", "completion": "Step 1: 6 / 2 = 3\nStep 2: 3 + 6 = 9\nAnswer: 9"}
+{"id": "gsm8k-226", "completion": "Step 1: 40 - 8 = 32\nStep 2: 32 + 14 = 46\nStep 3: 46 / 30 = 1.5333\nAnswer: 1.5333"}
+{"id": "gsm8k-227", "completion": "Step 1: 6.5 + 2 = 8.5\nStep 2: 8.5 + 1 = 9.5\nStep 3: 9.5 + 1 = 10.5\nStep 4: 10.5 + 2 = 12.5\nStep 5: 12.5 + 3 = 15.5\nStep 6: 15.5 - 5 = 10.5\nAnswer: 10.5"}
+{"id": "gsm8k-228", "completion": "Step 1: 4 + 2 = 6\nStep 2: 6 * 360 = 2160\nStep 3: 2160 / 60 = 36\nAnswer: 36"}
+{"id": "gsm8k-229", "completion": "Step 1: 120 * 0.3 = 36\nStep 2: 120 - 36 = 84\nStep 3: 84 * 3/4 = 63\nAnswer: 63"}
+{"id": "gsm8k-230", "completion": "Step 1: 12 * 20000 = 240000\nStep 2: 240000 * 0.1 = 24000\nStep 3: 24000 + 1000 = 25000\nAnswer: 25000"}
+{"id": "gsm8k-231", "completion": "Step 1: 20 + 5 = 25\nStep 2: 25 * 2 = 50\nAnswer: 50"}
+{"id": "gsm8k-232", "completion": "Step 1: 50 / 2 = 25\nAnswer: 25"}
+{"id": "gsm8k-233", "completion": "Step 1: 36 / 3 = 12\nStep 2: 12 + 12 = 24\nAnswer: 24"}
+{"id": "gsm8k-234", "completion": "Step 1: 6 * 2 = 12\nStep 2: 12 / 3 = 4\nAnswer: 4"}
+{"id": "gsm8k-235", "completion": "Step 1: 20 * 4 = 80\nStep 2: 80 / 8 = 10\nAnswer: 10"}
+{"id": "gsm8k-236", "completion": "Step 1: 25 / 5 = 5\nAnswer: 5"}
+{"id": "gsm8k-237", "completion": "Step 1: 20 + 10 = 30\nStep 2: 30 * 3 = 90\nAnswer: 90"}
+{"id": "gsm8k-238", "completion": "Step 1: 20 + 5 = 25\nStep 2: 25 - 2 = 23\nAnswer: 23"}
+{"id": "gsm8k-239", "completion": "Step 1: 1000 * 0.3 = 300\nStep 2: 300 / 5 = 60\nStep 3: 1000 - 300 = 700\nStep 4: 700 - 60 = 640\nAnswer: 640"}
+{"id": "gsm8k-240", "completion": "Step 1: 54 / 2 = 27\nStep 2: 27 + 6 = 33\nAnswer: 33"}
+{"id": "gsm8k-241", "completion": "Step 1: 2 + 1 = 3\nAnswer: 3"}
+{"id": "gsm8k-242", "completion": "Step 1: 2 * 5 = 10\nStep 2: 10 * 2 = 20\nStep 3: 20 / 6 = 3.3333\nAnswer: 3.3333"}
+{"id": "gsm8k-243", "completion": "Step 1: 15 * 30 = 450\nStep 2: 1000 - 450 = 550\nAnswer: 550"}
+{"id": "gsm8k-244", "completion": "Step 1: 5 * 2 = 10\nStep 2: 10 + 5 = 15\nStep 3: 27 - 15 = 12\nAnswer: 12"}
+{"id": "gsm8k-245", "completion": "Step 1: 32 - 4 = 28\nStep 2: 28 / 2 = 14\nAnswer: 14"}
+{"id": "gsm8k-246", "completion": "Step 1: 250 * 6 = 1500\nStep 2: 1500 * 4 = 6000\nStep 3: 6000 * 5 = 30000\nStep 4: 30000 * 0.1 = 3000\nAnswer: 3000"}
+{"id": "gsm8k-247", "completion": "Step 1: 12 + 43 = 55\nStep 2: 55 + 15 = 70\nStep 3: 70 + 4 = 74\nStep 4: 74 + 22 = 96\nStep 5: 96 / 3 = 32\nAnswer: 32"}
+{"id": "gsm8k-248", "completion": "Step 1: 4 * 50 = 200\nStep 2: 200 * 1.5 = 300\nAnswer: 300"}
+{"id": "gsm8k-249", "completion": "Step 1: 5 * 2 = 10\nStep 2: 10 * 2 = 20\nStep 3: 200 * 20 = 4000\nAnswer: 4000"}
+{"id": "gsm8k-250", "completion": "Step 1: 20 * 3 = 60\nStep 2: 60 / 2 = 30\nStep 3: 30 - 15 = 15\nStep 4: 15 - 12 = 3\nAnswer: 3"}
+{"id": "gsm8k-251", "completion": "Step 1: 61 - 9 = 52\nStep 2: 52 + 18 = 70\nAnswer: 70"}
+{"id": "gsm8k-252", "completion": "Step 1: 15 * 3 = 45\nStep 2: 45 - 3 = 42\nStep 3: 10 + 42 = 52\nStep 4: 52 + 15 = 67\nAnswer: 67"}
+{"id": "gsm8k-253", "completion": "Step 1: 4 * 3 = 12\nStep 2: 12 + 6 = 18\nAnswer: 18"}
+{"id": "gsm8k-254", "completion": "Step 1: 30 - 0.3 = 29.7\nStep 2: 29.7 / 4 = 7.425\nAnswer: 7.425"}
+{"id": "gsm8k-255", "completion": "Step 1: 20 + 40 = 60\nStep 2: 60 / 20 = 3\nAnswer: 3"}
+{"id": "gsm8k-256", "completion": "Step 1: 100 * 0.01 = 1\nStep 2: 40 * 0.05 = 2\nStep 3: 20 * 0.1 = 2\nStep 4: 40 * 1 = 40\nStep 5: 1 + 2 = 3\nStep 6: 3 + 2 = 5\nStep 7: 5 + 40 = 45\nAnswer: 45"}
+{"id": "gsm8k-257", "completion": "Step 1: 200 * 10 = 2000\nStep 2: 2000 / 10 = 200\nStep 3: 200 * 400 = 80000\nStep 4: 80000 * 0.3 = 24000\nAnswer: 24000"}
+{"id": "gsm8k-258", "completion": "Step 1: 0.5 * 8 = 4\nStep 2: 4 + 2 = 6\nAnswer: 6"}
+{"id": "gsm8k-259", "completion": "Step 1: 52 / 2 = 26\nStep 2: 26 + 4 = 30\nStep 3: 30 + 8 = 38\nAnswer: 38"}
+{"id": "gsm8k-260", "completion": "Step 1: 36 + 30 = 66\nStep 2: 66 / 12 = 5.5\nAnswer: 5.5"}
+{"id": "gsm8k-261", "completion": "Step 1: 9,300 / 3 = 3,100\nStep 2: 3,100 * 100 = 310,000\nAnswer: 310,000"}
+{"id": "gsm8k-262", "completion": "Step 1: 5 * 50 = 250\nStep 2: 250 + 20 = 270\nAnswer: 270"}
+{"id": "gsm8k-263", "completion": "Step 1: 6 / 2 = 3\nStep 2: 3 * 2 = 6\nStep 3: 6 + 5 = 11\nAnswer: 11"}
+{"id": "gsm8k-264", "completion": "Step 1: 100 + 25 = 125\nStep 2: 125 + 50 = 175\nAnswer: 175"}
+{"id": "gsm8k-265", "completion": "Step 1: 350000 * 0.05 = 17500\nStep 2: 350000 * 0.12 = 42000\nStep 3: 17500 + 42000 = 59500\nStep 4: 59500 - 350000 = -290500\nAnswer: -290500"}
+{"id": "gsm8k-266", "completion": "Step 1: 400000 * 0.03 = 12000\nStep 2: 400000 * 0.05 = 20000\nStep 3: 12000 + 20000 = 32000\nStep 4: 32000 - 250000 = -218000\nAnswer: -218000"}
+{"id": "gsm8k-267", "completion": "Step 1: 20 + 0.4 = 20.4\nStep 2: 20.4 + 5 = 25.4\nAnswer: 25.4"}
+{"id": "gsm8k-268", "completion": "Step 1: 50 * 5 = 250\nStep 2: 15 * 75 = 1125\nStep 3: 250 + 1125 = 1375\nAnswer: 1375"}
+{"id": "gsm8k-269", "completion": "Step 1: 16 / 2 = 8\nAnswer: 8"}
+{"id": "gsm8k-270", "completion": "Step 1: 300 + 12 = 312\nStep 2: 312 / 2 = 156\nStep 3: 156 + 3 = 159\nAnswer: 159"}
+{"id": "gsm8k-271", "completion": "Step 1: 3 * 2 = 6\nStep 2: 6 * 2 = 12\nStep 3: 12 + 4 = 16\nAnswer: 16"}
+{"id": "gsm8k-272", "completion": "Step 1: 4.2 + 9.45 = 13.65\nStep 2: 13.65 + 1.35 = 15\nStep 3: 20 - 15 = 5\nAnswer: 5"}
+{"id": "gsm8k-273", "completion": "Step 1: 1800 - 900 = 900\nStep 2: 900 / 2 = 450\nStep 3: 450 / 10 = 45\nAnswer: 45"}
+{"id": "gsm8k-274", "completion": "Step 1: 20 * 40 = 800\nStep 2: 800 + 80 = 880\nAnswer: 880"}
+{"id": "gsm8k-275", "completion": "Step 1: 54 * 1 = 54\nStep 2: 54 / 3 = 18\nStep 3: 18 + 6 = 24\nStep 4: 24 * 4 = 96\nAnswer: 96"}
+{"id": "gsm8k-276", "completion": "Step 1: 80 * 2/5 = 32\nStep 2: 32 * 1/2 = 16\nStep 3: 16 * 5/8 = 10\nStep 4: 80 - 32 = 48\nStep 5: 48 - 10 = 38\nAnswer: 38"}
+{"id": "gsm8k-277", "completion": "Step 1: 3 * 30 = 90\nStep 2: 10 * 15 = 150\nStep 3: 90 + 150 = 240\nStep 4: 240 / 60 = 4\nAnswer: 4"}
+{"id": "gsm8k-278", "completion": "Step 1: 20 + 10 = 30\nAnswer: 30"}
+{"id": "gsm8k-279", "completion": "Step 1: Let Sam's current age be S. Then Ruby's current age is 6S.\nStep 2: In 9 years, Sam will be S + 9 and Ruby will be 6S + 9.\nStep 3: 6S + 9 = 3(S + 9)\nStep 4: 6S + 9 = 3S + 27\nStep 5: 3S = 9\nStep 6: S = 3\nAnswer: 3"}
+{"id": "gsm8k-280", "completion": "Step 1: 20 * 0.25 = 5\nStep 2: 4 * 0.5 = 2\nStep 3: 5 + 2 = 7\nAnswer: 7"}
+{"id": "gsm8k-281", "completion": "Step 1: 70 * 2 = 140\nStep 2: 140 + 60 = 200\nStep 3: 200 / 2 = 100\nAnswer: 100"}
+{"id": "gsm8k-282", "completion": "Step 1: 12 + 3 = 15\nStep 2: 15 * 2 = 30\nStep 3: 30 / 3 = 10\nStep 4: 10 * 15 = 150\nAnswer: 150"}
+{"id": "gsm8k-283", "completion": "Step 1: 25 - 8 = 17\nStep 2: 17 * 4 = 68\nAnswer: 68"}
+{"id": "gsm8k-284", "completion": "Step 1: 20 + 40 = 60\nStep 2: 60 + 60 = 120\nStep 3: 120 * 2 = 240\nAnswer: 240"}
+{"id": "gsm8k-285", "completion": "Step 1: 9 * 2 = 18\nStep 2: 18 + 3 = 21\nAnswer: 21"}
+{"id": "gsm8k-286", "completion": "Step 1: 5 * 25 = 125\nStep 2: 125 + 2 = 127\nStep 3: 127 - 55 = 72\nAnswer: 72"}
+{"id": "gsm8k-287", "completion": "Step 1: 76 - 3 = 73\nStep 2: 73 - 2 = 71\nStep 3: 71 / 5 = 14.2\nAnswer: 14.2"}
+{"id": "gsm8k-288", "completion": "Step 1: 80 * 75 = 6000\nStep 2: 6000 / 2000 = 3\nAnswer: 3"}
+{"id": "gsm8k-289", "completion": "Step 1: 60 / 2 = 30\nStep 2: 480 / 30 = 16\nAnswer: 16"}
+{"id": "gsm8k-290", "completion": "Step 1: 22 + 5 = 27\nStep 2: 27 * 10 = 270\nAnswer: 270"}
+{"id": "gsm8k-291", "completion": "Step 1: 4 * 6 = 24\nStep 2: 8 * 5 = 40\nStep 3: 40 - 24 = 16\nAnswer: 16"}
+{"id": "gsm8k-292", "completion": "Step 1: 11 - 8 = 3\nStep 2: 3 * 60 = 180\nStep 3: 180 / 10 = 18\nStep 4: 18 * 5 = 90\nAnswer: 90"}
+{"id": "gsm8k-293", "completion": "Step 1: 21 - 3 = 18\nStep 2: 18 * 2 = 36\nStep 3: 36 + 3 = 39\nStep 4: 39 + 21 = 60\nStep 5: 60 + 3 = 63\nAnswer: 63"}
+{"id": "gsm8k-294", "completion": "Step 1: 8 / 2 = 4\nStep 2: 4 + 8 = 12\nStep 3: 15 - 12 = 3\nAnswer: 3"}
+{"id": "gsm8k-295", "completion": "Step 1: 100 + 20 = 120\nStep 2: 50 - 10 = 40\nStep 3: 20 * 2 = 40\nStep 4: 120 + 40 = 160\nStep 5: 40 + 160 = 200\nAnswer: 200"}
+{"id": "gsm8k-296", "completion": "Step 1: 5 * 2 = 10\nStep 2: 10 * 0.2 = 2\nStep 3: 42 / 2 = 21\nAnswer: 21"}
+{"id": "gsm8k-297", "completion": "Step 1: 120 - 20 = 100\nStep 2: 100 - 15 = 85\nStep 3: 85 - 18 = 67\nAnswer: 67"}
+{"id": "gsm8k-298", "completion": "Step 1: 200 + 50 = 250\nStep 2: 250 + 50 = 300\nStep 3: 300 + 50 = 350\nAnswer: 350"}
+{"id": "gsm8k-299", "completion": "Step 1: 30 * 2 = 60\nStep 2: 60 * 5 = 300\nStep 3: 300 * 50 = 15000\nStep 4: 15000 + 150 = 15150\nAnswer: 15150"}
+{"id": "gsm8k-300", "completion": "Step 1: 16 + 23 = 39\nStep 2: 39 * 2 = 78\nAnswer: 78"}
+{"id": "gsm8k-301", "completion": "Step 1: 32 * 2 = 64\nAnswer: 64"}
+{"id": "gsm8k-302", "completion": "Step 1: 50 / 2 = 25\nStep 2: 25 + 10 = 35\nAnswer: 35"}
+{"id": "gsm8k-303", "completion": "Step 1: 45 * 20 = 900\nAnswer: 900"}
+{"id": "gsm8k-304", "completion": "Step 1: 10 * 5 = 50\nStep 2: 50 * 10 = 500\nStep 3: 500 + 300 = 800\nAnswer: 800"}
+{"id": "gsm8k-305", "completion": "Step 1: 100 - 80 = 20\nAnswer: 20"}
+{"id": "gsm8k-306", "completion": "Step 1: 60 * 2/3 = 40\nStep 2: 40 / 2 = 20\nAnswer: 20"}
+{"id": "gsm8k-307", "completion": "Step 1: 8 / 4 = 2\nAnswer: 2"}
+{"id": "gsm8k-308", "completion": "Step 1: 2 * 11 = 22\nStep 2: 4 * 0.5 = 2\nStep 3: 22 + 2 = 24\nAnswer: 24"}
+{"id": "gsm8k-309", "completion": "Step 1: 15 / 3 = 5\nStep 2: 5 / 5 = 1\nAnswer: 1"}
+{"id": "gsm8k-310", "completion": "Step 1: 6 * 100 = 600\nStep 2: 5 * 600 = 3000\nStep 3: 3000 + 700 = 3700\nStep 4: 6000 - 3700 = 2300\nAnswer: 2300"}
+{"id": "gsm8k-311", "completion": "Step 1: 3 * 3 = 9\nStep 2: 2 * 2 = 4\nStep 3: 9 + 4 = 13\nStep 4: 13 * 7 = 91\nAnswer: 91"}
+{"id": "gsm8k-312", "completion": "Step 1: 30 - 3 = 27\nStep 2: 27 + 5 = 32\nAnswer: 32"}
+{"id": "gsm8k-313", "completion": "Step 1: 46 / 2 = 23\nStep 2: 23 + 6 = 29\nStep 3: 3000 * 29 = 87000\nAnswer: 87000"}
+{"id": "gsm8k-314", "completion": "Step 1: Let the number of players on the defense be D.\nStep 2: The number of players on the offense is 2D.\nStep 3: The number of players on the special teams is 0.5D.\nStep 4: The total number of players is D + 2D = 3D.\nStep 5: 3D = 105\nStep 6: D = 105 / 3 = 35\nAnswer: 35"}
+{"id": "gsm8k-315", "completion": "Step 1: 2 * 6 = 12\nStep 2: 3 * 4 = 12\nStep 3: 12 + 12 = 24\nStep 4: 24 - 8 = 16\nStep 5: 16 / 4 = 4\nStep 6: 16 + 4 = 20\nAnswer: 20"}
+{"id": "gsm8k-316", "completion": "Step 1: 20 * 2 = 40\nStep 2: 40 / 5 = 8\nStep 3: 8 + 50 = 58\nAnswer: 58"}
+{"id": "gsm8k-317", "completion": "Step 1: 6 * 4 = 24\nStep 2: 24 * 5 = 120\nStep 3: 120 * 0.1 = 12\nAnswer: 12"}
+{"id": "gsm8k-318", "completion": "Step 1: 30 * 3 = 90\nStep 2: 90 / 10 = 9\nStep 3: 90 + 9 = 99\nAnswer: 99"}
+{"id": "gsm8k-319", "completion": "Step 1: 45 * 3 = 135\nAnswer: 135"}
+{"id": "gsm8k-320", "completion": "Step 1: 25 + 15 = 40\nStep 2: 40 / 4 = 10\nStep 3: 10 - 22 = -12\nAnswer: -12"}
+{"id": "gsm8k-321", "completion": "Step 1: 4 / 2 = 2\nStep 2: 2 - 1 = 1\nAnswer: 1"}
+{"id": "gsm8k-322", "completion": "Step 1: 26 - 2 = 24\nStep 2: 24 / 3 = 8\nAnswer: 8"}
+{"id": "gsm8k-323", "completion": "Step 1: 65 / 13 = 5\nStep 2: 5 * 12 = 60\nStep 3: 60 + 15 = 75\nAnswer: 75"}
+{"id": "gsm8k-324", "completion": "Step 1: 7 * 2 = 14\nAnswer: 14"}
+{"id": "gsm8k-325", "completion": "Step 1: 100 * 2/5 = 40\nStep 2: 40 * 2000 = 80000\nAnswer: 80000"}
+{"id": "gsm8k-326", "completion": "Step 1: 20 + 8 = 28\nStep 2: 28 + 7 = 35\nStep 3: 35 - 5 = 30\nAnswer: 30"}
+{"id": "gsm8k-327", "completion": "Step 1: 24 - 2 = 22\nStep 2: 22 - 14 = 8\nStep 3: 8 * 2 = 16\nStep 4: 16 - 3 = 13\nStep 5: 13 - 2 = 11\nAnswer: 11"}
+{"id": "gsm8k-328", "completion": "Step 1: 100 - 60 = 40\nStep 2: 40 / 3 = 13.3333\nAnswer: 13.3333"}
+{"id": "gsm8k-329", "completion": "Step 1: 7 + 10 = 17\nStep 2: 17 - 3 = 14\nAnswer: 14"}
+{"id": "gsm8k-330", "completion": "Step 1: 80 - 40 = 40\nStep 2: 40 / 2 = 20\nStep 3: 43 - 20 = 23\nAnswer: 23"}
+{"id": "gsm8k-331", "completion": "Step 1: 15 * 2000 = 30000\nStep 2: 30000 * 0.2 = 6000\nStep 3: 6000 / 1000 = 6\nStep 4: 6000 - 6 = 5994\nStep 5: 42000 - 5994 = 36006\nAnswer: 36006"}
+{"id": "gsm8k-332", "completion": "Step 1: 220 * 0.4 = 88\nStep 2: 88 / 2 = 44\nAnswer: 44"}
+{"id": "gsm8k-333", "completion": "Step 1: 6 * 350 = 2100\nStep 2: 2100 + 1350 = 3450\nStep 3: 9 * 250 = 2250\nStep 4: 2250 + 1100 = 3350\nStep 5: 3450 - 3350 = 100\nAnswer: 100"}
+{"id": "gsm8k-334", "completion": "Step 1: 8 + 10 = 18\nStep 2: 18 + 1 = 19\nStep 3: 19 + 5 = 24\nStep 4: 24 / 4 = 6\nAnswer: 6"}
+{"id": "gsm8k-335", "completion": "Step 1: 30 * 8 = 240\nStep 2: 240 + 70 = 310\nAnswer: 310"}
+{"id": "gsm8k-336", "completion": "Step 1: 8 * 50 = 40\nStep 2: 40 / 100 = 0.4\nStep 3: 8 * 0.4 = 3.2\nStep 4: 8 * 25 = 20\nStep 5: 20 / 100 = 0.2\nStep 6: 3.2 * 0.2 = 0.64\nAnswer: 0.64"}
+{"id": "gsm8k-337", "completion": "Step 1: 3 * 2 = 6\nStep 2: 6 / 2 = 3\nAnswer: 3"}
+{"id": "gsm8k-338", "completion": "Step 1: 200 - 2 = 198\nStep 2: 198 / 3 = 66\nAnswer: 66"}
+{"id": "gsm8k-339", "completion": "Step 1: 60 / 2 = 30\nAnswer: 30"}
+{"id": "gsm8k-340", "completion": "Step 1: 3 + 1 = 4\nStep 2: 4 + 1 = 5\nStep 3: 5 + 1 = 6\nStep 4: 6 + 1 = 7\nStep 5: 7 - 3 = 4\nAnswer: 4"}
+{"id": "gsm8k-341", "completion": "Step 1: 50 + 10 = 60\nStep 2: 60 + 20 = 80\nAnswer: 80"}
+{"id": "gsm8k-342", "completion": "Step 1: 24 * 2 = 48\nStep 2: 48 + 15 = 63\nAnswer: 63"}
+{"id": "gsm8k-343", "completion": "Step 1: 5000 * 1/5 = 1000\nStep 2: 1000 + 5000 = 6000\nStep 3: 6000 * 30 = 180000\nAnswer: 180000"}
+{"id": "gsm8k-344", "completion": "Step 1: 5 + 4 = 9\nStep 2: 9 + 7 = 16\nAnswer: 16"}
+{"id": "gsm8k-345", "completion": "Step 1: 40 * 4 = 160\nStep 2: 50 * 3 = 150\nStep 3: 160 + 150 = 310\nAnswer: 310"}
+{"id": "gsm8k-346", "completion": "Step 1: 1 * 36 = 36\nStep 2: 36 / 4 = 9\nStep 3: 9 * 5 = 45\nStep 4: 45 + 1 = 46\nAnswer: 46"}
+{"id": "gsm8k-347", "completion": "Step 1: 30 * 2 = 60\nStep 2: 60 * 0.4 = 24\nAnswer: 24"}
+{"id": "gsm8k-348", "completion": "Step 1: 220 * 5 = 1100\nStep 2: 1100 / 100 = 11\nStep 3: 11 - 10 = 1\nAnswer: 1"}
+{"id": "gsm8k-349", "completion": "Step 1: 25 * 4 = 100\nStep 2: 100 + 20 = 120\nStep 3: 120 + 100 = 220\nAnswer: 220"}
+{"id": "gsm8k-350", "completion": "Step 1: 1 + 3 = 4\nStep 2: 4 + 0.5 = 4.5\nStep 3: 4.5 + 0.5 = 5\nStep 4: 5 + 2 = 7\nAnswer: 7"}
+{"id": "gsm8k-351", "completion": "Step 1: 30 * 2 = 60\nStep 2: 60 + 30 = 90\nStep 3: 100 - 90 = 10\nAnswer: 10"}
+{"id": "gsm8k-352", "completion": "Step 1: 36 - 11 = 25\nStep 2: 25 - 4 = 21\nAnswer: 21"}
+{"id": "gsm8k-353", "completion": "Step 1: 6 / 2 = 3\nStep 2: 3 + 3 = 6\nStep 3: 6 / 100 = 0.06\nAnswer: 0.06"}
+{"id": "gsm8k-354", "completion": "Step 1: 10 * 20 = 200\nStep 2: 5 * 15 = 75\nStep 3: 200 + 75 = 275\nStep 4: 400 - 275 = 125\nAnswer: 125"}
+{"id": "gsm8k-355", "completion": "Step 1: 6 + 5 = 11\nStep 2: 11 * 2 = 22\nAnswer: 22"}
+{"id": "gsm8k-356", "completion": "Step 1: 6 * 2 = 12\nStep 2: 5 * 1 = 5\nStep 3: 12 + 5 = 17\nStep 4: 28 - 17 = 11\nStep 5: 11 + 10 = 21\nAnswer: 21"}
+{"id": "gsm8k-357", "completion": "Step 1: 90 - 5 = 85\nStep 2: 85 / 10 = 8.5\nAnswer: 8.5"}
+{"id": "gsm8k-358", "completion": "Step 1: 4 * 25 = 100\nStep 2: 100 / 100 = 1\nStep 3: 1 * 5 = 5\nAnswer: 5"}
+{"id": "gsm8k-359", "completion": "Step 1: 10 / 1.5 = 6.6667\nStep 2: 6.6667 / 2 = 3.3333\nAnswer: 3.3333"}
+{"id": "gsm8k-360", "completion": "Step 1: 45 + 5 = 50\nStep 2: 50 / 2 = 25\nAnswer: 25"}
+{"id": "gsm8k-361", "completion": "Step 1: 100 - 50 = 50\nStep 2: 50 + 100 = 150\nStep 3: 150 + 75 = 225\nStep 4: 225 * 3 = 675\nStep 5: 18000 / 675 = 27.2222\nAnswer: 27.2222"}
+{"id": "gsm8k-362", "completion": "Step 1: 4 * 2 = 8\nStep 2: 3 * 8 = 24\nStep 3: 24 / 2 = 12\nAnswer: 12"}
+{"id": "gsm8k-363", "completion": "Step 1: 200 + 10 = 210\nStep 2: 210 / 70 = 3\nStep 3: 240 / 80 = 3\nStep 4: 3 + 3 = 6\nAnswer: 6"}
+{"id": "gsm8k-364", "completion": "Step 1: 96 - 43 = 53\nStep 2: 53 - 4 = 49\nAnswer: 49"}
+{"id": "gsm8k-365", "completion": "Step 1: 6 * 2 = 12\nAnswer: 12"}
+{"id": "gsm8k-366", "completion": "Step 1: 42 - 15 - 18 = 9\nAnswer: 9"}
+{"id": "gsm8k-367", "completion": "Step 1: 3 * 4 = 12\nStep 2: 12 - 5 = 7\nStep 3: 7 * 3 = 21\nStep 4: 21 + 50 = 71\nAnswer: 71"}
+{"id": "gsm8k-368", "completion": "Step 1: 3 * 8 = 24\nStep 2: 24 + 14 = 38\nAnswer: 38"}
+{"id": "gsm8k-369", "completion": "Step 1: 44 * 20 = 880\nStep 2: 880 * 0.2 = 176\nStep 3: 176 + 880 = 1056\nStep 4: 1056 / 4 = 264\nStep 5: 264 * 5 = 1320\nStep 6: 1320 + 12 = 1332\nAnswer: 1332"}
+{"id": "gsm8k-370", "completion": "Step 1: 400 * 0.2 = 80\nStep 2: 400 - 80 = 320\nAnswer: 320"}
+{"id": "gsm8k-371", "completion": "Step 1: 14 * 2 = 28\nStep 2: 28 / 2 = 14\nStep 3: 14 - 6 = 8\nAnswer: 8"}
+{"id": "gsm8k-372", "completion": "Step 1: 1 + 2 = 3\nStep 2: 3 * 2 = 6\nAnswer: 6"}
+{"id": "gsm8k-373", "completion": "Step 1: 400000 * 0.4 = 160000\nStep 2: 160000 * 100000 = 16000000000\nAnswer: 16000000000"}
+{"id": "gsm8k-374", "completion": "Step 1: 30 / 2 = 15\nStep 2: 15 + 15 = 30\nAnswer: 30"}
+{"id": "gsm8k-375", "completion": "Step 1: 12 - 6 = 6\nStep 2: 6 * 8 = 48\nAnswer: 48"}
+{"id": "gsm8k-376", "completion": "Step 1: 40 / 2 = 20\nStep 2: 20 - 1 = 19\nStep 3: 19 / 4 = 4.75\nStep 4: 19 - 4.75 = 14.25\nAnswer: 14.25"}
+{"id": "gsm8k-377", "completion": "Step 1: 12 * 2 = 24\nStep 2: 24 + 12 = 36\nStep 3: 36 + 56 = 92\nAnswer: 92"}
+{"id": "gsm8k-378", "completion": "Step 1: 10 * 2 = 20\nStep 2: 20 + 15 = 35\nAnswer: 35"}
+{"id": "gsm8k-379", "completion": "Step 1: 23 + 42 = 65\nStep 2: 65 - 44 = 21\nAnswer: 21"}
+{"id": "gsm8k-380", "completion": "Step 1: 3650 * 0.1 = 365\nStep 2: 365 / 5 = 73\nAnswer: 73"}
+{"id": "gsm8k-381", "completion": "Step 1: 14 * 8 = 112\nStep 2: 9 * 5 = 45\nStep 3: 112 - 45 = 67\nAnswer: 67"}
+{"id": "gsm8k-382", "completion": "Step 1: 50 + 80 = 130\nStep 2: 130 * 2 = 260\nStep 3: 260 + 40 = 300\nAnswer: 300"}
+{"id": "gsm8k-383", "completion": "Step 1: 18 / 3 = 6\nStep 2: 6 * 12 = 72\nStep 3: 72 / 4 = 18\nAnswer: 18"}
+{"id": "gsm8k-384", "completion": "Step 1: 12.8 / 3 = 4.2667\nAnswer: 4.2667"}
+{"id": "gsm8k-385", "completion": "Step 1: 52 * 0.5 = 26\nStep 2: 26 + 3 = 29\nAnswer: 29"}
+{"id": "gsm8k-386", "completion": "Step 1: 65 + 94 = 159\nStep 2: 159 + 81 = 240\nStep 3: 240 + 86 = 326\nStep 4: 326 + 74 = 400\nStep 5: 400 / 5 = 80\nAnswer: 80"}
+{"id": "gsm8k-387", "completion": "Step 1: 6 * 2 = 12\nStep 2: 8 * 3 = 24\nStep 3: 12 + 24 = 36\nAnswer: 36"}
+{"id": "gsm8k-388", "completion": "Step 1: 1/3 * 66 = 22\nStep 2: 66 + 22 = 88\nAnswer: 88"}
+{"id": "gsm8k-389", "completion": "Step 1: 9 * 2 = 18\nStep 2: 18 * 2 = 36\nStep 3: 36 - 30 = 6\nAnswer: 6"}
+{"id": "gsm8k-390", "completion": "Step 1: 144 / 6 = 24\nAnswer: 24"}
+{"id": "gsm8k-391", "completion": "Step 1: 5 + 6 = 11\nStep 2: 165 / 11 = 15\nStep 3: 15 * 6 = 90\nAnswer: 90"}
+{"id": "gsm8k-392", "completion": "Step 1: 60 - 10 = 50\nStep 2: 10 * 20 = 20\nStep 3: 20 / 100 = 0.2\nStep 4: 0.2 * 10 = 2\nStep 5: 50 - 2 = 48\nAnswer: 48"}
+{"id": "gsm8k-393", "completion": "Step 1: 4 / 2 = 2\nStep 2: 2 + 90 = 92\nStep 3: 92 / 100 = 0.92\nAnswer: 0.92"}
+{"id": "gsm8k-394", "completion": "Step 1: 2 * 6 = 12\nStep 2: 12 + 20 = 32\nAnswer: 32"}
+{"id": "gsm8k-395", "completion": "Step 1: 20 + 2 = 22\nStep 2: 22 + 15 = 37\nStep 3: 37 + 24 = 61\nStep 4: 61 + 5 = 66\nStep 5: 66 + 17 = 83\nAnswer: 83"}
+{"id": "gsm8k-396", "completion": "Step 1: 12 - 2 = 10\nStep 2: 10 - 12 = -2\nAnswer: -2"}
+{"id": "gsm8k-397", "completion": "Step 1: 300 - 50 = 250\nStep 2: 250 / 10 = 25\nAnswer: 25"}
+{"id": "gsm8k-398", "completion": "Step 1: 90 / 3 = 30\nStep 2: 30 * 2 = 60\nStep 3: 60 - 12 = 48\nAnswer: 48"}
+{"id": "gsm8k-399", "completion": "Step 1: 30 - 5 = 25\nStep 2: 25 + 7 = 32\nAnswer: 32"}
+{"id": "gsm8k-400", "completion": "Step 1: 8 * 2 = 16\nStep 2: 16 * 3 = 48\nAnswer: 48"}
+{"id": "gsm8k-401", "completion": "Step 1: 4 * 6 = 24\nStep 2: 24 * 50 = 1200\nAnswer: 1200"}
+{"id": "gsm8k-402", "completion": "Step 1: 3 * 4 = 12\nStep 2: 12 / 2 = 6\nStep 3: 6 * 2 = 12\nAnswer: 12"}
+{"id": "gsm8k-403", "completion": "Step 1: 900 * 8 = 7200\nStep 2: 7200 / 1000 = 7.2\nStep 3: 7.2 * 5 = 36\nStep 4: 36 * 1000 = 36000\nAnswer: 36000"}
+{"id": "gsm8k-404", "completion": "Step 1: 17 + 17 = 34\nStep 2: 34 + 36 = 70\nStep 3: 70 + 36 = 106\nStep 4: 106 / 3 = 35.3333\nAnswer: 35.3333"}
+{"id": "gsm8k-405", "completion": "Step 1: 20 / 4 = 5\nStep 2: 5 * 1 = 5\nStep 3: 5 * 7 = 35\nStep 4: 5 * 3 = 15\nStep 5: 35 + 15 = 50\nAnswer: 50"}
+{"id": "gsm8k-406", "completion": "Step 1: 40 * 2 = 80\nStep 2: 80 + 60 = 140\nStep 3: 140 - 40 = 100\nAnswer: 100"}
+{"id": "gsm8k-407", "completion": "Step 1: 10,000 / 2 = 5,000\nStep 2: 5,000 + 1,000 = 6,000\nStep 3: 6,000 - 2,000 = 4,000\nAnswer: 4,000"}
+{"id": "gsm8k-408", "completion": "Step 1: 45 * 200 = 9000\nStep 2: 9000 / 300 = 30\nStep 3: 30 - 60 = -30\nAnswer: -30"}
+{"id": "gsm8k-409", "completion": "Step 1: 40 * 15 = 600\nStep 2: 600 * 40 = 24000\nStep 3: 24000 / 4 = 6000\nAnswer: 6000"}
+{"id": "gsm8k-410", "completion": "Step 1: 2 * 3 = 6\nStep 2: 6 / 2 = 3\nStep 3: 3 + 6 = 9\nStep 4: 9 + 1.5 = 10.5\nStep 5: 10.5 + 4 = 14.5\nAnswer: 14.5"}
+{"id": "gsm8k-411", "completion": "Step 1: 400 * 2 = 800\nStep 2: 800 - 20 = 780\nStep 3: 780 + 150 = 930\nAnswer: 930"}
+{"id": "gsm8k-412", "completion": "Step 1: 2 * 30 = 60\nAnswer: 60"}
+{"id": "gsm8k-413", "completion": "Step 1: 50000 * 0.05 = 2500\nAnswer: 2500"}
+{"id": "gsm8k-414", "completion": "Step 1: 0.3 * 20 = 6\nStep 2: 4 * 6 = 24\nAnswer: 24"}
+{"id": "gsm8k-415", "completion": "Step 1: 30 / 2 = 15\nStep 2: 15 * 2 = 30\nStep 3: 30 + 30 = 60\nStep 4: 500 - 60 = 440\nStep 5: 440 / 30 = 14.6667\nAnswer: 14.6667"}
+{"id": "gsm8k-416", "completion": "Step 1: 180 / 2 = 90\nStep 2: 304 - 90 = 214\nAnswer: 214"}
+{"id": "gsm8k-417", "completion": "Step 1: 200 * 4 = 800\nStep 2: 800 * 0.3 = 240\nStep 3: 240 + 300 = 540\nAnswer: 540"}
+{"id": "gsm8k-418", "completion": "Step 1: 5 * 4 = 20\nStep 2: 20 * 2 = 40\nAnswer: 40"}
+{"id": "gsm8k-419", "completion": "Step 1: 10,000 - 3,000 = 7,000\nAnswer: 7,000"}
+{"id": "gsm8k-420", "completion": "Step 1: 4000 * 2 = 8000\nStep 2: 8000 + 4000 = 12000\nStep 3: 12000 + 5000 = 17000\nAnswer: 17000"}
+{"id": "gsm8k-421", "completion": "Step 1: 50 - 4 = 46\nStep 2: 46 - 5 = 41\nStep 3: 41 * 3 = 123\nStep 4: 123 / 5 = 24.6\nAnswer: 24.6"}
+{"id": "gsm8k-422", "completion": "Step 1: 6 * 8 = 48\nStep 2: 48 + 12 = 60\nStep 3: 60 + 14 = 74\nAnswer: 74"}
+{"id": "gsm8k-423", "completion": "Step 1: 28 - 6 = 22\nStep 2: 22 * 3 = 66\nStep 3: 66 - 6 = 60\nAnswer: 60"}
+{"id": "gsm8k-424", "completion": "Step 1: 4 * 60 = 240\nStep 2: 240 + 6 * 30 = 300\nStep 3: 300 + 10 * 15 = 450\nAnswer: 450"}
+{"id": "gsm8k-425", "completion": "Step 1: 3 + 3 = 6\nStep 2: 6 * 20 = 120\nStep 3: 120 + 10 = 130\nAnswer: 130"}
+{"id": "gsm8k-426", "completion": "Step 1: 4 * 0.25 = 1\nStep 2: 1 + 4 = 5\nStep 3: 5 / 2 = 2.5\nAnswer: 2.5"}
+{"id": "gsm8k-427", "completion": "Step 1: 100 - 50 = 50\nStep 2: 50 / 1.5 = 33.3333\nAnswer: 33.3333"}
+{"id": "gsm8k-428", "completion": "Step 1: 36 / 2 = 18\nStep 2: 18 + 40 = 58\nAnswer: 58"}
+{"id": "gsm8k-429", "completion": "Step 1: 6 / 2 = 3\nStep 2: 3 + 4 = 7\nAnswer: 7"}
+{"id": "gsm8k-430", "completion": "Step 1: 120 + 20 = 140\nStep 2: 140 + 5 = 145\nStep 3: 145 * 0.2 = 29\nStep 4: 29 + 145 = 174\nAnswer: 174"}
+{"id": "gsm8k-431", "completion": "Step 1: 6 + 11 = 17\nStep 2: 17 + 2 = 19\nStep 3: 19 - 2 = 17\nAnswer: 17"}
+{"id": "gsm8k-432", "completion": "Step 1: 100 * 3/4 = 75\nStep 2: 75 * 2 = 150\nStep 3: 150 * 1/5 = 30\nAnswer: 30"}
+{"id": "gsm8k-433", "completion": "Step 1: 15 / 5 = 3\nStep 2: 3 * 1000 = 3000\nStep 3: 3000 * 1 = 3000\nAnswer: 3000"}
+{"id": "gsm8k-434", "completion": "Step 1: 5 * 100 = 500\nStep 2: 500 - 5 = 495\nStep 3: 495 / 75 = 6.6\nStep 4: 6.6 - 3 = 3.6\nAnswer: 3.6"}
+{"id": "gsm8k-435", "completion": "Step 1: 25 - 5 = 20\nStep 2: 20 / 4 = 5\nAnswer: 5"}
+{"id": "gsm8k-436", "completion": "Step 1: 20 / 8 = 2.5\nAnswer: 2.5"}
+{"id": "gsm8k-437", "completion": "Step 1: 34 + 22 = 56\nStep 2: 56 / 6 = 9.3333\nAnswer: 9.3333"}
+{"id": "gsm8k-438", "completion": "Step 1: 2 * 2 = 4\nStep 2: 4 * 1000 = 4000\nStep 3: 4000 / 6 = 666.6667\nAnswer: 666.6667"}
+{"id": "gsm8k-439", "completion": "Step 1: 4 * 4 = 16\nAnswer: 16"}
+{"id": "gsm8k-440", "completion": "Step 1: 360 / 3 = 120\nAnswer: 120"}
+{"id": "gsm8k-441", "completion": "Step 1: 1 * 20 = 20\nStep 2: 2 * 20 = 40\nStep 3: 3 * 20 = 60\nStep 4: 4 * 20 = 80\nStep 5: 80 - 60 = 20\nAnswer: 20"}
+{"id": "gsm8k-442", "completion": "Step 1: 3 * 5 = 15\nStep 2: 15 + 40 = 55\nStep 3: 55 / 2 = 27.5\nAnswer: 27.5"}
+{"id": "gsm8k-443", "completion": "Step 1: 40 + 10 = 50\nStep 2: 50 / 100 = 0.5\nStep 3: 0.5 * 60 = 30\nStep 4: 30 + 5 = 35\nAnswer: 35"}
+{"id": "gsm8k-444", "completion": "Step 1: 1.25 * 60 = 75\nStep 2: 75 + 5 = 80\nStep 3: 80 / 4 = 20\nAnswer: 20"}
+{"id": "gsm8k-445", "completion": "Step 1: 30 * 32 = 960\nStep 2: 960 / 2 = 480\nStep 3: 480 * 3 = 1440\nStep 4: 1440 / 100 = 14.4\nStep 5: 14.4 - 6 = 8.4\nAnswer: 8.4"}
+{"id": "gsm8k-446", "completion": "Step 1: 4 * 12 = 48\nStep 2: 48 + 2 = 50\nStep 3: 50 / 5 = 10\nAnswer: 10"}
+{"id": "gsm8k-447", "completion": "Step 1: 214 + 26 = 240\nStep 2: 240 - 10 = 230\nAnswer: 230"}
+{"id": "gsm8k-448", "completion": "Step 1: 576 - 48 = 528\nStep 2: 528 / 48 = 11\nStep 3: 17 * 20 = 340\nStep 4: 340 / 100 = 3.4\nStep 5: 3.4 * 100 = 340\nStep 6: 340 + 25 = 365\nStep 7: 365 - 11 = 354\nAnswer: 354"}
+{"id": "gsm8k-449", "completion": "Step 1: 6 * 8 = 48\nStep 2: 4 * 16 = 64\nStep 3: 48 + 64 = 112\nAnswer: 112"}
+{"id": "gsm8k-450", "completion": "Step 1: 12 + 3 = 15\nStep 2: 15 + 2 = 17\nAnswer: 17"}
+{"id": "gsm8k-451", "completion": "Step 1: 900 / 20 = 45\nStep 2: 45 + 20 = 65\nStep 3: 170 * 65 = 11050\nAnswer: 11050"}
+{"id": "gsm8k-452", "completion": "Step 1: 60 + 30 = 90\nStep 2: 90 / 2 = 45\nAnswer: 45"}
+{"id": "gsm8k-453", "completion": "Step 1: 8 - 3 = 5\nStep 2: 5 * 1200 = 6000\nStep 3: 6000 / 800 = 7.5\nAnswer: 7.5"}
+{"id": "gsm8k-454", "completion": "Step 1: 4 * 30 = 120\nAnswer: 120"}
+{"id": "gsm8k-455", "completion": "Step 1: 10 * 2 = 20\nStep 2: 20 * 8 = 160\nStep 3: 160 * 2 = 320\nStep 4: 320 / 12 = 26.6667\nAnswer: 26.6667"}
+{"id": "gsm8k-456", "completion": "Step 1: 60 / 100 = 0.6\nStep 2: 0.6 * 60 = 36\nStep 3: 15 + 36 = 51\nStep 4: 51 + 36 = 87\nAnswer: 87"}
+{"id": "gsm8k-457", "completion": "Step 1: 50 / 2 = 25\nStep 2: 25 + 50 = 75\nStep 3: 75 - 30 = 45\nAnswer: 45"}
+{"id": "gsm8k-458", "completion": "Step 1: 8 + 12 = 20\nStep 2: 3 + 4 = 7\nStep 3: 20 + 7 = 27\nStep 4: 7 / 27 = 0.2593\nAnswer: 0.2593"}
+{"id": "gsm8k-459", "completion": "Step 1: 2 * 1 = 2\nStep 2: 4 * 12 = 48\nStep 3: 48 * 1000 = 48000\nStep 4: 48000 / 2250 = 21.3333\nAnswer: 21.3333"}
+{"id": "gsm8k-460", "completion": "Step 1: 3 * 2 = 6\nStep 2: 5 * 3 = 15\nStep 3: 6 + 15 = 21\nStep 4: 21 * 4 = 84\nAnswer: 84"}
+{"id": "gsm8k-461", "completion": "Step 1: 10 * 0.6 = 6\nStep 2: 6 + 10 = 16\nStep 3: 16 - 7 = 9\nAnswer: 9"}
+{"id": "gsm8k-462", "completion": "Step 1: 100 / 2 = 50\nStep 2: 50 + 21 = 71\nAnswer: 71"}
+{"id": "gsm8k-463", "completion": "Step 1: 15 * 1/5 = 3\nAnswer: 3"}
+{"id": "gsm8k-464", "completion": "Step 1: 100 - 5 = 95\nStep 2: 95 + 2 = 97\nStep 3: 97 - 3 = 94\nStep 4: 94 + 1 = 95\nAnswer: 95"}
+{"id": "gsm8k-465", "completion": "Step 1: 6 * 25 = 150\nStep 2: 150 + 50 = 200\nStep 3: 200 / 40 = 5\nAnswer: 5"}
+{"id": "gsm8k-466", "completion": "Step 1: 20 * 45 = 900\nStep 2: 900 / 100 = 9\nStep 3: 900 - 9 = 891\nStep 4: 20 * 50 = 1000\nStep 5: 1000 * 0.9 = 900\nStep 6: 900 - 1000 = -100\nAnswer: -100"}
+{"id": "gsm8k-467", "completion": "Step 1: 2 * 80 = 160\nStep 2: 160 * 2 = 320\nStep 3: 320 * 2 = 640\nAnswer: 640"}
+{"id": "gsm8k-468", "completion": "Step 1: 200 - 180 = 20\nStep 2: 20 + 5 = 25\nStep 3: 25 + 15 = 40\nStep 4: 40 + 30 = 70\nAnswer: 70"}
+{"id": "gsm8k-469", "completion": "Step 1: 6 * 8 = 48\nStep 2: 48 / 12 = 4\nAnswer: 4"}
+{"id": "gsm8k-470", "completion": "Step 1: 3 * 2 = 6\nStep 2: 6 - 1 = 5\nStep 3: 10 - 5 = 5\nAnswer: 5"}
+{"id": "gsm8k-471", "completion": "Step 1: 30 * 10 = 300\nStep 2: 300 / 5 = 60\nStep 3: 60 * 10 = 600\nStep 4: 600 / 3 = 200\nAnswer: 200"}
+{"id": "gsm8k-472", "completion": "Step 1: 5 * 2 = 10\nStep 2: 10 - 2 = 8\nAnswer: 8"}
+{"id": "gsm8k-473", "completion": "Step 1: 2 * 6 = 12\nStep 2: 10 + 12 = 22\nStep 3: 12 / 22 = 0.5455\nAnswer: 0.5455"}
+{"id": "gsm8k-474", "completion": "Step 1: 20 / 3 = 6.6667\nStep 2: 6.6667 * 4 = 26.6667\nAnswer: 26.6667"}
+{"id": "gsm8k-475", "completion": "Step 1: 240 / 3 = 80\nStep 2: 80 / 4 = 20\nAnswer: 20"}
+{"id": "gsm8k-476", "completion": "Step 1: 300 / 15 = 20\nAnswer: 20"}
+{"id": "gsm8k-477", "completion": "Step 1: 9 + 6 = 15\nStep 2: 15 - 3 = 12\nStep 3: 12 + 32 = 44\nAnswer: 44"}
+{"id": "gsm8k-478", "completion": "Step 1: 3 * 200 = 600\nStep 2: 600 * 7 = 4200\nAnswer: 4200"}
+{"id": "gsm8k-479", "completion": "Step 1: 1500 * 3 = 4500\nStep 2: 4500 * 0.2 = 900\nStep 3: 5000 * 2 = 10000\nStep 4: 10000 + 900 = 10900\nAnswer: 10900"}
+{"id": "gsm8k-480", "completion": "Step 1: 4 / 2 = 2\nStep 2: 2 * 3 = 6\nAnswer: 6"}
+{"id": "gsm8k-481", "completion": "Step 1: 48 * 0.75 = 36\nStep 2: 36 + 48 = 84\nAnswer: 84"}
+{"id": "gsm8k-482", "completion": "Step 1: 200 - 83 = 117\nStep 2: 117 - 91 = 26\nAnswer: 26"}
+{"id": "gsm8k-483", "completion": "Step 1: 3 * 20 = 60\nStep 2: 100 - 60 = 40\nAnswer: 40"}
+{"id": "gsm8k-484", "completion": "Step 1: 2/5 * 60 = 24\nAnswer: 24"}
+{"id": "gsm8k-485", "completion": "Step 1: 3 * 80 = 240\nStep 2: 240 - 20 = 220\nAnswer: 220"}
+{"id": "gsm8k-486", "completion": "Step 1: 12 * 5 = 60\nAnswer: 60"}
+{"id": "gsm8k-487", "completion": "Step 1: 4 * 5 = 20\nStep 2: 20 * 2 = 40\nStep 3: 50 / 40 = 1.25\nAnswer: 1.25"}
+{"id": "gsm8k-488", "completion": "Step 1: 27 * 2/3 = 18\nStep 2: 18 * 1/3 = 6\nAnswer: 6"}
+{"id": "gsm8k-489", "completion": "Step 1: -48 + 21 = -27\nStep 2: -27 + -3 = -30\nStep 3: -30 / 3 = -10\nAnswer: -10"}
+{"id": "gsm8k-490", "completion": "Step 1: 12 - 4 = 8\nStep 2: 8 / 2 = 4\nAnswer: 4"}
+{"id": "gsm8k-491", "completion": "Step 1: 24 * 2 = 48\nStep 2: 64 - 48 = 16\nAnswer: 16"}
+{"id": "gsm8k-492", "completion": "Step 1: 8 * 3 = 24\nStep 2: 24 + 8 = 32\nAnswer: 32"}
+{"id": "gsm8k-493", "completion": "Step 1: 4 * 2 = 8\nStep 2: 8 / 2 = 4\nStep 3: 4 - 2 = 2\nAnswer: 2"}
+{"id": "gsm8k-494", "completion": "Step 1: 64 * 9 = 576\nStep 2: 576 + 60 = 636\nStep 3: 636 / 4 = 159\nStep 4: 159 / 3 = 53\nStep 5: 53 / 2 = 26.5\nStep 6: 26.5 * 100 = 2650\nAnswer: 2650"}
+{"id": "gsm8k-495", "completion": "Step 1: 8 * 5 = 40\nAnswer: 40"}
+{"id": "gsm8k-496", "completion": "Step 1: 14 * 3 = 42\nStep 2: 42 - 4 = 38\nAnswer: 38"}
+{"id": "gsm8k-497", "completion": "Step 1: 6 * 2 = 12\nStep 2: 12 * 14 = 168\nAnswer: 168"}
+{"id": "gsm8k-498", "completion": "Step 1: 5 * 10 = 50\nStep 2: 50 + 20 = 70\nStep 3: 70 / 3 = 23.3333\nAnswer: 23.3333"}
+{"id": "gsm8k-499", "completion": "Step 1: 200 + 5 = 205\nStep 2: 25 / 205 = 0.1212\nAnswer: 0.1212"}
